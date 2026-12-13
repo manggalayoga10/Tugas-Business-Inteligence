@@ -7,3 +7,4 @@ textColor="#efe6d2"
 
 [server]
 headless=true
+enableStaticServing=true

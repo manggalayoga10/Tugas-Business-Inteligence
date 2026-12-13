@@ -25,6 +25,12 @@ st.set_page_config(page_title="Jogja Inklusif · Dashboard Pembangunan DIY", pag
                    initial_sidebar_state="expanded")
 st.markdown(TM.CSS, unsafe_allow_html=True)
 st.markdown(TM.CSS2, unsafe_allow_html=True)
+st.markdown(TM.CSS3, unsafe_allow_html=True)
+# animasi pembuka "Sugeng Rawuh": sekali per sesi; ?intro=0 untuk melewati (dipakai halaman Vercel)
+if "rawuh" not in st.session_state:
+    st.session_state.rawuh = True
+    if st.query_params.get("intro") != "0":
+        st.markdown(TM.INTRO, unsafe_allow_html=True)
 A.WARNA.update(TM.WARNA_KAB)
 
 INK, INK2, GRID = TM.INK, TM.INK2, TM.GRID
@@ -134,7 +140,7 @@ with st.sidebar:
       <a href='https://webapi.bps.go.id/developer/' target='_blank'>🔗 BPS WebAPI</a>
       <a href='https://github.com/manggalayoga10/Tugas-Business-Inteligence' target='_blank'>💻 Kode & data (GitHub)</a>
       </div>""", unsafe_allow_html=True)
-    st.markdown(f"""<div class='istimewa'>{TM.GUNUNGAN}<div class='t'>Yogyakarta<br>Istimewa</div>
+    st.markdown(f"""<div class='istimewa'><img src='{TM.FOTO}/gunungan.png' alt='gunungan'><div class='t'>Yogyakarta<br>Istimewa</div>
       <div class='aksara' style='font-family:Noto Sans Javanese;color:{TM.EMAS}'>ꦔꦪꦺꦴꦒꦾꦏꦂꦠ</div>
       <div class='s'>Hamemayu Hayuning Bawana</div></div>""", unsafe_allow_html=True)
 
@@ -198,7 +204,7 @@ if hal == 0:
         else ("Sugeng Sonten", "ꦱꦸꦒꦼꦁꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀") if jam < 18 else ("Sugeng Dalu", "ꦱꦸꦒꦼꦁꦢꦭꦸ")
     sud = "".join(f"<div class='sudut {k}'></div>" for k in ("tl", "tr", "bl", "br"))
     kiri, kanan = st.columns([2.45, 1])
-    kiri.markdown(f"""<div class='hero2'><div class='scene'>{TM.HERO_SCENE}</div>{sud}
+    kiri.markdown(f"""<div class='hero2 foto'>{sud}
       <div class='teks'><h1>Dashboard Wilayah<br>D.I. Yogyakarta</h1>
       <div class='s1'>Statistik pembangunan inklusif lima kabupaten/kota berbasis data resmi BPS</div>
       <div class='s2'>Nguri-uri kabudayan, mbangun Ngayogyakarta ingkang istimewa</div>
@@ -206,7 +212,7 @@ if hal == 0:
     kanan.markdown(f"""<div class='salam2'><div class='tgl'>{_tgl} · Yogyakarta</div>
       <div class='sg'>{salam[0]}</div><div class='aks'>{salam[1]}</div>
       <div class='ket'>Kemiskinan DIY kini <b>{p0.nilai:.2f}%</b>, pertama kali satu digit dalam seri BPS 2018–2026.</div>
-      <div class='segel'>{TM.SEGEL}</div></div>""", unsafe_allow_html=True)
+      <div class='topeng'></div><div class='segel'>{TM.SEGEL}</div></div>""", unsafe_allow_html=True)
     st.write("")
 
     pend = A.seri(df, "penduduk", A.KABKOTA)
@@ -302,6 +308,18 @@ if hal == 0:
         fig.update_layout(legend=dict(orientation="h", y=-0.15, x=0))
         fig.update_xaxes(tickvals=[2019, 2021, 2023, 2025], ticktext=["2019", "2021", "2023", "2025"])
         st.plotly_chart(fig, width="stretch")
+
+    st.markdown(TM.judul("Pusaka budaya Ngayogyakarta"), unsafe_allow_html=True)
+    _pus = [
+        ("ramayana.jpg", "", "Sendratari Ramayana", "Seni pertunjukan kawasan Prambanan, magnet wisata budaya. "
+         "Tamu hotel DIY 2025: " + f"{wis / 1e6:.2f}".replace(".", ",") + " juta."),
+        ("keris.jpg", " terang", "Keris", "Pusaka Jawa, warisan budaya takbenda UNESCO (2008)."),
+        ("topeng.jpg", " tp", "Topeng kayu", "Kerajinan khas, salah satunya sentra topeng batik Bobung, Gunungkidul."),
+    ]
+    for col, (f, kls, j, t) in zip(st.columns(3), _pus):
+        col.markdown(f"<div class='pusaka{kls}' style=\"background-image:url('{TM.FOTO}/{f}')\"><div class='cap'>"
+                     f"<b>{j}</b><span>{t}</span></div></div>", unsafe_allow_html=True)
+    st.write("")
 
     with st.container(border=True):
         st.markdown(TM.judul("Temuan otomatis"), unsafe_allow_html=True)

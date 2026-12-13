@@ -38,8 +38,16 @@ Tema visual "sakral" di `app/tema.py`: latar biru malam keraton dengan motif
 - **Sidebar** dengan gunungan "Yogyakarta Istimewa", aksara Jawa, dan motto
   *Hamemayu Hayuning Bawana*.
 
-Semua ornamen digambar sendiri sebagai SVG (tanpa foto berhak cipta dan tanpa
-lambang resmi Pemda DIY). Angka tetap dari BPS, bukan angka contoh mockup.
+- **Animasi pembuka "Sugeng Rawuh"**: tirai terbuka, gunungan bercahaya, lalu
+  salam beraksara Jawa sebelum masuk ke dashboard (sekali per sesi, ±5 detik).
+- **Foto budaya**: Pagelaran Kraton pada hero, topeng pada kartu salam, gunungan
+  pada sidebar, dan galeri *Pusaka budaya* (Sendratari Ramayana, keris, topeng).
+
+Ornamen garis (kawung, parang, tumpal, ikon) digambar sendiri sebagai SVG. Foto di
+`app/static/` disediakan oleh pemilik proyek untuk keperluan tugas kuliah
+(nonkomersial); hak cipta tetap milik fotografer aslinya, dan sumbernya perlu
+dicantumkan bila dashboard dipublikasikan. Tidak memakai lambang resmi Pemda DIY.
+Angka tetap dari BPS, bukan angka contoh mockup.
 Warna grafik kab/kota tervalidasi aman buta warna pada latar gelap.
 
 ![Kesenjangan](docs/img/hal2.png)
@@ -55,8 +63,24 @@ pip install -r requirements.txt
 streamlit run app/app.py
 ```
 
-Untuk publikasi gratis: push repo ini lalu deploy di Streamlit Community Cloud
-(main file: `app/app.py`).
+## Hosting (Streamlit Cloud + Vercel)
+
+Vercel tidak bisa menjalankan Streamlit, karena Streamlit butuh server Python yang
+terus hidup dengan koneksi websocket, sedangkan Vercel hanya menjalankan halaman
+statis dan fungsi serverless singkat. Jadi dipakai dua bagian:
+
+1. **Aplikasi dashboard → [Streamlit Community Cloud](https://share.streamlit.io)** (gratis).
+   *Create app* → pilih repo ini, branch `claude/project-thread-h95tgc`, main file
+   `app/app.py`, dan atur subdomain (misalnya `jogja-inklusif`). Data sudah ada di
+   repo, jadi API key BPS **tidak** perlu dipasang di sana.
+2. **Halaman depan → Vercel**. *Add New Project* → impor repo ini → **Root Directory:
+   `web`**, framework *Other*, lalu deploy. Halaman `web/index.html` memutar animasi
+   "Sugeng Rawuh" lalu menampilkan dashboard Streamlit penuh layar (iframe
+   `?embed=true&intro=0`, sehingga animasinya tidak terulang).
+   Ubah konstanta `STREAMLIT_URL` di `web/index.html` sesuai alamat dari langkah 1.
+
+Kalau hanya memakai Streamlit Cloud, animasi pembuka tetap tampil karena juga
+dibuat di dalam aplikasi.
 
 ## Struktur
 

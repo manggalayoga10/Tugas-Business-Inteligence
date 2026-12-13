@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugeng Rawuh · Dashboard Wilayah D.I. Yogyakarta</title>
+<meta name="description" content="Dashboard wilayah D.I. Yogyakarta berbasis data BPS. Proyek tugas Business Intelligence, bukan produk resmi Pemda.">
+<link rel="icon" href="img/gunungan.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@1,500&family=Noto+Sans+Javanese:wght@500&family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0b1730; --emas:#d9a93f; --emas-muda:#f3d68a; --ink:#efe6d2; --ink2:#b9ab8c; }
+  * { box-sizing:border-box; } html,body { margin:0; height:100%; background:var(--navy); color:var(--ink);
+    font-family:'Plus Jakarta Sans',system-ui,sans-serif; overflow:hidden; }
+  #app { position:fixed; inset:0; width:100%; height:100%; border:0; opacity:0; transition:opacity 1s ease; }
+  #app.siap { opacity:1; }
+  .rawuh { position:fixed; inset:0; z-index:10; display:flex; align-items:center; justify-content:center; text-align:center; padding:20px;
+    background: radial-gradient(circle at 50% 42%, rgba(19,36,64,.55), rgba(5,10,22,.97) 70%), url('img/kraton.jpg') center/cover; }
+  .rawuh.pergi { animation: keluar 1s ease-in forwards; }
+  .tirai { position:absolute; top:0; bottom:0; width:50%; left:0; background:linear-gradient(90deg,#07101f,#0b1730);
+    border-right:2px solid var(--emas); animation: tirai 1.4s cubic-bezier(.7,0,.3,1) .25s forwards; }
+  .tirai.ka { left:auto; right:0; border-right:0; border-left:2px solid var(--emas); background:linear-gradient(270deg,#07101f,#0b1730);
+    animation-name: tiraiKa; }
+  .isi { position:relative; }
+  .gun { width:min(150px,30vw); opacity:0; filter:drop-shadow(0 0 22px rgba(217,169,63,.75));
+    animation: gun 1.6s cubic-bezier(.2,.8,.2,1) .9s forwards, nafas 2.4s ease-in-out 2.5s infinite; }
+  .h { font-family:Cinzel,serif; font-weight:700; font-size:clamp(34px,8vw,68px); letter-spacing:.12em; margin-top:14px; line-height:1;
+    background:linear-gradient(180deg,#fff3c4,var(--emas) 70%); -webkit-background-clip:text; background-clip:text; color:transparent;
+    opacity:0; animation: naik 1.1s ease-out 1.9s forwards; }
+  .aks { font-family:'Noto Sans Javanese',serif; color:var(--emas); font-size:clamp(20px,4vw,30px); margin-top:6px; opacity:0;
+    animation: naik 1s ease-out 2.4s forwards; }
+  .garis { height:2px; width:0; margin:14px auto; background:linear-gradient(90deg,transparent,var(--emas),transparent);
+    animation: garis 1.2s ease-out 2.6s forwards; }
+  .s { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(17px,3vw,24px); opacity:0; animation: naik 1s ease-out 3s forwards; }
+  .s b { font-style:normal; font-family:Cinzel,serif; color:var(--emas-muda); letter-spacing:.08em; }
+  .k { color:var(--ink2); font-size:12px; letter-spacing:.25em; margin-top:12px; opacity:0; animation: naik 1s ease-out 3.4s forwards; }
+  .lewati { position:fixed; right:18px; bottom:18px; z-index:11; background:transparent; color:var(--ink2); border:1px solid rgba(217,169,63,.45);
+    border-radius:999px; padding:8px 16px; font:inherit; font-size:13px; cursor:pointer; }
+  .lewati:hover { color:var(--emas-muda); border-color:var(--emas); }
+  @keyframes tirai { to { transform:translateX(-100%); } } @keyframes tiraiKa { to { transform:translateX(100%); } }
+  @keyframes gun { from { opacity:0; transform:scale(.4) translateY(30px); } to { opacity:1; transform:none; } }
+  @keyframes nafas { 50% { filter:drop-shadow(0 0 38px rgba(243,214,138,.95)); } }
+  @keyframes naik { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:none; } }
+  @keyframes garis { to { width:min(420px,80vw); } }
+  @keyframes keluar { to { opacity:0; visibility:hidden; transform:scale(1.04); } }
+  @media (prefers-reduced-motion: reduce) { .rawuh *, .rawuh { animation-duration:.01s !important; animation-delay:0s !important; } }
+</style>
+</head>
+<body>
+<div class="rawuh" id="rawuh">
+  <div class="tirai"></div><div class="tirai ka"></div>
+  <div class="isi">
+    <img class="gun" src="img/gunungan.png" alt="Gunungan">
+    <div class="h">Sugeng Rawuh</div>
+    <div class="aks">ꦱꦸꦒꦼꦁꦫꦮꦸꦃ</div>
+    <div class="garis"></div>
+    <div class="s">ing Dashboard Wilayah <b>Daerah Istimewa Yogyakarta</b></div>
+    <div class="k">JOGJA INKLUSIF · DATA BPS · PROYEK TUGAS, BUKAN PRODUK RESMI PEMDA</div>
+  </div>
+</div>
+<button class="lewati" id="lewati">Lewati ›</button>
+<iframe id="app" title="Dashboard Wilayah D.I. Yogyakarta" allow="fullscreen"></iframe>
+<script>
+  // GANTI dengan alamat aplikasi Streamlit Community Cloud Anda (lihat README bagian Hosting).
+  const STREAMLIT_URL = "https://jogja-inklusif.streamlit.app";
+  const app = document.getElementById("app"), rawuh = document.getElementById("rawuh"), lewati = document.getElementById("lewati");
+  app.src = STREAMLIT_URL + "/?embed=true&intro=0";      // dimuat di belakang animasi, intro Streamlit dilewati
+  let selesai = false;
+  function masuk() {
+    if (selesai) return; selesai = true;
+    rawuh.classList.add("pergi"); lewati.remove(); app.classList.add("siap");
+    setTimeout(() => rawuh.remove(), 1100);
+  }
+  setTimeout(masuk, 5200);
+  lewati.addEventListener("click", masuk);
+</script>
+</body>
+</html>

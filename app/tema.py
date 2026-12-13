@@ -420,3 +420,69 @@ div.stButton > button:hover {{ border-color:{EMAS}; color:{EMAS_MUDA}; box-shado
 </style>
 """
 CSS = CSS.replace("family=Noto+Sans+Javanese:wght@500", "family=Noto+Sans+Javanese:wght@500&family=Cinzel:wght@600;700")
+
+# ---------------------------------------------------------------- v3: foto & animasi pembuka
+FOTO = "app/static"  # disajikan oleh server.enableStaticServing
+
+CSS3 = f"""<style>
+.hero2.foto {{ background: url('{FOTO}/kraton.jpg') right 30% / cover no-repeat; }}
+.hero2.foto .teks {{ width:60%; background: linear-gradient(90deg, rgba(11,23,48,.97) 70%, rgba(11,23,48,.6) 88%, rgba(11,23,48,0)); }}
+.hero2.foto::after {{ content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background: linear-gradient(0deg, rgba(11,23,48,.55), transparent 40%), radial-gradient(circle at 85% 20%, rgba(243,214,138,.18), transparent 45%); }}
+.salam2 .topeng {{ position:absolute; right:14px; top:42px; width:96px; height:138px; border-radius:48px 48px 10px 10px;
+  background: url('{FOTO}/topeng.jpg') center 35% / cover; border:2px solid {EMAS};
+  box-shadow: 0 0 0 4px rgba(11,23,48,.9), 0 0 0 5px rgba(217,169,63,.45), 0 10px 24px rgba(0,0,0,.5); }}
+.salam2 .segel {{ right:33px; top:160px; width:62px; z-index:2; }}
+.salam2 .ket {{ max-width:54%; }}
+.istimewa img {{ width:118px; filter: drop-shadow(0 0 14px rgba(217,169,63,.45)); }}
+.pusaka {{ position:relative; height:230px; border-radius:18px; overflow:hidden; border:1px solid rgba(217,169,63,.55);
+  background-size:cover; background-position:center; }}
+.pusaka::before {{ content:""; position:absolute; inset:0; background: linear-gradient(0deg, rgba(11,23,48,.96) 18%, rgba(11,23,48,.15) 62%, transparent); }}
+.pusaka .cap {{ position:absolute; left:16px; right:16px; bottom:12px; }}
+.pusaka .cap b {{ display:block; font-family:'Cinzel','Cormorant Garamond',serif; color:{EMAS_MUDA}; font-size:17px; letter-spacing:1px; }}
+.pusaka .cap span {{ color:{INK}; font-size:12.5px; line-height:1.35; display:block; }}
+.pusaka .cap i {{ color:{INK2}; font-size:11px; }}
+.pusaka.tp {{ background-position:center 62%; }}
+.pusaka.terang {{ background-color:#f3ede2; background-size:contain; background-repeat:no-repeat; background-position:center 20%; }}
+
+/* ---------- animasi pembuka "Sugeng Rawuh" ---------- */
+.rawuh {{ position:fixed; inset:0; z-index:2147483000; display:flex; align-items:center; justify-content:center;
+  background: radial-gradient(circle at 50% 42%, rgba(19,36,64,.55), rgba(5,10,22,.97) 70%),
+              url('{FOTO}/kraton.jpg') center / cover;
+  animation: rw-keluar 1s ease-in 5.2s forwards; }}
+.rawuh::before {{ content:""; position:absolute; inset:0; background-image:url("{KAWUNG}"); background-size:64px; opacity:.10; }}
+.rawuh .tirai {{ position:absolute; top:0; bottom:0; width:50%; background: linear-gradient(90deg,#07101f,#0b1730);
+  border-right:2px solid {EMAS}; animation: rw-tirai 1.4s cubic-bezier(.7,0,.3,1) .25s forwards; }}
+.rawuh .tirai.ka {{ right:0; border-right:0; border-left:2px solid {EMAS}; transform-origin:right;
+  background: linear-gradient(270deg,#07101f,#0b1730); animation-name: rw-tirai-ka; }}
+.rawuh .isi {{ position:relative; text-align:center; animation: rw-isi-keluar .8s ease-in 4.6s forwards; }}
+.rawuh .gun {{ width:150px; opacity:0; filter: drop-shadow(0 0 22px rgba(217,169,63,.75));
+  animation: rw-gun 1.6s cubic-bezier(.2,.8,.2,1) .9s forwards, rw-nafas 2.4s ease-in-out 2.5s infinite; }}
+.rawuh .h {{ font-family:'Cinzel','Cormorant Garamond',serif; font-weight:700; font-size:64px; letter-spacing:8px; line-height:1;
+  margin-top:14px; background: linear-gradient(180deg,#fff3c4,{EMAS} 70%); -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+  opacity:0; animation: rw-naik 1.1s ease-out 1.9s forwards; }}
+.rawuh .aks {{ font-family:'Noto Sans Javanese',serif; color:{EMAS}; font-size:30px; margin-top:6px; opacity:0;
+  animation: rw-naik 1s ease-out 2.4s forwards; }}
+.rawuh .garis {{ height:2px; width:0; margin:14px auto; background: linear-gradient(90deg, transparent, {EMAS}, transparent);
+  animation: rw-garis 1.2s ease-out 2.6s forwards; }}
+.rawuh .s {{ font-family:'Cormorant Garamond',serif; font-style:italic; color:{INK}; font-size:24px; opacity:0;
+  animation: rw-naik 1s ease-out 3s forwards; }}
+.rawuh .s b {{ font-style:normal; font-family:'Cinzel',serif; color:{EMAS_MUDA}; letter-spacing:2px; }}
+.rawuh .k {{ color:{INK2}; font-size:13px; letter-spacing:3px; margin-top:12px; opacity:0; animation: rw-naik 1s ease-out 3.4s forwards; }}
+@keyframes rw-tirai {{ to {{ transform: translateX(-100%); }} }}
+@keyframes rw-tirai-ka {{ to {{ transform: translateX(100%); }} }}
+@keyframes rw-gun {{ from {{ opacity:0; transform: scale(.4) translateY(30px); }} to {{ opacity:1; transform:none; }} }}
+@keyframes rw-nafas {{ 50% {{ filter: drop-shadow(0 0 38px rgba(243,214,138,.95)); }} }}
+@keyframes rw-naik {{ from {{ opacity:0; transform: translateY(18px); letter-spacing:14px; }} to {{ opacity:1; transform:none; }} }}
+@keyframes rw-garis {{ to {{ width:420px; }} }}
+@keyframes rw-isi-keluar {{ to {{ opacity:0; transform: scale(1.08); }} }}
+@keyframes rw-keluar {{ to {{ opacity:0; visibility:hidden; }} }}
+@media (prefers-reduced-motion: reduce) {{ .rawuh {{ display:none; }} }}
+</style>"""
+
+INTRO = f"""<style>section[data-testid="stSidebar"], header[data-testid="stHeader"] {{ animation: rw-sb 1.2s ease-out 5.3s both; }}
+@keyframes rw-sb {{ from {{ opacity:0; visibility:hidden; }} to {{ opacity:1; visibility:visible; }} }}</style><div class='rawuh'><div class='tirai'></div><div class='tirai ka'></div><div class='isi'>
+<img class='gun' src='{FOTO}/gunungan.png' alt='gunungan'>
+<div class='h'>Sugeng Rawuh</div><div class='aks'>ꦱꦸꦒꦼꦁꦫꦮꦸꦃ</div><div class='garis'></div>
+<div class='s'>ing Dashboard Wilayah <b>Daerah Istimewa Yogyakarta</b></div>
+<div class='k'>JOGJA INKLUSIF · DATA BPS</div></div></div>"""
