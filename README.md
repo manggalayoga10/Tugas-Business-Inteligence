@@ -6,11 +6,11 @@ Pemda DIY yang berfokus pada serapan anggaran, dengan menyorot **dampak
 pembangunan**: kemiskinan, ketimpangan, modal manusia, pekerjaan, upah,
 investasi, dan pariwisata per kabupaten/kota.
 
-![Ringkasan](docs/img/tab0.png)
+![Ringkasan](docs/img/hal0.png)
 
 ## Fitur
 
-| Tab | Isi | Nilai tambah |
+| Halaman | Isi | Nilai tambah |
 |---|---|---|
 | 🏠 Ringkasan | KPI + perubahan, **temuan otomatis**, **peringatan dini** | Narasi dibangkitkan dari data |
 | 📉 Kemiskinan & Ketimpangan | Tren P0 DIY + **proyeksi 2029 (interval 80%)**, Gini DIY vs nasional, kota vs desa, P0 kab/kota | Jarak ke target satu digit |
@@ -19,6 +19,18 @@ investasi, dan pariwisata per kabupaten/kota.
 | 💼 Ekonomi, Upah & Pariwisata | Pertumbuhan, PDRB triwulanan, **daya tanggung UMK**, investasi per kapita vs P0, musiman wisata | Indikator turunan baru |
 | 🧪 Simulasi Kebijakan | What-if percepatan penurunan kemiskinan & target | Skenario |
 | 📚 Data & Metodologi | Silsilah data, label keandalan, tautan sumber, SDGs, unduh CSV | Transparansi |
+
+### Desain bernuansa Jawa–Ngayogyakarta
+
+Tema visual di `app/tema.py`: latar biru malam keraton dengan motif **kawung**,
+aksen **emas prada** dan **coklat sogan**, garis **parang** pada kartu, logo
+**gunungan**, siluet **Tugu Golong Gilig–Merapi–joglo** pada banner,
+tulisan **aksara Jawa** (ꦔꦪꦺꦴꦒꦾꦏꦂꦠ, ꦱꦸꦒꦼꦁꦫꦮꦸꦃ), motto *Hamemayu Hayuning
+Bawana*, serta ticker "Kabar Data". Semua ornamen digambar ulang sebagai SVG
+garis (tanpa foto berhak cipta). Warna grafik kab/kota tetap tervalidasi aman
+buta warna pada latar gelap.
+
+![Kemiskinan](docs/img/hal1.png)
 
 Konsep lengkap, kritik dashboard Pemda, katalog KPI, dan metode: [docs/KONSEP.md](docs/KONSEP.md).
 
@@ -35,7 +47,8 @@ Untuk publikasi gratis: push repo ini lalu deploy di Streamlit Community Cloud
 ## Struktur
 
 ```
-app/app.py              UI Streamlit (7 tab)
+app/app.py              UI Streamlit (7 halaman, navigasi sidebar)
+app/tema.py             tema Jawa–Jogja: CSS, motif batik, gunungan, siluet Tugu–Merapi–joglo
 app/analytics.py        proyeksi, indeks komposit, peringatan dini, narasi otomatis
 data/indikator_diy.csv  data format panjang: kode, wilayah, periode, nilai, sumber, catatan
 data/sumber.csv         daftar sumber + URL + jenis keandalan
