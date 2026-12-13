@@ -1,0 +1,23 @@
+kode_sumber,nama_sumber,penerbit_asli,url,jenis
+RLPPD25,Ringkasan LPPD DIY 2025 (mengutip BPS/Dukcapil/OPD),Pemda DIY,https://ppid.jogjaprov.go.id/informasi/unduh/114f3b8a-7d48-46a2-ab5c-d305e48c555a,dokumen_resmi_pemda
+BPS_IPM25,BRS IPM D.I. Yogyakarta 2025,BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1672/indeks-pembangunan-manusia--ipm--daerah-istimewa-yogyakarta-tahun-2025.html,bps_primer
+BPS_MISKIN_SEP24,Berita BPS DIY: Kemiskinan DIY terendah 6 tahun (Sep 2024),BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/news/2025/01/17/361/diy-poverty-drops-to-6-year-low-.html,bps_primer
+BPS_TPT_AGS25,BRS Keadaan Ketenagakerjaan DIY Agustus 2025,BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1670/keadaan-ketenagakerjaan-d-i--yogyakarta-agustus-2025.html,bps_primer
+BPS_TPT_AGS24,Berita BPS DIY: TPT DIY kembali turun (Agustus 2024),BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/news/2024/11/05/288/diy-unemployment-rate-drops-again.html,bps_primer
+BPS_PE_TW3_25,BRS Pertumbuhan Ekonomi DIY Triwulan III 2025,BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1671/pertumbuhan-ekonomi-daerah-istimewa-yogyakarta-triwulan-iii-2025.html,bps_primer
+BPS_GINI_NAS_M25,BRS Gini Ratio Maret 2025 (nasional),BPS RI,https://www.bps.go.id/id/pressrelease/2025/07/25/2519/gini-ratio-maret-2025-tercatat-sebesar-0-375.html,bps_primer
+BPS_GINI_NAS_S25,BRS Gini Ratio September 2025 (nasional),BPS RI,https://www.bps.go.id/id/pressrelease/2026/02/05/2535/gini-ratio-september-2025-tercatat-sebesar-0-363-.html,bps_primer
+BPS_GINI_NAS_S24,BRS Gini Ratio September 2024 (nasional),BPS RI,https://www.bps.go.id/id/pressrelease/2025/01/15/2399/the-gini-ratio-in-september-2024-was-0-381.html,bps_primer
+DBK_MISKIN_M25,Databoks: kemiskinan kab/kota DIY Maret 2025 (data BPS),Katadata (mengutip BPS),https://databoks.katadata.co.id/en/demographics/statistics/692ced92aaf10/kulon-progo-yogyakarta-region-with-the-highest-poverty-rate-in-march-2025,sekunder_kutip_bps
+HAI_MISKIN_M24,Haijogja: kemiskinan kab/kota DIY Maret 2024 (data BPS DIY),Haijogja (mengutip BPS DIY),https://haijogja.com/tingkat-kemiskinan-di-diy-menurun-benarkah-kota-yogyakarta-tercatat-paling-rendah-cek-datanya/,sekunder_kutip_bps
+DBK_MISKIN_M21,Databoks: kemiskinan kab/kota DIY Maret 2021 (data BPS),Katadata (mengutip BPS),https://databoks.katadata.co.id/datapublish/2022/01/10/kabupaten-ini-miliki-tingkat-kemiskinan-tertinggi-di-yogyakarta,sekunder_kutip_bps
+RJ_MISKIN_M23,Radar Jogja: kemiskinan Kulon Progo & Gunungkidul Maret 2023 (BPS Kulon Progo),Radar Jogja (mengutip BPS),https://radarjogja.jawapos.com/kulonprogo/653293404/penurunan-angka-kemiskinan-kulon-progo-tertinggi-di-diy-maret-2023-mencapai-hingga-075-persen,sekunder_kutip_bps
+DBK_MISKIN_M26,Databoks: kemiskinan DIY Maret 2026 (data BPS),Katadata (mengutip BPS),https://databoks.katadata.co.id/demografi/statistik/b89cdb10ffaf13b/bps-jumlah-penduduk-miskin-di-di-yogyakarta-turun-3-29-data-maret-2026,sekunder_kutip_bps
+SUARA_GINI,Suara Jogja: Gini DIY Maret 2026 & Kota Yogyakarta 2024 (data BPS),Suara.com (mengutip BPS),https://jogja.suara.com/read/2026/08/21/145124/menguliti-paradoks-ekonomi-jogja-kemiskinan-menurun-ketimpangan-masih-membesar,sekunder_kutip_bps
+BJ_IPM,Bisnis Jogja: IPM kab/kota DIY 2020-2023 (sumber BPS DIY 2024),Bisnis Jogja (mengutip BPS DIY),https://www.bisnisjogja.id/ipm-kabupaten-atau-kota-diy/,sekunder_kutip_bps
+RJ_TPT25,Radar Jogja: TPT kab/kota DIY 2025 (data BPS DIY),Radar Jogja (mengutip BPS),https://radarjogja.jawapos.com/jogja/2611300056/angka-pengangguran-terbuka-di-kota-jogja-tertinggi-se-diy-ini-pemicunya,sekunder_kutip_bps
+GS_GK,GoodStats: Garis Kemiskinan DIY 2020-2026 (Statistik Kemiskinan DIY 2026),GoodStats (mengutip BPS DIY),https://data.goodstats.id/statistic/tren-garis-kemiskinan-yogyakarta-2020-2026-5pK89,sekunder_kutip_bps
+DETIK_UMK25,detikJogja: Daftar UMK DIY 2025,Pemda DIY via detikJogja,https://www.detik.com/jogja/bisnis/d-7692978/daftar-umk-diy-2025-tertinggi-kota-jogja-terendah-gunungkidul,non_bps
+DETIK_UMK26,detikJogja: Daftar UMK se-DIY 2026,Pemda DIY via detikJogja,https://www.detik.com/jogja/bisnis/d-8275395/daftar-umk-se-diy-2026,non_bps
+ANTARA_TARGET,ANTARA: DIY menargetkan kemiskinan satu digit pada 2026,ANTARA Yogyakarta,https://jogja.antaranews.com/berita/784285/diy-menargetkan-kemiskinan-turun-ke-satu-digit-pada-2026,non_bps
+BPS_IPM24N,Berita BPS DIY: IPM Provinsi DIY meningkat (2024),BPS Provinsi DIY,https://yogyakarta.bps.go.id/en/news/2024/12/04/332/ipm-provinsi-diy-meningkat.html,bps_primer

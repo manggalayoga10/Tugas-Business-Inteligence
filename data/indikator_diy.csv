@@ -1,0 +1,214 @@
+kode,wilayah,periode,nilai,sumber,catatan
+p0,DIY,2021-03,12.8,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2021-09,11.91,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2022-03,11.34,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2022-09,11.49,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2023-03,11.04,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2024-03,10.83,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2024-09,10.4,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2025-03,10.23,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2025-09,10.08,RLPPD25,urutan grafik dipetakan ke periode Susenas; titik akhir dikonfirmasi BPS
+p0,DIY,2020-03,12.28,DBK_MISKIN_M21,
+p0,DIY,2026-03,9.7,DBK_MISKIN_M26,
+p0,Indonesia,2024-09,8.57,BPS_MISKIN_SEP24,
+jml_miskin,DIY,2024-09,430.47,BPS_MISKIN_SEP24,
+jml_miskin,DIY,2025-03,425.82,RLPPD25,
+jml_miskin,DIY,2025-09,422.79,RLPPD25,
+jml_miskin,DIY,2026-03,408.87,DBK_MISKIN_M26,
+p0_kota,DIY,2024-09,10.11,RLPPD25,
+p0_desa,DIY,2024-09,11.31,RLPPD25,
+p0_kota,DIY,2025-03,10.16,RLPPD25,
+p0_desa,DIY,2025-03,10.46,RLPPD25,
+p0_kota,DIY,2025-09,9.99,RLPPD25,
+p0_desa,DIY,2025-09,10.37,RLPPD25,
+p0,Kulon Progo,2021-03,18.38,DBK_MISKIN_M21,
+p0,Gunungkidul,2021-03,17.69,DBK_MISKIN_M21,
+p0,Bantul,2021-03,14.04,DBK_MISKIN_M21,
+p0,Sleman,2021-03,8.64,DBK_MISKIN_M21,
+p0,Kota Yogyakarta,2021-03,7.69,DBK_MISKIN_M21,
+p0,Kulon Progo,2023-03,15.64,RJ_MISKIN_M23,
+p0,Gunungkidul,2023-03,15.6,RJ_MISKIN_M23,"disebut 0,04 poin di bawah Kulon Progo"
+p0,Kulon Progo,2024-03,15.62,HAI_MISKIN_M24,
+p0,Gunungkidul,2024-03,15.18,HAI_MISKIN_M24,
+p0,Bantul,2024-03,11.66,HAI_MISKIN_M24,
+p0,Sleman,2024-03,7.46,HAI_MISKIN_M24,
+p0,Kota Yogyakarta,2024-03,6.26,HAI_MISKIN_M24,
+p0,Kulon Progo,2025-03,14.53,DBK_MISKIN_M25,
+p0,Gunungkidul,2025-03,14.15,DBK_MISKIN_M25,
+p0,Bantul,2025-03,11.54,DBK_MISKIN_M25,
+p0,Sleman,2025-03,6.71,DBK_MISKIN_M25,
+p0,Kota Yogyakarta,2025-03,6.14,DBK_MISKIN_M25,
+gk,DIY,2020-03,463.47,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2021-03,482.85,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2022-03,521.67,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2023-03,573.02,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2024-03,602.43,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2025-03,626.36,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gk,DIY,2026-03,672.75,GS_GK,periode Maret diasumsikan; cek ulang ke Statistik Kemiskinan DIY
+gini,DIY,2021-03,0.441,RLPPD25,
+gini,DIY,2021-09,0.436,RLPPD25,
+gini,DIY,2022-03,0.439,RLPPD25,
+gini,DIY,2022-09,0.459,RLPPD25,
+gini,DIY,2023-03,0.449,RLPPD25,
+gini,DIY,2024-03,0.435,RLPPD25,
+gini,DIY,2025-03,0.426,RLPPD25,
+gini,DIY,2025-09,0.414,RLPPD25,
+gini,DIY,2024-09,0.428,BPS_MISKIN_SEP24,
+gini,DIY,2026-03,0.411,SUARA_GINI,
+gini,Kota Yogyakarta,2024,0.449,SUARA_GINI,tertinggi di antara kab/kota DIY
+gini,Indonesia,2024-09,0.381,BPS_GINI_NAS_S24,
+gini,Indonesia,2025-03,0.375,BPS_GINI_NAS_M25,
+gini,Indonesia,2025-09,0.363,BPS_GINI_NAS_S25,
+ipm,DIY,2020,79.97,RLPPD25,
+ipm,Indonesia,2020,71.94,RLPPD25,
+ipm,DIY,2021,80.22,RLPPD25,
+ipm,Indonesia,2021,72.29,RLPPD25,
+ipm,DIY,2022,80.64,RLPPD25,
+ipm,Indonesia,2022,72.91,RLPPD25,
+ipm,DIY,2023,81.09,RLPPD25,
+ipm,Indonesia,2023,74.39,RLPPD25,
+ipm,DIY,2024,81.62,RLPPD25,
+ipm,Indonesia,2024,75.02,RLPPD25,
+ipm,DIY,2025,82.48,RLPPD25,
+ipm,Indonesia,2025,75.9,RLPPD25,
+uhh,DIY,2021,75.04,RLPPD25,
+hls,DIY,2021,15.64,RLPPD25,
+rls,DIY,2021,9.64,RLPPD25,
+pengeluaran_pk,DIY,2021,14111,RLPPD25,
+uhh,DIY,2022,75.08,RLPPD25,
+hls,DIY,2022,15.65,RLPPD25,
+rls,DIY,2022,9.75,RLPPD25,
+pengeluaran_pk,DIY,2022,14482,RLPPD25,
+uhh,DIY,2023,75.18,RLPPD25,
+hls,DIY,2023,15.66,RLPPD25,
+rls,DIY,2023,9.83,RLPPD25,
+pengeluaran_pk,DIY,2023,14924,RLPPD25,
+uhh,DIY,2024,75.36,RLPPD25,
+hls,DIY,2024,15.7,RLPPD25,
+rls,DIY,2024,9.92,RLPPD25,
+pengeluaran_pk,DIY,2024,15361,RLPPD25,
+uhh,DIY,2025,75.64,RLPPD25,
+hls,DIY,2025,15.78,RLPPD25,
+rls,DIY,2025,10.2,RLPPD25,
+pengeluaran_pk,DIY,2025,15855,RLPPD25,
+ipm,Kulon Progo,2020,74.46,BJ_IPM,
+ipm,Kulon Progo,2021,74.71,BJ_IPM,
+ipm,Kulon Progo,2022,75.46,BJ_IPM,
+ipm,Kulon Progo,2023,75.79,BJ_IPM,
+ipm,Bantul,2020,80.01,BJ_IPM,
+ipm,Bantul,2021,80.28,BJ_IPM,
+ipm,Bantul,2022,80.69,BJ_IPM,
+ipm,Bantul,2023,81.39,BJ_IPM,
+ipm,Gunungkidul,2020,69.98,BJ_IPM,
+ipm,Gunungkidul,2021,70.16,BJ_IPM,
+ipm,Gunungkidul,2022,70.96,BJ_IPM,
+ipm,Gunungkidul,2023,71.24,BJ_IPM,
+ipm,Sleman,2020,83.84,BJ_IPM,
+ipm,Sleman,2021,84.0,BJ_IPM,
+ipm,Sleman,2022,84.31,BJ_IPM,
+ipm,Sleman,2023,84.77,BJ_IPM,
+ipm,Kota Yogyakarta,2020,86.61,BJ_IPM,
+ipm,Kota Yogyakarta,2021,87.18,BJ_IPM,
+ipm,Kota Yogyakarta,2022,87.69,BJ_IPM,
+ipm,Kota Yogyakarta,2023,88.28,BJ_IPM,
+ipm,Kota Yogyakarta,2024,89.1,BPS_IPM24N,
+ipm,Kota Yogyakarta,2025,89.53,RLPPD25,
+ipm,Sleman,2025,86.53,RLPPD25,"teks RLPPD 86,53; grafik 86,35"
+ipm,Bantul,2025,83.03,RLPPD25,
+ipm,Kulon Progo,2025,76.97,RLPPD25,
+ipm,Gunungkidul,2025,73.13,RLPPD25,
+tpt,DIY,2023-08,3.69,BPS_TPT_AGS24,"diturunkan: 3,48 + 0,21 poin"
+tpt,DIY,2024-08,3.48,BPS_TPT_AGS24,
+tpt,DIY,2025-08,3.46,BPS_TPT_AGS25,
+tpt,DIY,2025-11,3.3,RLPPD25,
+tpak,DIY,2025-08,74.74,BPS_TPT_AGS25,
+pekerja_formal,DIY,2025-08,46.03,BPS_TPT_AGS25,
+tpt,Kota Yogyakarta,2025-08,5.72,RJ_TPT25,periode Agustus diasumsikan (Sakernas tahunan kab/kota)
+tpt,Sleman,2025-08,4.07,RJ_TPT25,periode Agustus diasumsikan (Sakernas tahunan kab/kota)
+tpt,Bantul,2025-08,3.57,RJ_TPT25,periode Agustus diasumsikan (Sakernas tahunan kab/kota)
+tpt,Gunungkidul,2025-08,2.15,RJ_TPT25,periode Agustus diasumsikan (Sakernas tahunan kab/kota)
+tpt,Kulon Progo,2025-08,2.14,RJ_TPT25,periode Agustus diasumsikan (Sakernas tahunan kab/kota)
+pertumbuhan,DIY,2021,5.53,RLPPD25,
+pertumbuhan,DIY,2022,5.15,RLPPD25,
+pertumbuhan,DIY,2023,5.07,RLPPD25,
+pertumbuhan,DIY,2024,5.03,RLPPD25,
+pertumbuhan,DIY,2025,5.49,RLPPD25,
+pdrb_kapita,DIY,2020,38.32,RLPPD25,
+pdrb_kapita,DIY,2021,40.62,RLPPD25,
+pdrb_kapita,DIY,2022,44.85,RLPPD25,
+pdrb_kapita,DIY,2023,48.54,RLPPD25,
+pdrb_kapita,DIY,2024,51.47,RLPPD25,
+pdrb_kapita,DIY,2025,55.04,RLPPD25,
+pdrb_adhk_q,DIY,2024-Q1,30.681,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2024-Q2,30.937,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2024-Q3,31.033,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2024-Q4,31.939,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2025-Q1,32.249,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2025-Q2,32.64,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2025-Q3,32.708,RLPPD25,triliun Rp
+pdrb_adhk_q,DIY,2025-Q4,33.838,RLPPD25,triliun Rp
+pdrb_adhb,DIY,2025,208.134,RLPPD25,triliun Rp
+umk,Kota Yogyakarta,2025,2655041.81,DETIK_UMK25,
+umk,Sleman,2025,2466514.86,DETIK_UMK25,
+umk,Bantul,2025,2360533.0,DETIK_UMK25,
+umk,Kulon Progo,2025,2351239.85,DETIK_UMK25,
+umk,Gunungkidul,2025,2330263.67,DETIK_UMK25,
+umk,Kota Yogyakarta,2026,2827593,DETIK_UMK26,
+umk,Sleman,2026,2624387,DETIK_UMK26,
+umk,Bantul,2026,2509001,DETIK_UMK26,
+umk,Kulon Progo,2026,2504520,DETIK_UMK26,
+umk,Gunungkidul,2026,2468378,DETIK_UMK26,
+ump,DIY,2026,2417495,DETIK_UMK26,
+penduduk,Kota Yogyakarta,2025,415779,RLPPD25,Dukcapil 31 Des 2025
+penduduk,Sleman,2025,1135496,RLPPD25,Dukcapil 31 Des 2025
+penduduk,Bantul,2025,985142,RLPPD25,Dukcapil 31 Des 2025
+penduduk,Kulon Progo,2025,445318,RLPPD25,Dukcapil 31 Des 2025
+penduduk,Gunungkidul,2025,780806,RLPPD25,Dukcapil 31 Des 2025
+hotel,Kulon Progo,2024,65,RLPPD25,BPS DIY
+hotel,Kulon Progo,2025,66,RLPPD25,BPS DIY
+hotel,Bantul,2024,385,RLPPD25,BPS DIY
+hotel,Bantul,2025,403,RLPPD25,BPS DIY
+hotel,Gunungkidul,2024,156,RLPPD25,BPS DIY
+hotel,Gunungkidul,2025,172,RLPPD25,BPS DIY
+hotel,Sleman,2024,688,RLPPD25,BPS DIY
+hotel,Sleman,2025,722,RLPPD25,BPS DIY
+hotel,Kota Yogyakarta,2024,706,RLPPD25,BPS DIY
+hotel,Kota Yogyakarta,2025,707,RLPPD25,BPS DIY
+investasi,Bantul,2023,687.29,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Bantul,2024,727.12,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Bantul,2025,754.87,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Gunungkidul,2023,192.26,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Gunungkidul,2025,157.25,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kulon Progo,2023,242.39,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kulon Progo,2024,192.02,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kulon Progo,2025,527.16,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Sleman,2023,3647.99,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Sleman,2024,2291.44,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Sleman,2025,4807.95,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kota Yogyakarta,2023,926.48,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kota Yogyakarta,2024,867.7,RLPPD25,miliar Rp; DPMPTSP DIY
+investasi,Kota Yogyakarta,2025,2190.49,RLPPD25,miliar Rp; DPMPTSP DIY
+wisman,DIY,2025-01,14826,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-01,716618,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-02,14186,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-02,557967,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-03,9883,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-03,260706,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-04,16336,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-04,696157,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-05,22107,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-05,727480,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-06,27909,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-06,695581,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-07,35611,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-07,749399,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-08,34509,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-08,626160,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-09,26945,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-09,594098,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-10,23745,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-10,685544,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-11,20174,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-11,692783,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisman,DIY,2025-12,18112,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY
+wisnus,DIY,2025-12,881759,RLPPD25,hotel bintang + nonbintang; Dinas Pariwisata DIY

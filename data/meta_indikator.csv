@@ -1,0 +1,26 @@
+kode,nama,satuan,arah,sdg,tema
+p0,Persentase penduduk miskin (P0),%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+jml_miskin,Jumlah penduduk miskin,ribu jiwa,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p0_kota,P0 perkotaan,%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p0_desa,P0 perdesaan,%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+gk,Garis kemiskinan,ribu Rp/kapita/bulan,netral,SDG 1.2.1,Kemiskinan & Ketimpangan
+gini,Gini ratio pengeluaran,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+ipm,Indeks Pembangunan Manusia,indeks,naik_baik,SDG 3/4/8,Modal Manusia
+uhh,Umur harapan hidup saat lahir,tahun,naik_baik,SDG 3,Modal Manusia
+hls,Harapan lama sekolah,tahun,naik_baik,SDG 4.1,Modal Manusia
+rls,Rata-rata lama sekolah,tahun,naik_baik,SDG 4.1,Modal Manusia
+pengeluaran_pk,Pengeluaran riil per kapita disesuaikan,ribu Rp PPP/tahun,naik_baik,SDG 8,Modal Manusia
+tpt,Tingkat pengangguran terbuka,%,turun_baik,SDG 8.5.2,Ketenagakerjaan
+tpak,Tingkat partisipasi angkatan kerja,%,naik_baik,SDG 8.5,Ketenagakerjaan
+pekerja_formal,Pekerja kegiatan formal,%,naik_baik,SDG 8.3.1,Ketenagakerjaan
+pertumbuhan,Pertumbuhan ekonomi (c-to-c),%,naik_baik,SDG 8.1.1,Ekonomi
+pdrb_kapita,PDRB per kapita ADHB,juta Rp,naik_baik,SDG 8.1.1,Ekonomi
+pdrb_adhk_q,PDRB ADHK triwulanan,triliun Rp,naik_baik,SDG 8.1,Ekonomi
+pdrb_adhb,PDRB ADHB,triliun Rp,naik_baik,SDG 8.1,Ekonomi
+umk,Upah minimum kabupaten/kota,Rp/bulan,naik_baik,SDG 8.5 / 10.4,Upah & Investasi
+ump,Upah minimum provinsi,Rp/bulan,naik_baik,SDG 8.5 / 10.4,Upah & Investasi
+penduduk,Jumlah penduduk,jiwa,netral,-,Wilayah
+hotel,Jumlah hotel & akomodasi,unit,naik_baik,SDG 8.9,Pariwisata
+investasi,Realisasi investasi,miliar Rp,naik_baik,SDG 9 / 17,Upah & Investasi
+wisman,Tamu asing menginap (hotel),orang,naik_baik,SDG 8.9,Pariwisata
+wisnus,Tamu domestik menginap (hotel),orang,naik_baik,SDG 8.9,Pariwisata
