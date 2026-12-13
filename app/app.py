@@ -9,7 +9,7 @@ from pathlib import Path
 
 import html
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 import numpy as np
 import pandas as pd
@@ -24,6 +24,7 @@ import tema as TM  # noqa: E402
 st.set_page_config(page_title="Jogja Inklusif · Dashboard Pembangunan DIY", page_icon="🏯", layout="wide",
                    initial_sidebar_state="expanded")
 st.markdown(TM.CSS, unsafe_allow_html=True)
+st.markdown(TM.CSS2, unsafe_allow_html=True)
 A.WARNA.update(TM.WARNA_KAB)
 
 INK, INK2, GRID = TM.INK, TM.INK2, TM.GRID
@@ -117,19 +118,46 @@ def lp(kode: str) -> str:
 
 HALAMAN = ["🏯  Pendhapa · Ringkasan", "📉  Kemiskinan & Ketimpangan", "🗺️  Kesenjangan Wilayah",
            "🧭  Indeks Kerentanan", "💼  Ekonomi, Upah & Wisata", "🧪  Simulasi Kebijakan", "📜  Data & Metodologi"]
-with st.sidebar:
-    st.markdown(f"""<div class='brand'>{TM.GUNUNGAN}
-        <div class='judul'>Jogja Inklusif</div>
-        <div class='aksara'>ꦔꦪꦺꦴꦒꦾꦏꦂꦠ</div>
-        <div class='sub'>Dashboard Pembangunan DIY</div></div>""", unsafe_allow_html=True)
-    hal = HALAMAN.index(st.radio("Navigasi", HALAMAN, label_visibility="collapsed"))
-    st.markdown("""<div class='motto'><b>Hamemayu Hayuning Bawana</b>
-        memperindah keindahan dunia: pembangunan yang merata bagi seluruh warga
-        <br><br>Sumber utama: Badan Pusat Statistik Provinsi D.I. Yogyakarta</div>""", unsafe_allow_html=True)
+if "nav" not in st.session_state:
+    st.session_state.nav = HALAMAN[0]
 
-# ticker kabar data (dari narasi otomatis)
-_kabar = [re.sub(r"\*\*(.+?)\*\*", r"\1", x) for x in A.narasi(df, T)]
-st.markdown("<div class='ticker'><div class='lbl'>📣 Kabar Data</div><div class='jalan'><div class='isi'>"
+
+def ke(i: int) -> None:
+    st.session_state.nav = HALAMAN[i]
+
+
+with st.sidebar:
+    st.markdown("<div class='menu-lbl'>MENU UTAMA</div>", unsafe_allow_html=True)
+    hal = HALAMAN.index(st.radio("Navigasi", HALAMAN, key="nav", label_visibility="collapsed"))
+    st.markdown("""<div class='menu-lbl' style='margin-top:18px'>TAUTAN PENTING</div><div class='tautan'>
+      <a href='https://yogyakarta.bps.go.id' target='_blank'>📊 BPS Provinsi D.I. Yogyakarta</a>
+      <a href='https://webapi.bps.go.id/developer/' target='_blank'>🔗 BPS WebAPI</a>
+      <a href='https://github.com/manggalayoga10/Tugas-Business-Inteligence' target='_blank'>💻 Kode & data (GitHub)</a>
+      </div>""", unsafe_allow_html=True)
+    st.markdown(f"""<div class='istimewa'>{TM.GUNUNGAN}<div class='t'>Yogyakarta<br>Istimewa</div>
+      <div class='aksara' style='font-family:Noto Sans Javanese;color:{TM.EMAS}'>ꦔꦪꦺꦴꦒꦾꦏꦂꦠ</div>
+      <div class='s'>Hamemayu Hayuning Bawana</div></div>""", unsafe_allow_html=True)
+
+# ---------------------------------------------------------------- top bar
+_wib = datetime.now(timezone(timedelta(hours=7)))
+_hari = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"][_wib.weekday()]
+_pasaran = ["Legi", "Pahing", "Pon", "Wage", "Kliwon"][((_wib.date() - date(1900, 1, 1)).days + 1) % 5]  # 17-08-1945 = Jumat Legi
+_bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September",
+          "Oktober", "November", "Desember"]
+_tgl = f"{_hari} {_pasaran}, {_wib.day} {_bulan[_wib.month - 1]} {_wib.year}"
+st.markdown(f"""<div class='topbar'><div class='lg'>{TM.GUNUNGAN}</div>
+  <div><div class='t1'>JOGJA INKLUSIF</div><div class='t2'>Dashboard Wilayah &amp; Statistik Pembangunan D.I. Yogyakarta</div>
+  <div class='t3'>Hamemayu Hayuning Bawana</div></div>
+  <div class='kanan'><b>{_tgl}</b>Data: BPS Provinsi D.I. Yogyakarta<br>
+  <span class='badge-tugas'>Proyek Tugas Business Intelligence · bukan produk resmi Pemda</span></div></div>""",
+            unsafe_allow_html=True)
+
+# ticker warta (temuan otomatis + rilis data terbaru)
+_rilis = [f"Rilis BPS: kemiskinan DIY {A.label_periode(A.terakhir(df, 'p0', 'DIY').periode)} "
+          f"{A.terakhir(df, 'p0', 'DIY').nilai:.2f}%".replace(".", ","),
+          f"Rilis BPS: TPT kab/kota {lp('tpt')} tersedia", f"Rilis BPS: IPM kab/kota {lp('ipm')} tersedia"]
+_kabar = _rilis + [re.sub(r"\*\*(.+?)\*\*", r"\1", x) for x in A.narasi(df, T)]
+st.markdown("<div class='ticker'><div class='lbl'>📢 WARTA TERKINI</div><div class='jalan'><div class='isi'>"
             + "".join(f"<span><i>◆</i>{html.escape(k)}</span>" for k in _kabar) + "</div></div></div>",
             unsafe_allow_html=True)
 
@@ -165,59 +193,122 @@ if hal == 0:
     tpt, tptb = _t.iloc[-1], _t.iloc[-2]
     pe = A.terakhir(df, "pertumbuhan", "DIY")
     pek = A.terakhir(df, "pdrb_kapita", "DIY")
-    kiri, kanan = st.columns([2.4, 1])
-    kiri.markdown(f"""<div class='hero'><div class='bingkai'></div><div class='langit'>{TM.SKYLINE}</div>
-      <div class='kecil'>Daerah Istimewa Yogyakarta</div>
-      <h1>Dashboard Pembangunan Inklusif</h1>
-      <p>Dari <b>serapan anggaran</b> ke <b>dampak bagi warga</b>: kemiskinan, ketimpangan, modal manusia,
-      pekerjaan, upah, dan pariwisata di lima kabupaten/kota, lengkap dengan proyeksi dan peringatan dini.</p>
-      <span class='pill'>Data resmi BPS 2018–2026</span><span class='pill'>5 kabupaten/kota</span>
-      <span class='pill'>{len(df):,} titik data</span><span class='pill'>Terhubung SDGs</span></div>""",
-                   unsafe_allow_html=True)
-    bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September",
-             "Oktober", "November", "Desember"]
-    hr = date.today()
-    kanan.markdown(f"""<div class='salam'><div class='tgl'>{hr.day} {bulan[hr.month - 1]} {hr.year}</div>
-      <div class='sugeng'>Sugeng Rawuh</div><div class='aks'>ꦱꦸꦒꦼꦁꦫꦮꦸꦃ</div>
-      {TM.peta_svg(geo)}<div class='tgl'>Kulon Progo · Bantul · Gunungkidul · Sleman · Kota Yogyakarta</div></div>""",
-                   unsafe_allow_html=True)
+    jam = _wib.hour
+    salam = ("Sugeng Enjing", "ꦱꦸꦒꦼꦁꦌꦚ꧀ꦗꦶꦁ") if 4 <= jam < 11 else ("Sugeng Siang", "ꦱꦸꦒꦼꦁꦱꦶꦪꦁ") if jam < 15 \
+        else ("Sugeng Sonten", "ꦱꦸꦒꦼꦁꦱꦺꦴꦤ꧀ꦠꦼꦤ꧀") if jam < 18 else ("Sugeng Dalu", "ꦱꦸꦒꦼꦁꦢꦭꦸ")
+    sud = "".join(f"<div class='sudut {k}'></div>" for k in ("tl", "tr", "bl", "br"))
+    kiri, kanan = st.columns([2.45, 1])
+    kiri.markdown(f"""<div class='hero2'><div class='scene'>{TM.HERO_SCENE}</div>{sud}
+      <div class='teks'><h1>Dashboard Wilayah<br>D.I. Yogyakarta</h1>
+      <div class='s1'>Statistik pembangunan inklusif lima kabupaten/kota berbasis data resmi BPS</div>
+      <div class='s2'>Nguri-uri kabudayan, mbangun Ngayogyakarta ingkang istimewa</div>
+      <div style='margin-top:10px'><span class='pill'>BPS 2018–2026</span><span class='pill'>{len(df):,} titik data</span></div></div></div>""", unsafe_allow_html=True)
+    kanan.markdown(f"""<div class='salam2'><div class='tgl'>{_tgl} · Yogyakarta</div>
+      <div class='sg'>{salam[0]}</div><div class='aks'>{salam[1]}</div>
+      <div class='ket'>Kemiskinan DIY kini <b>{p0.nilai:.2f}%</b>, pertama kali satu digit dalam seri BPS 2018–2026.</div>
+      <div class='segel'>{TM.SEGEL}</div></div>""", unsafe_allow_html=True)
     st.write("")
-    sp = lambda k: A.seri(df, k, "DIY").nilai.tolist()[-8:]  # noqa: E731
+
+    pend = A.seri(df, "penduduk", A.KABKOTA)
+    wis = A.seri(df, "wisnus", "DIY").nilai.sum() + A.seri(df, "wisman", "DIY").nilai.sum()
     d1, k1 = arah_delta(p0.nilai - p0b.nilai, False)
-    d2, k2 = arah_delta(g.nilai - gb.nilai, False)
     d3, k3 = arah_delta(ipm.nilai - ipmb.nilai, True)
-    d4, k4 = arah_delta(tpt.nilai - tptb.nilai, False)
+
+    def kpi2(ik: str, label: str, nilai: str, satuan: str, delta: str, kelas: str, per: str) -> str:
+        return (f"<div class='kpi2'><div class='ik'>{TM.IKON[ik]}</div><div><div class='lbl'>{label}</div>"
+                f"<div class='val'>{nilai} <small>{satuan}</small></div><div class='dl {kelas}'>{delta}</div>"
+                f"<div class='per'>{per}</div></div></div>")
+
     kartu = [
-        ("Kemiskinan", A.label_periode(p0.periode), f"{p0.nilai:.2f}%", f"{d1} {abs(p0.nilai - p0b.nilai):.2f} pp vs {A.label_periode(p0b.periode)}", k1,
-         ("rgba(217,169,63,0.32)", "#d9a93f", "rgba(217,169,63,0.25)"), sp("p0")),
-        ("Gini ratio", A.label_periode(g.periode), f"{g.nilai:.3f}", f"{d2} {abs(g.nilai - gb.nilai):.3f} vs {A.label_periode(gb.periode)}", k2,
-         ("rgba(181,69,47,0.40)", "#e0735c", "rgba(181,69,47,0.25)"), sp("gini")),
-        ("Indeks Pembangunan Manusia", ipm.periode, f"{ipm.nilai:.2f}", f"{d3} {abs(ipm.nilai - ipmb.nilai):.2f} vs {ipmb.periode}", k3,
-         ("rgba(47,143,107,0.42)", "#3fc495", "rgba(47,143,107,0.25)"), sp("ipm")),
-        ("Pengangguran terbuka", A.label_periode(tpt.periode), f"{tpt.nilai:.2f}%", f"{d4} {abs(tpt.nilai - tptb.nilai):.2f} pp vs {A.label_periode(tptb.periode)}", k4,
-         ("rgba(59,79,168,0.50)", "#7d8ff0", "rgba(59,79,168,0.30)"), [x for x in _t.nilai.tolist()[-8:]]),
-        ("Pertumbuhan ekonomi", pe.periode, f"{pe.nilai:.2f}%", f"PDRB/kapita Rp{pek.nilai:.1f} jt ({pek.periode})", "",
-         ("rgba(138,90,43,0.55)", "#d49a5e", "rgba(138,90,43,0.30)"), sp("pertumbuhan")),
+        kpi2("penduduk", "Total Penduduk", f"{pend.nilai.sum():,.0f}".replace(",", "."), "jiwa",
+             "5 kabupaten/kota", "", "Dukcapil, 31 Des 2025"),
+        kpi2("lumbung", "Penduduk Miskin", f"{p0.nilai:.2f}".replace(".", ","), "%",
+             f"{d1} {abs(p0.nilai - p0b.nilai):.2f} pp vs {A.label_periode(p0b.periode)}".replace(".", ","), k1,
+             f"{A.terakhir(df, 'jml_miskin', 'DIY').nilai:,.2f} ribu jiwa · {A.label_periode(p0.periode)}".replace(",", "X").replace(".", ",").replace("X", ".")),
+        kpi2("blangkon", "Indeks Pembangunan Manusia", f"{ipm.nilai:.2f}".replace(".", ","), "",
+             f"{d3} {abs(ipm.nilai - ipmb.nilai):.2f} vs {ipmb.periode}".replace(".", ","), k3, f"Kategori sangat tinggi · {ipm.periode}"),
+        kpi2("topeng", "Tamu Hotel (Wisatawan)", f"{wis / 1e6:.2f}".replace(".", ","), "juta",
+             "puncak Des · lembah Mar", "", "Hotel bintang & nonbintang, 2025"),
     ]
-    for col, k in zip(st.columns(5), kartu):
-        col.markdown(kartu_kpi(*k), unsafe_allow_html=True)
+    for col, k in zip(st.columns(4), kartu):
+        col.markdown(k, unsafe_allow_html=True)
     st.write("")
-    kiri, kanan = st.columns([1.7, 1])
-    with kiri.container(border=True):
+
+    c1, c2, c3 = st.columns([1.15, 1.15, 1])
+    with c1:
+        jm = A.nilai_kab(df, "jml_miskin")
+        fig = go.Figure(go.Pie(labels=jm.index, values=jm.values, hole=.62, sort=False,
+                               marker=dict(colors=[A.WARNA[w] for w in jm.index], line=dict(color=TM.NAVY_2, width=3)),
+                               textinfo="percent", textfont=dict(color="#0b1730", size=12),
+                               hovertemplate="%{label}: <b>%{value:.2f} ribu jiwa</b> (%{percent})<extra></extra>"))
+        fig.add_annotation(text=f"<b>{jm.sum():.0f}</b><br>ribu jiwa", showarrow=False,
+                           font=dict(color=TM.EMAS_MUDA, size=16, family="Cormorant Garamond"))
+        fig.update_layout(title=f"Sebaran penduduk miskin ({lp('jml_miskin')})",
+                          legend=dict(orientation="h", y=-0.08, x=0), hovermode="closest")
+        st.plotly_chart(gaya(fig, 330), width="stretch")
+    with c2.container(border=True):
+        st.markdown(TM.judul("Linimasa capaian data"), unsafe_allow_html=True)
+        g_s = A.seri(df, "gini", "DIY")
+        lini = [
+            (f"Kemiskinan DIY {p0.nilai:.2f}%", A.label_periode(p0.periode), "Satu digit"),
+            (f"Kemiskinan Gunungkidul {T.p0['Gunungkidul']:.2f}%", lp("p0"), "Prioritas"),
+            (f"TPT DIY {tpt.nilai:.2f}%", A.label_periode(tpt.periode), "Sakernas"),
+            (f"IPM DIY {ipm.nilai:.2f}", ipm.periode, "Sangat tinggi"),
+            (f"Gini DIY {g_s.iloc[-1].nilai:.3f}", A.label_periode(g_s.iloc[-1].periode), "Ketimpangan"),
+        ]
+        st.markdown("<div class='lini'>" + "".join(
+            f"<div class='it'><div><div class='j'>{j}</div><div class='w'>{w}</div></div><div class='tag'>{t}</div></div>"
+            for j, w, t in lini) + "</div>", unsafe_allow_html=True)
+    with c3.container(border=True):
+        st.markdown(TM.judul("Peringatan dini"), unsafe_allow_html=True)
+        ew = A.peringatan_dini(df, T)
+        ew = ew[ew.Status.str.contains("Kritis|Waspada")].head(5)
+        st.markdown("".join(
+            f"<div class='sinyal'><div class='ik'>{r.Status.split()[0]}</div><div><div class='t'>{r.Wilayah}</div>"
+            f"<div class='s'>{r.Indikator}: {r.Nilai} · {r.Status.split(' ', 1)[1]}</div></div></div>"
+            for r in ew.itertuples()), unsafe_allow_html=True)
+
+    c1, c2, c3 = st.columns([1.15, 1.15, 1])
+    with c1:
+        wn = A.seri(df, "wisnus", "DIY")
+        fig = go.Figure(go.Bar(x=wn.periode.map(lambda p: A.label_periode(p)[:3]), y=wn.nilai / 1e3, cliponaxis=False,
+                               marker_color=TM.EMAS, marker_line=dict(color=TM.NAVY_2, width=2),
+                               hovertemplate="%{x}: <b>%{y:,.0f} rb</b> tamu domestik<extra></extra>"))
+        fig.update_layout(title="Tamu domestik per bulan, 2025 (ribu)", hovermode="closest")
+        fig.update_xaxes(tickangle=0, tickfont=dict(size=10))
+        st.plotly_chart(gaya(fig, 300, legend=False), width="stretch")
+    with c2.container(border=True):
+        st.markdown(TM.judul("Aksi cepat"), unsafe_allow_html=True)
+        aksi = [("🗺️ Peta wilayah", 2), ("🧭 Indeks rentan", 3), ("🧪 Simulasi", 5),
+                ("📉 Kemiskinan", 1), ("💼 Upah & wisata", 4), ("📜 Sumber data", 6)]
+        for baris in (aksi[:2], aksi[2:4], aksi[4:]):
+            for col, (lbl, i) in zip(st.columns(2), baris):
+                col.button(lbl, key=f"aksi{i}", on_click=ke, args=(i,))
+    with c3:
+        idx = []
+        for kode, nama in [("p0", "Kemiskinan"), ("tpt", "Pengangguran"), ("gini", "Gini")]:
+            x = A.seri(df, kode, "DIY")
+            x = x[x.periode.str.endswith("-03" if kode != "tpt" else "-08")]
+            x = x[x.waktu >= 2019]
+            idx.append(x.assign(wilayah=nama, nilai=x.nilai / x.nilai.iloc[0] * 100))
+        fig = go.Figure()
+        for (nama, gx), col in zip(pd.concat(idx).groupby("wilayah", sort=False), [TM.EMAS_MUDA, "#338ced", "#e76624"]):
+            fig.add_trace(go.Scatter(x=gx.waktu, y=gx.nilai, name=nama, mode="lines+markers", line=dict(color=col, width=2),
+                                     marker=dict(size=7, line=dict(color=TM.NAVY_2, width=2)),
+                                     hovertemplate="%{y:.1f}<extra>" + nama + "</extra>"))
+        fig.add_hline(y=100, line=dict(color=INK2, dash="dot", width=1))
+        fig.update_layout(title="Kinerja (indeks 2019 = 100)")
+        fig = gaya(fig, 300)
+        fig.update_layout(legend=dict(orientation="h", y=-0.15, x=0))
+        fig.update_xaxes(tickvals=[2019, 2021, 2023, 2025], ticktext=["2019", "2021", "2023", "2025"])
+        st.plotly_chart(fig, width="stretch")
+
+    with st.container(border=True):
         st.markdown(TM.judul("Temuan otomatis"), unsafe_allow_html=True)
         st.caption("Ditulis oleh aturan analitik dari data, sehingga ikut berubah saat data BPS diperbarui.")
         st.markdown("<ul class='insight'>" + "".join(
             "<li>" + re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", html.escape(x)) + "</li>"
             for x in A.narasi(df, T)) + "</ul>", unsafe_allow_html=True)
-    with kanan.container(border=True):
-        st.markdown(TM.judul("Sinyal peringatan dini"), unsafe_allow_html=True)
-        ew = A.peringatan_dini(df, T)
-        ew = ew[ew.Status.str.contains("Kritis|Waspada|Perhatian")].head(9)
-        st.markdown("".join(
-            f"<div class='sinyal'><div class='ik'>{r.Status.split()[0]}</div><div><div class='t'>{r.Wilayah} · "
-            f"{r.Indikator}: {r.Nilai}</div><div class='s'>{r.Status.split(' ', 1)[1]} · {r.Pembanding}</div></div></div>"
-            for r in ew.itertuples()), unsafe_allow_html=True)
-        st.caption("🔴 Kritis ≥ 3 pp di atas DIY · 🟠 Waspada · 🟡 Perhatian. Ambang di `analytics.py`.")
 
 # ================================================= KEMISKINAN & KETIMPANGAN
 if hal == 1:

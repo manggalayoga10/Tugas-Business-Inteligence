@@ -22,13 +22,27 @@ investasi, dan pariwisata per kabupaten/kota.
 
 ### Desain bernuansa Jawa–Ngayogyakarta
 
-Tema visual di `app/tema.py`: latar biru malam keraton dengan motif **kawung**,
-aksen **emas prada** dan **coklat sogan**, garis **parang** pada kartu, logo
-**gunungan**, siluet **Tugu Golong Gilig–Merapi–joglo** pada banner,
-tulisan **aksara Jawa** (ꦔꦪꦺꦴꦒꦾꦏꦂꦠ, ꦱꦸꦒꦼꦁꦫꦮꦸꦃ), motto *Hamemayu Hayuning
-Bawana*, serta ticker "Kabar Data". Semua ornamen digambar ulang sebagai SVG
-garis (tanpa foto berhak cipta). Warna grafik kab/kota tetap tervalidasi aman
-buta warna pada latar gelap.
+Tema visual "sakral" di `app/tema.py`: latar biru malam keraton dengan motif
+**kawung**, aksen **emas prada** dan **coklat sogan**, garis **parang** dan
+**tumpal** pada kartu, serta ornamen sudut. Isinya:
+
+- **Bilah atas** dengan logo **gunungan**, tanggal Jawa lengkap dengan
+  **pasaran** (Legi–Kliwon), dan label *proyek tugas, bukan produk resmi Pemda*.
+- **Warta Terkini**, ticker rilis BPS dan temuan otomatis.
+- **Hero Pendhapa** bergambar langit senja, **Merapi**, **kraton**,
+  **Tugu Golong Gilig**, dan dua penari **wayang**, ditambah kartu salam
+  beraksara Jawa dengan medali **ISTIMEWA**.
+- **Kartu KPI** berikon budaya (blangkon, caping, lumbung, topeng), donut
+  sebaran penduduk miskin, linimasa capaian, umpan peringatan dini,
+  **aksi cepat** ke tiap halaman, dan grafik kinerja berindeks 2019=100.
+- **Sidebar** dengan gunungan "Yogyakarta Istimewa", aksara Jawa, dan motto
+  *Hamemayu Hayuning Bawana*.
+
+Semua ornamen digambar sendiri sebagai SVG (tanpa foto berhak cipta dan tanpa
+lambang resmi Pemda DIY). Angka tetap dari BPS, bukan angka contoh mockup.
+Warna grafik kab/kota tervalidasi aman buta warna pada latar gelap.
+
+![Kesenjangan](docs/img/hal2.png)
 
 ![Kemiskinan](docs/img/hal1.png)
 

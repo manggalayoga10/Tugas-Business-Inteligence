@@ -251,3 +251,172 @@ ORNAMEN = f"""<svg class='orn' viewBox='0 0 26 26'><g fill='none' stroke='{EMAS}
 
 def judul(teks: str) -> str:
     return f"<div class='judul-bagian'>{ORNAMEN}<h3>{html.escape(teks)}</h3></div>"
+
+
+# =================================================================== v2: nuansa sakral
+def _wayang(x: float, flip: bool = False, skala: float = 1.0, warna: str = EMAS, tanah: float = 250) -> str:
+    """Siluet wayang kulit bergaya (kepala bermahkota, lengan panjang bertuding, kain dodot, gapit)."""
+    t = f"translate({x},{tanah - 250 * skala}) scale({-skala if flip else skala},{skala})"
+    lubang = "".join(f"<circle cx='{cx}' cy='{cy}' r='1.4' fill='{NAVY}'/>" for cx, cy in
+                     [(0, 112), (-4, 122), (4, 122), (0, 132), (-6, 142), (6, 142), (0, 152), (-3, 170), (3, 170), (0, 186)])
+    return f"""<g transform='{t}'>
+<path d='M0 214 V250' stroke='{warna}' stroke-width='2'/>
+<path d='M-10 60 C-14 44 -6 30 4 26 C6 18 12 14 18 18 C14 24 16 30 12 34 C18 38 18 46 14 54 L6 64 Z' fill='{warna}'/>
+<path d='M2 60 C10 62 14 70 12 80 L22 84 L10 88 C6 92 2 94 -2 92 Z' fill='{warna}'/>
+<path d='M-8 92 C-16 96 -18 110 -16 128 L-20 200 L-34 214 L30 214 L18 196 L16 130 C18 112 14 98 6 92 Z' fill='{warna}'/>
+<path d='M-14 104 C-34 120 -44 140 -52 166 L-58 176' stroke='{warna}' stroke-width='5' fill='none' stroke-linecap='round'/>
+<path d='M-58 176 L-70 236' stroke='{warna}' stroke-width='1.6'/>
+<path d='M12 102 C34 96 52 82 70 62 L78 56' stroke='{warna}' stroke-width='5' fill='none' stroke-linecap='round'/>
+<path d='M78 56 L96 120' stroke='{warna}' stroke-width='1.6'/>
+<path d='M-34 214 C-20 222 18 222 30 214' fill='none' stroke='{warna}' stroke-width='2'/>
+{lubang}</g>"""
+
+
+HERO_SCENE = f"""<svg viewBox='0 0 900 300' preserveAspectRatio='xMaxYMax slice' xmlns='http://www.w3.org/2000/svg'>
+<defs>
+<linearGradient id='langit' x1='0' y1='0' x2='0' y2='1'>
+<stop offset='0' stop-color='#0b1730'/><stop offset='.5' stop-color='#2a2347'/>
+<stop offset='.8' stop-color='#8a4b2a'/><stop offset='1' stop-color='#d9a93f'/></linearGradient>
+<radialGradient id='surya' cx='.72' cy='.86' r='.32'><stop offset='0' stop-color='#f3d68a' stop-opacity='.85'/>
+<stop offset='1' stop-color='#f3d68a' stop-opacity='0'/></radialGradient>
+<linearGradient id='emas' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{EMAS_MUDA}'/><stop offset='1' stop-color='#a77a22'/></linearGradient>
+</defs>
+<rect width='900' height='300' fill='url(#langit)'/>
+<rect width='900' height='300' fill='url(#surya)'/>
+<g fill='#f3d68a' opacity='.7'>{"".join(f"<circle cx='{x}' cy='{y}' r='{r}'/>" for x, y, r in [(520,30,1),(600,58,1.3),(660,22,1),(740,40,1.2),(820,18,1),(870,56,1.3),(560,90,.9),(700,84,.8)])}</g>
+<path d='M500 250 L650 118 C658 110 668 108 676 114 L690 126 C696 120 706 118 712 124 L880 250Z' fill='#1a1630'/>
+<path d='M650 118 C658 110 668 108 676 114 L690 126 C696 120 706 118 712 124' fill='none' stroke='{EMAS}' stroke-width='1.4' opacity='.85'/>
+<g fill='#120f22' stroke='{EMAS}' stroke-width='1.2' transform='translate(560,0)'>
+<path d='M20 250 V214 H200 V250Z'/>
+<path d='M4 216 L50 186 H170 L216 216Z'/>
+<path d='M50 186 L72 168 H148 L170 186Z'/>
+<path d='M72 168 L88 156 H132 L148 168Z'/>
+<path d='M44 250 V220 M76 250 V220 M110 250 V220 M144 250 V220 M176 250 V220' fill='none'/>
+<path d='M0 250 H220' fill='none'/>
+</g>
+<g fill='url(#emas)' transform='translate(160,36)'>
+<path d='M676 214 H724 V204 H716 V190 H684 V204 H676Z'/>
+<path d='M688 190 L692 108 H708 L712 190Z'/>
+<path d='M692 108 L695 88 H705 L708 108Z M695 88 L700 64 L705 88Z'/>
+<circle cx='700' cy='60' r='5'/>
+</g>
+<rect y='250' width='900' height='50' fill='#0b1324'/>
+<path d='M0 250 H900' stroke='{EMAS}' stroke-width='1.5'/>
+<g>{_wayang(560, False, .62, tanah=262)}{_wayang(800, True, .62, tanah=262)}</g>
+</svg>"""
+
+SEGEL = f"""<svg viewBox='0 0 120 150' xmlns='http://www.w3.org/2000/svg'>
+<defs><radialGradient id='sg' cx='.4' cy='.35' r='.7'><stop offset='0' stop-color='#fff1bf'/>
+<stop offset='.5' stop-color='{EMAS}'/><stop offset='1' stop-color='#7a5414'/></radialGradient></defs>
+<path d='M40 92 L28 146 L48 134 L60 150 L62 96Z M80 92 L92 146 L72 134 L60 150 L58 96Z' fill='#7a1f1f' stroke='{EMAS}' stroke-width='1.5'/>
+<g transform='translate(60,58)'>
+{"".join(f"<path d='M0 -52 L8 -40 L0 -30 L-8 -40Z' fill='url(#sg)' transform='rotate({a})'/>" for a in range(0, 360, 30))}
+<circle r='38' fill='url(#sg)' stroke='#fff1bf' stroke-width='1.5'/>
+<circle r='30' fill='none' stroke='#7a5414' stroke-width='1.2' stroke-dasharray='2 3'/>
+<text y='-4' text-anchor='middle' font-family='Cormorant Garamond,serif' font-size='13' font-weight='700' fill='#3b2608'>ISTIMEWA</text>
+<text y='12' text-anchor='middle' font-family='Noto Sans Javanese,serif' font-size='11' fill='#3b2608'>ꦆꦱ꧀ꦠꦶꦩꦺꦮ</text>
+</g></svg>"""
+
+
+def _ikon(isi: str) -> str:
+    return (f"<svg viewBox='0 0 48 48' width='46' height='46' fill='none' stroke='{EMAS_MUDA}' stroke-width='2' "
+            f"stroke-linecap='round' stroke-linejoin='round'>{isi}</svg>")
+
+
+IKON = {
+    # siluet peta / penduduk
+    "penduduk": _ikon("<path d='M6 30 L14 22 L20 26 L28 14 L34 20 L42 18 L40 32 L30 40 L16 38Z'/><circle cx='24' cy='27' r='3'/>"),
+    # lumbung padi (kemiskinan / kesejahteraan)
+    "lumbung": _ikon("<path d='M8 22 L24 8 L40 22Z'/><path d='M12 22 V40 H36 V22'/><path d='M20 40 V30 H28 V40'/>"
+                     "<path d='M16 16 L32 16'/>"),
+    # blangkon (modal manusia)
+    "blangkon": _ikon("<path d='M8 30 C8 16 40 16 40 30 Z'/><path d='M8 30 H40'/><path d='M36 26 C44 26 44 36 36 36'/>"
+                      "<path d='M16 22 C20 20 28 20 32 22'/>"),
+    # topeng (budaya / wisata)
+    "topeng": _ikon("<path d='M10 12 C18 6 30 6 38 12 C40 26 34 40 24 42 C14 40 8 26 10 12Z'/>"
+                    "<path d='M16 22 C18 20 21 20 22 22 M26 22 C27 20 30 20 32 22'/><path d='M20 32 C22 34 26 34 28 32'/>"
+                    "<path d='M24 8 V14'/>"),
+    # caping (pekerjaan)
+    "caping": _ikon("<path d='M4 32 L24 12 L44 32 Z'/><path d='M14 32 C14 36 34 36 34 32'/><path d='M24 12 V8'/>"),
+    # kendhi / timbangan (ketimpangan)
+    "timbang": _ikon("<path d='M24 8 V40 M14 40 H34 M10 14 H38'/><path d='M10 14 L4 26 H16Z M38 14 L32 26 H44Z'/>"),
+}
+
+SUDUT = _uri(f"""<svg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'>
+<g fill='none' stroke='{EMAS}' stroke-width='1.3'><path d='M2 32 V2 H32'/><path d='M6 28 V6 H28' stroke-opacity='.6'/>
+<path d='M6 6 C12 6 14 10 14 14 C10 14 6 12 6 6Z' fill='{EMAS}' fill-opacity='.35'/><circle cx='18' cy='18' r='1.6' fill='{EMAS}'/></g></svg>""")
+
+TUMPAL = _uri(f"""<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12' viewBox='0 0 24 12'>
+<path d='M0 12 L12 0 L24 12' fill='{EMAS}' fill-opacity='.22' stroke='{EMAS}' stroke-width='1'/>
+<circle cx='12' cy='8' r='1.3' fill='{EMAS}'/></svg>""")
+
+CSS2 = f"""
+<style>
+.topbar {{ display:flex; align-items:center; gap:16px; padding:12px 20px; margin:-6px 0 14px; border-radius:18px;
+  background: linear-gradient(90deg, rgba(11,23,48,.95), rgba(26,22,48,.92)); border:1px solid rgba(217,169,63,.45);
+  box-shadow: 0 8px 30px rgba(0,0,0,.35); position:relative; overflow:hidden; }}
+.topbar::after {{ content:""; position:absolute; left:0; right:0; bottom:0; height:12px; background-image:url("{TUMPAL}");
+  background-size:24px 12px; opacity:.7; }}
+.topbar .lg svg {{ width:46px; height:60px; filter: drop-shadow(0 0 10px rgba(217,169,63,.5)); }}
+.topbar .t1 {{ font-family:'Cinzel','Cormorant Garamond',serif; font-weight:700; letter-spacing:2px; color:{EMAS_MUDA}; font-size:22px; line-height:1.1; }}
+.topbar .t2 {{ color:{INK}; font-size:14px; }}
+.topbar .t3 {{ color:{EMAS}; font-size:12.5px; font-style:italic; font-family:'Cormorant Garamond',serif; font-size:16px; }}
+.topbar .kanan {{ margin-left:auto; text-align:right; color:{INK2}; font-size:12.5px; }}
+.topbar .kanan b {{ color:{EMAS_MUDA}; font-size:13px; display:block; }}
+.badge-tugas {{ display:inline-block; margin-top:4px; padding:3px 10px; border-radius:999px; border:1px solid rgba(217,169,63,.5);
+  color:{EMAS_MUDA}; font-size:11px; }}
+.hero2 {{ position:relative; border-radius:20px; overflow:hidden; height:300px; border:2px solid rgba(217,169,63,.75);
+  box-shadow: 0 0 0 5px rgba(11,23,48,1), 0 0 0 6px rgba(217,169,63,.35), 0 14px 40px rgba(0,0,0,.45); }}
+.hero2 .scene {{ position:absolute; inset:0; }}
+.hero2 .scene svg {{ width:100%; height:100%; }}
+.hero2 .teks {{ position:relative; z-index:2; padding:28px 34px; width:56%; height:100%;
+  background: linear-gradient(90deg, rgba(11,23,48,.95) 62%, rgba(11,23,48,0)); }}
+.hero2 .teks h1 {{ font-family:'Cinzel','Cormorant Garamond',serif !important; font-size:28px !important; line-height:1.15;
+  letter-spacing:1.5px; margin:0 0 8px !important; padding:0 !important; text-transform:uppercase;
+  background: linear-gradient(180deg,#fff1bf,{EMAS}); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }}
+.hero2 .teks .s1 {{ color:{INK}; font-size:15px; }}
+.hero2 .teks .s2 {{ color:{EMAS_MUDA}; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:16px; margin-top:4px; }}
+.hero2 .sudut, .kartu-sakral .sudut {{ position:absolute; width:34px; height:34px; background-image:url("{SUDUT}"); z-index:3; }}
+.sudut.tl {{ top:6px; left:6px; }} .sudut.tr {{ top:6px; right:6px; transform:scaleX(-1); }}
+.sudut.bl {{ bottom:6px; left:6px; transform:scaleY(-1); }} .sudut.br {{ bottom:6px; right:6px; transform:scale(-1,-1); }}
+.salam2 {{ position:relative; border-radius:20px; padding:22px 20px; height:300px;
+  background: radial-gradient(circle at 80% 30%, rgba(217,169,63,.18), transparent 55%), rgba(19,36,64,.9);
+  border:1px solid rgba(217,169,63,.45); }}
+.salam2 .tgl {{ color:{INK2}; font-size:13px; }}
+.salam2 .sg {{ font-family:'Cormorant Garamond',serif; font-size:27px; max-width:68%; color:{EMAS_MUDA}; line-height:1.05; margin-top:8px; }}
+.salam2 .aks {{ font-family:'Noto Sans Javanese',serif; color:{EMAS}; font-size:16px; }}
+.salam2 .ket {{ color:{INK}; font-size:13px; margin-top:10px; max-width:58%; }}
+.salam2 .segel {{ position:absolute; right:12px; top:48px; width:84px; filter: drop-shadow(0 6px 14px rgba(0,0,0,.5)); }}
+.kpi2 {{ position:relative; border-radius:18px; padding:16px; height:168px; display:flex; gap:12px;
+  background: linear-gradient(160deg, rgba(217,169,63,.16), rgba(19,36,64,.92) 65%); border:1px solid rgba(217,169,63,.5); }}
+.kpi2::after {{ content:""; position:absolute; left:10px; right:10px; bottom:0; height:6px; background-image:url("{PARANG}");
+  background-size:14px 7px; opacity:.45; }}
+.kpi2 .ik {{ flex:none; width:54px; height:54px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+  background: radial-gradient(circle, rgba(217,169,63,.28), rgba(217,169,63,.05)); border:1px solid rgba(217,169,63,.4); }}
+.kpi2 .lbl {{ color:{INK}; font-weight:700; font-size:14px; line-height:1.2; }}
+.kpi2 .val {{ font-family:'Cormorant Garamond',serif; color:#fff4d6; font-size:34px; font-weight:700; line-height:1.1; margin-top:4px; }}
+.kpi2 .val small {{ font-family:'Plus Jakarta Sans',sans-serif; font-size:13px; color:{INK2}; font-weight:500; }}
+.kpi2 .dl {{ font-size:12px; font-weight:600; }}
+.kpi2 .per {{ font-size:11.5px; color:{INK2}; }}
+.kpi2 .naik-baik, .kpi2 .turun-baik {{ color:#5fd39a; }} .kpi2 .naik-buruk, .kpi2 .turun-buruk {{ color:#ff8a7a; }}
+.lini {{ position:relative; padding-left:22px; }}
+.lini::before {{ content:""; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background: linear-gradient({EMAS}, rgba(217,169,63,.1)); }}
+.lini .it {{ position:relative; display:flex; justify-content:space-between; gap:10px; padding:8px 0; border-bottom:1px dashed rgba(217,169,63,.15); }}
+.lini .it::before {{ content:"◆"; position:absolute; left:-21px; top:8px; color:{EMAS}; font-size:12px; }}
+.lini .j {{ color:{INK}; font-weight:600; font-size:13.5px; }} .lini .w {{ color:{INK2}; font-size:12px; }}
+.lini .tag {{ flex:none; align-self:center; font-size:11px; padding:3px 9px; border-radius:8px; color:{EMAS_MUDA};
+  border:1px solid rgba(217,169,63,.5); background: rgba(217,169,63,.1); }}
+div.stButton > button {{ width:100%; min-height:56px; white-space:normal; border-radius:14px; border:1px solid rgba(217,169,63,.45);
+  background: linear-gradient(160deg, rgba(217,169,63,.14), rgba(19,36,64,.95)); color:{INK}; font-weight:600; }}
+div.stButton > button:hover {{ border-color:{EMAS}; color:{EMAS_MUDA}; box-shadow:0 0 16px rgba(217,169,63,.3); }}
+.menu-lbl {{ color:{EMAS}; font-size:11px; letter-spacing:2.5px; font-weight:700; margin:10px 0 4px 4px; }}
+.tautan a {{ display:block; padding:8px 12px; border-radius:10px; color:{INK} !important; text-decoration:none; font-size:14px; }}
+.tautan a:hover {{ background: rgba(217,169,63,.08); }}
+.istimewa {{ text-align:center; margin-top:18px; }}
+.istimewa svg {{ width:96px; filter: drop-shadow(0 0 14px rgba(217,169,63,.5)); }}
+.istimewa .t {{ font-family:'Cinzel','Cormorant Garamond',serif; color:{EMAS_MUDA}; font-size:19px; line-height:1.15; font-weight:700; letter-spacing:1px; }}
+.istimewa .s {{ color:{INK2}; font-size:11px; font-style:italic; margin-top:4px; }}
+.ticker .lbl {{ font-family:'Cinzel',serif; letter-spacing:1px; }}
+</style>
+"""
+CSS = CSS.replace("family=Noto+Sans+Javanese:wght@500", "family=Noto+Sans+Javanese:wght@500&family=Cinzel:wght@600;700")
