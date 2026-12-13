@@ -21,6 +21,8 @@ WARNA = {
     "Kota Yogyakarta": "#ee7fac",
     "DIY": "#191919",
     "Indonesia": "#9c9c9c",
+    "Perkotaan": "#257de0",
+    "Perdesaan": "#f47230",
 }
 STATUS = {"Kritis": "#dc3c3d", "Waspada": "#f18a59", "Perhatian": "#fbb315", "Aman": "#0aac23"}
 IKON = {"Kritis": "🔴", "Waspada": "🟠", "Perhatian": "🟡", "Aman": "🟢"}
@@ -119,7 +121,14 @@ def tahun_capai(nilai_awal: float, laju_per_tahun: float, target: float, tahun_a
     return tahun_awal + (target - nilai_awal) / laju_per_tahun
 
 
-def laju_kab(df: pd.DataFrame, kode: str = "p0", awal: str = "2021-03", akhir: str = "2025-03") -> pd.Series:
+def periode_terbaru(df: pd.DataFrame, kode: str) -> str:
+    s = df[(df.kode == kode) & df.wilayah.isin(KABKOTA)]
+    lengkap = s.groupby("periode").wilayah.nunique()
+    return max(lengkap[lengkap == len(KABKOTA)].index, key=periode_ke_waktu)
+
+
+def laju_kab(df: pd.DataFrame, kode: str = "p0", awal: str = "2021-03", akhir: str | None = None) -> pd.Series:
+    akhir = akhir or periode_terbaru(df, kode)
     a, b = nilai_kab(df, kode, awal), nilai_kab(df, kode, akhir)
     th = periode_ke_waktu(akhir) - periode_ke_waktu(awal)
     return (b - a) / th
@@ -131,20 +140,25 @@ KOMPONEN_IKW = {
     "Pengangguran (TPT)": ("tpt", +1),
     "Defisit IPM": ("ipm", -1),
     "Daya tanggung upah rendah": ("cakupan_upah", -1),
-    "Penurunan kemiskinan lambat": ("laju_p0", +1),
+    "Penurunan kemiskinan lambat": ("laju_relatif", +1),
 }
 
 
 def tabel_kab(df: pd.DataFrame) -> pd.DataFrame:
     """Satu baris per kab/kota berisi indikator terkini yang dipakai indeks & peta."""
-    gk = terakhir(df, "gk", "DIY")
     t = pd.DataFrame(index=KABKOTA)
     t["p0"] = nilai_kab(df, "p0")
     t["tpt"] = nilai_kab(df, "tpt")
-    t["ipm"] = nilai_kab(df, "ipm", "2025")
-    t["umk"] = nilai_kab(df, "umk", "2026")
-    t["cakupan_upah"] = t["umk"] / (gk.nilai * 1000)
+    t["gini"] = nilai_kab(df, "gini")
+    t["ipm"] = nilai_kab(df, "ipm")
+    t["umk"] = nilai_kab(df, "umk")
+    t["gk"] = nilai_kab(df, "gk")  # ribu Rp/kapita/bulan, garis kemiskinan wilayah sendiri
+    t["cakupan_upah"] = t["umk"] / (t["gk"] * 1000)
+    t["upah_buruh"] = nilai_kab(df, "upah_buruh")
+    t["pertumbuhan"] = nilai_kab(df, "pertumbuhan")
+    t["pdrb_kapita"] = nilai_kab(df, "pdrb_kapita")
     t["laju_p0"] = laju_kab(df)
+    t["laju_relatif"] = t["laju_p0"] / nilai_kab(df, "p0", "2021-03") * 100  # % per tahun dari level 2021
     t["penduduk"] = nilai_kab(df, "penduduk", "2025")
     inv = nilai_kab(df, "investasi", "2025")
     t["investasi_kapita"] = inv * 1e9 / t["penduduk"] / 1e6  # juta Rp per jiwa
@@ -176,20 +190,24 @@ def status_dari(nilai: float, ambang: list[tuple[float, str]]) -> str:
 
 
 def peringatan_dini(df: pd.DataFrame, t: pd.DataFrame) -> pd.DataFrame:
-    p0_diy = seri(df, "p0", "DIY").set_index("periode").nilai.get("2025-03")
-    tpt_diy = seri(df, "tpt", "DIY").set_index("periode").nilai.get("2025-08")
+    pp, pt = periode_terbaru(df, "p0"), periode_terbaru(df, "tpt")
+    p0_diy = seri(df, "p0", "DIY").set_index("periode").nilai.get(pp)
+    tpt_diy = seri(df, "tpt", "DIY").set_index("periode").nilai.get(pt)
     out = []
     for w, r in t.iterrows():
         sinyal = []
         st_p0 = status_dari(r.p0, [(p0_diy + 3, "Kritis"), (p0_diy, "Waspada"), (10, "Perhatian")])
-        sinyal.append(("Kemiskinan", f"{r.p0:.2f}%", st_p0, f"DIY Mar 2025 {p0_diy:.2f}%; target <10%"))
+        sinyal.append(("Kemiskinan", f"{r.p0:.2f}%", st_p0, f"DIY {label_periode(pp)} {p0_diy:.2f}%; target <10%"))
         st_tpt = status_dari(r.tpt, [(tpt_diy * 1.5, "Waspada"), (tpt_diy, "Perhatian")])
-        sinyal.append(("Pengangguran", f"{r.tpt:.2f}%", st_tpt, f"DIY {tpt_diy:.2f}%"))
-        st_up = status_dari(-r.cakupan_upah, [(-3.75, "Waspada"), (-4.0, "Perhatian")])
+        sinyal.append(("Pengangguran", f"{r.tpt:.2f}%", st_tpt, f"DIY {label_periode(pt)} {tpt_diy:.2f}%"))
+        st_up = status_dari(-r.cakupan_upah, [(-4.0, "Waspada"), (-4.5, "Perhatian")])
         sinyal.append(("Daya tanggung UMK", f"{r.cakupan_upah:.2f} jiwa", st_up,
-                       "UMK ÷ garis kemiskinan per kapita"))
+                       "UMK ÷ garis kemiskinan kab/kota"))
         st_laju = "Aman" if r.p0 < 10 else status_dari(r.laju_p0, [(-0.5, "Waspada"), (-0.8, "Perhatian")])
-        sinyal.append(("Laju penurunan P0", f"{r.laju_p0:+.2f} pp/th", st_laju, "2021→2025"))
+        sinyal.append(("Laju penurunan P0", f"{r.laju_p0:+.2f} pp/th", st_laju, f"2021→{pp[:4]}"))
+        gini_diy = seri(df, "gini", "DIY").set_index("periode").nilai.get(periode_terbaru(df, "gini"))
+        st_g = status_dari(r.gini, [(0.45, "Waspada"), (gini_diy, "Perhatian")])
+        sinyal.append(("Ketimpangan (Gini)", f"{r.gini:.3f}", st_g, f"DIY {gini_diy:.3f}; ≥0,45 waspada"))
         for ind, val, st, ket in sinyal:
             out.append(dict(Wilayah=w, Indikator=ind, Nilai=val, Status=f"{IKON[st]} {st}", Pembanding=ket,
                             _rank=list(STATUS).index(st)))
@@ -236,16 +254,21 @@ def narasi(df: pd.DataFrame, t: pd.DataFrame) -> list[str]:
     k = t.tpt.idxmax()
     ins.append(f"**Pengangguran terdidik perkotaan:** {k} memiliki IPM tertinggi ({fmt(t.ipm[k])}) sekaligus TPT "
                f"tertinggi ({fmt(t.tpt[k])}%).")
-    th = {w: tahun_capai(t.p0[w], t.laju_p0[w], 10, 2025.17) for w in t.index if t.p0[w] >= 10}
+    pp = periode_terbaru(df, "p0")
+    th = {w: tahun_capai(t.p0[w], t.laju_p0[w], 10, periode_ke_waktu(pp)) for w in t.index if t.p0[w] >= 10}
     if th:
         lam = max(th, key=lambda w: th[w] or 9999)
-        ins.append(f"**Proyeksi:** dengan laju 2021–2025 ({fmt(t.laju_p0[lam])} pp/tahun), {lam} "
-                   f"({fmt(t.p0[lam])}% pada Mar 2025) baru menembus <10% sekitar "
+        ins.append(f"**Proyeksi:** dengan laju 2021–{pp[:4]} ({fmt(t.laju_p0[lam])} pp/tahun), {lam} "
+                   f"({fmt(t.p0[lam])}% pada {label_periode(pp)}) baru menembus <10% sekitar "
                    f"**{int(np.ceil(th[lam])) if th[lam] else 'tidak tercapai'}**. Wilayah lain: "
                    + ", ".join(f"{w} ±{int(np.ceil(v))}" for w, v in th.items() if w != lam and v) + ".")
     c = t.cakupan_upah
-    ins.append(f"**Upah vs garis kemiskinan:** UMK 2026 {c.idxmin()} hanya setara {fmt(c.min())} kali garis "
-               f"kemiskinan per kapita. Satu pekerja UMK menanggung ±{fmt(c.min(), 1)} jiwa di batas miskin.")
+    ins.append(f"**Upah vs biaya hidup lokal:** UMK {c.idxmin()} hanya {fmt(c.min())}× garis kemiskinannya sendiri "
+               f"(terendah), sedangkan {c.idxmax()} {fmt(c.max())}×. UMK tertinggi belum tentu paling layak, "
+               f"karena biaya hidup di kota jauh lebih mahal.")
+    gk = t.gini.idxmax()
+    ins.append(f"**Ketimpangan terkonsentrasi di perkotaan:** Gini tertinggi di {gk} ({fmt(t.gini[gk], 3)}), "
+               f"terendah di {t.gini.idxmin()} ({fmt(t.gini.min(), 3)}). Wilayah termiskin justru lebih merata.")
     wn = seri(df, "wisnus", "DIY")
     if not wn.empty:
         pk, lw = wn.loc[wn.nilai.idxmax()], wn.loc[wn.nilai.idxmin()]

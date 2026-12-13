@@ -24,3 +24,8 @@ hotel,Jumlah hotel & akomodasi,unit,naik_baik,SDG 8.9,Pariwisata
 investasi,Realisasi investasi,miliar Rp,naik_baik,SDG 9 / 17,Upah & Investasi
 wisman,Tamu asing menginap (hotel),orang,naik_baik,SDG 8.9,Pariwisata
 wisnus,Tamu domestik menginap (hotel),orang,naik_baik,SDG 8.9,Pariwisata
+upah_buruh,Rata-rata upah/gaji bersih buruh sebulan,Rp/bulan,naik_baik,SDG 8.5.1,Upah & Investasi
+gini_kota,Gini ratio perkotaan,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+gini_desa,Gini ratio perdesaan,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+gk_kota,Garis kemiskinan perkotaan,ribu Rp/kapita/bulan,netral,SDG 1.2.1,Kemiskinan & Ketimpangan
+gk_desa,Garis kemiskinan perdesaan,ribu Rp/kapita/bulan,netral,SDG 1.2.1,Kemiskinan & Ketimpangan

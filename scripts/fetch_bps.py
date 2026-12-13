@@ -19,6 +19,7 @@ import csv
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -51,11 +52,29 @@ def cari(key: str, kata: str, domain: str) -> None:
         page += 1
 
 
-def tarik(key: str, var: str, domain: str) -> list[dict]:
-    url = f"{BASE}/list/model/data/lang/ind/domain/{domain}/var/{var}/key/{key}/"
-    js = _get(url)
-    if js.get("data-availability") != "available":
-        raise SystemExit(f"Variabel {var} tidak tersedia: {js.get('message', js)}")
+def tarik(key: str, var: str, domain: str, dari: int = 2018, sampai: int = 2026) -> list[dict]:
+    """API membatasi parameter th maksimal 3 tahun per panggilan (id tahun = tahun - 1900)."""
+    rows, seen = [], set()
+    for a in range(dari, sampai + 1, 3):
+        b = min(a + 2, sampai)
+        url = f"{BASE}/list/model/data/lang/ind/domain/{domain}/var/{var}/th/{a - 1900}:{b - 1900}/key/{key}/"
+        try:
+            js = _get(url)
+        except urllib.error.HTTPError:
+            continue
+        if js.get("data-availability") != "available":
+            continue
+        for r in _parse(js, var):
+            k = (r["wilayah"], r["turvar"], r["tahun"], r["subperiode"])
+            if k not in seen:
+                seen.add(k)
+                rows.append(r)
+    if not rows:
+        raise SystemExit(f"Variabel {var}: tidak ada data {dari}-{sampai}")
+    return rows
+
+
+def _parse(js: dict, var: str) -> list[dict]:
     vervar = {str(v["val"]): v["label"] for v in js.get("vervar", [])}
     turvar = {str(v["val"]): v["label"] for v in js.get("turvar", [])} or {"0": ""}
     tahun = {str(v["val"]): v["label"] for v in js.get("tahun", [])}
@@ -97,6 +116,8 @@ def main() -> None:
     t = sub.choices["tarik"]
     t.add_argument("--var", required=True, nargs="+")
     t.add_argument("--kode", nargs="+", help="kode indikator dashboard untuk tiap --var (mis. p0 ipm tpt)")
+    t.add_argument("--dari", type=int, default=2018)
+    t.add_argument("--sampai", type=int, default=2026)
     t.add_argument("--gabung", action="store_true", help="tambahkan ke data/indikator_diy.csv")
     a = ap.parse_args()
     if not a.key:
@@ -108,7 +129,7 @@ def main() -> None:
     (ROOT / "data" / "raw").mkdir(parents=True, exist_ok=True)
     gabung = []
     for v, k in zip(a.var, kode):
-        rows = tarik(a.key, v, a.domain)
+        rows = tarik(a.key, v, a.domain, a.dari, a.sampai)
         out = ROOT / "data" / "raw" / f"bps_{v}.csv"
         with out.open("w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0]))

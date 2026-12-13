@@ -43,34 +43,45 @@ data/meta_indikator.csv nama, satuan, arah, SDG, tema tiap indikator
 data/geo/               batas kab/kota DIY (GeoJSON)
 scripts/build_seed.py   menyusun indikator_diy.csv dari angka terverifikasi
 scripts/fetch_bps.py    ETL dari BPS WebAPI (butuh API key gratis)
+scripts/gabung_bps.py   menimpa seed dengan angka resmi BPS API
+data/bps_api/           salinan tabel mentah BPS API (tanpa key)
 docs/KONSEP.md          kritik, konsep, KPI, metode, batasan
 ```
 
 ## Sumber data
 
 Setiap angka di `data/indikator_diy.csv` menunjuk ke satu baris di
-`data/sumber.csv`. Jenis keandalan:
+`data/sumber.csv`. Sebagian besar (±85%) adalah **tabel dinamis resmi BPS
+Provinsi DIY** yang ditarik lewat BPS WebAPI (salinannya di `data/bps_api/`):
+persentase & jumlah penduduk miskin, garis kemiskinan, Gini, TPT, IPM (UHH
+SP2020), pertumbuhan PDRB, PDRB per kapita, UMK, dan upah buruh per kab/kota,
+serta kemiskinan/Gini/garis kemiskinan DIY per semester. Jenis keandalan:
 
-- **bps_primer**: rilis BPS (BRS/berita) langsung, mis. [BRS IPM DIY 2025](https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1672/indeks-pembangunan-manusia--ipm--daerah-istimewa-yogyakarta-tahun-2025.html), [Ketenagakerjaan DIY Agustus 2025](https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1670/keadaan-ketenagakerjaan-d-i--yogyakarta-agustus-2025.html), [Gini nasional Sep 2025](https://www.bps.go.id/id/pressrelease/2026/02/05/2535/gini-ratio-september-2025-tercatat-sebesar-0-363-.html).
+- **bps_primer**: tabel dinamis BPS (WebAPI) dan rilis BPS langsung, mis. [BRS IPM DIY 2025](https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1672/indeks-pembangunan-manusia--ipm--daerah-istimewa-yogyakarta-tahun-2025.html), [Ketenagakerjaan DIY Agustus 2025](https://yogyakarta.bps.go.id/en/pressrelease/2025/11/05/1670/keadaan-ketenagakerjaan-d-i--yogyakarta-agustus-2025.html), [Gini nasional Sep 2025](https://www.bps.go.id/id/pressrelease/2026/02/05/2535/gini-ratio-september-2025-tercatat-sebesar-0-363-.html).
 - **dokumen_resmi_pemda**: [Ringkasan LPPD DIY 2025](https://ppid.jogjaprov.go.id/informasi/unduh/114f3b8a-7d48-46a2-ab5c-d305e48c555a), yang mengutip BPS (kemiskinan, Gini, IPM, TPT, PDRB), Dukcapil (penduduk), DPMPTSP (investasi), Dinas Pariwisata (tamu hotel).
-- **sekunder_kutip_bps**: media/portal data yang mengutip BPS (Databoks, GoodStats, Radar Jogja, dll.) untuk panel kab/kota. **Perlu diverifikasi ulang** ke tabel BPS.
+- **sekunder_kutip_bps**: hanya untuk angka yang belum ada di API (Gini DIY Maret 2026).
 - **non_bps**: UMK/UMP (penetapan Gubernur DIY, via detikJogja).
 
 Batas wilayah: GADM level 2 via [rifani/geojson-political-indonesia](https://github.com/rifani/geojson-political-indonesia) (GADM bebas untuk penggunaan akademik/nonkomersial).
 
-### Melengkapi data resmi dari BPS WebAPI
-
-Tabel dinamis di yogyakarta.bps.go.id dimuat dengan JavaScript sehingga tidak
-bisa disalin otomatis. Gunakan API resmi:
+### Memperbarui data dari BPS WebAPI
 
 ```bash
 # 1. daftar & buat App ID: https://webapi.bps.go.id/developer/
+#    JANGAN commit key; simpan sebagai variabel lingkungan.
 export BPS_API_KEY=xxxx
-# 2. cari id variabel (domain 3400 = Provinsi DIY)
+# 2. (opsional) cari id variabel lain (domain 3400 = Provinsi DIY)
 python scripts/fetch_bps.py cari --kata "penduduk miskin"
-# 3. tarik dan gabungkan ke dataset dashboard
-python scripts/fetch_bps.py tarik --var <ID> --kode p0 --gabung
+# 3. tarik ulang tabel yang dipakai dashboard (API membatasi 3 tahun per panggilan; skrip memecahnya otomatis)
+python scripts/fetch_bps.py tarik --var 142 134 168 333 291 524 374 383 695 272 459 458 343
+# 4. susun ulang dataset: seed + timpa dengan angka resmi BPS
+python scripts/build_seed.py && python scripts/gabung_bps.py
 ```
+
+Variabel BPS yang dipakai: 142 P0 kab/kota, 134 jumlah miskin, 168 garis
+kemiskinan, 333 Gini, 291 TPT, 524 IPM (UHH SP2020), 374 PDRB per kapita,
+383 laju pertumbuhan PDRB, 695 upah buruh, 272 UMK/UMP, 459/458/343
+kemiskinan/Gini/garis kemiskinan DIY per semester.
 
 ## Catatan metodologi
 

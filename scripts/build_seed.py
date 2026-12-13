@@ -58,7 +58,6 @@ for per, v in [("2021-03", 0.441), ("2021-09", 0.436), ("2022-03", 0.439),
     add("gini", DIY, per, v, "RLPPD25")
 add("gini", DIY, "2024-09", 0.428, "BPS_MISKIN_SEP24")
 add("gini", DIY, "2026-03", 0.411, "SUARA_GINI")
-add("gini", KOTA, "2024", 0.449, "SUARA_GINI", "tertinggi di antara kab/kota DIY")
 add("gini", NAS, "2024-09", 0.381, "BPS_GINI_NAS_S24")
 add("gini", NAS, "2025-03", 0.375, "BPS_GINI_NAS_M25")
 add("gini", NAS, "2025-09", 0.363, "BPS_GINI_NAS_S25")

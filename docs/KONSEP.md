@@ -80,24 +80,29 @@ merata?**" Di situlah dashboard ini mengambil posisi.
 10. **Pipeline ETL yang dapat diulang.** `scripts/fetch_bps.py` menarik tabel
     resmi dari BPS WebAPI, sehingga dashboard tetap relevan saat rilis baru.
 
-## 5. Temuan utama (dari data saat ini)
+## 5. Temuan utama (data BPS terbaru)
 
-- Kemiskinan DIY turun ke **9,70% (Maret 2026)**, menembus satu digit sesuai target Pemda,
-  tetapi Kulon Progo (14,53%) dan Gunungkidul (14,15%) masih jauh di atasnya
-  (Maret 2025). Dengan laju 2021–2025, keduanya baru menembus <10% sekitar 2030.
-- Gini DIY 0,414 (Sep 2025) vs nasional 0,363: ketimpangan tetap tinggi.
-- Wilayah termiskin justru memiliki TPT terendah: kemiskinan di DIY adalah
-  persoalan **produktivitas dan pendapatan** (pekerja informal/pertanian),
-  bukan sekadar pengangguran.
-- UMK 2026 hanya ±3,7–4,2 kali garis kemiskinan per kapita.
-- Investasi per kapita terkonsentrasi di Kota Yogyakarta dan Sleman, wilayah
-  dengan kemiskinan terendah.
+- Kemiskinan DIY turun ke **9,70% (Maret 2026)**, menembus satu digit sesuai
+  target Pemda, tetapi Kulon Progo (13,41%), Gunungkidul (13,27%), dan Bantul
+  (10,98%) masih di atas 10%. Dengan laju 2021–2026, Kulon Progo dan
+  Gunungkidul baru menembus <10% sekitar 2030.
+- Gini DIY 0,414 (Sep 2025) vs nasional 0,363. Ketimpangan tertinggi justru di
+  Kota Yogyakarta (0,449) dan Sleman (0,431); wilayah termiskin lebih merata.
+- Wilayah termiskin memiliki TPT terendah (korelasi P0 vs TPT ≈ −0,95):
+  kemiskinan di DIY adalah persoalan **produktivitas dan pendapatan**, bukan
+  sekadar pengangguran. Sebaliknya Kota Yogyakarta: IPM tertinggi (89,53)
+  sekaligus TPT tertinggi (4,84% Agustus 2026).
+- **Daya tanggung UMK** (UMK ÷ garis kemiskinan wilayah sendiri): Kota
+  Yogyakarta terendah (3,46×) karena garis kemiskinannya Rp818 ribu, sedangkan
+  Gunungkidul 5,63×. UMK nominal tertinggi belum tentu paling layak.
+- Investasi per kapita terkonsentrasi di Kota Yogyakarta dan Sleman.
 - Tamu hotel domestik sangat musiman (puncak Desember, lembah Maret, ±3,4×).
 
 ## 6. Rekomendasi kebijakan (contoh penggunaan dashboard)
 
-1. Prioritaskan Gunungkidul dan Kulon Progo (IKW tertinggi) untuk program
-   peningkatan produktivitas pertanian/UMKM dan perlindungan sosial terarah.
+1. Prioritaskan Gunungkidul, Kulon Progo, dan Bantul (IKW tertinggi dengan
+   bobot kemiskinan dominan) untuk program peningkatan produktivitas
+   pertanian/UMKM dan perlindungan sosial terarah.
 2. Untuk Kota Yogyakarta dan Sleman: program transisi sekolah-ke-kerja bagi
    lulusan terdidik.
 3. Insentif investasi yang diarahkan ke wilayah selatan/barat (mis. koridor
@@ -114,14 +119,19 @@ merata?**" Di situlah dashboard ini mengambil posisi.
 - **Korelasi** antar 5 kab/kota bersifat deskriptif (n kecil), bukan kausal.
 - **IPM 2024–2025** menggunakan pemutakhiran metode/estimasi BPS sehingga
   perbandingan langsung dengan 2020–2023 perlu hati-hati.
-- **Data sekunder**: sebagian angka kab/kota diambil dari media/portal data
-  yang mengutip BPS, karena tabel dinamis BPS dimuat dengan JavaScript.
-  Semua ditandai di tab *Data & Metodologi* dan dapat diganti dengan data API
-  resmi menggunakan `scripts/fetch_bps.py`.
+- **Sumber data**: panel kab/kota (kemiskinan, garis kemiskinan, Gini, TPT,
+  IPM, pertumbuhan, PDRB per kapita, UMK, upah buruh) ditarik langsung dari
+  **BPS WebAPI** (tabel dinamis BPS DIY). Indikator yang belum ada di API
+  (komponen IPM DIY, tamu hotel, investasi, penduduk, UMK 2026, Gini DIY
+  Sep 2025–Mar 2026) berasal dari dokumen Pemda/media yang mengutip BPS dan
+  ditandai jelas di tab *Data & Metodologi*.
+- **IPM** memakai seri BPS dengan UHH hasil SP2020 Long Form (2020–2025)
+  agar konsisten antar tahun.
+- **Laju penurunan** pada IKW dihitung relatif terhadap level 2021 (% per
+  tahun) agar wilayah yang kemiskinannya sudah rendah tidak dihukum.
 
 ## 8. Pengembangan berikutnya
 
-- Lengkapi panel kab/kota 2019–2025 (kemiskinan, TPT, PDRB, Gini) via BPS WebAPI.
 - Tambahkan data APBD per urusan untuk menghubungkan **belanja ↔ outcome**.
 - Tingkat kapanewon/kalurahan (data Podes, DTSEN) untuk targeting.
 - Nowcasting kemiskinan dengan data frekuensi tinggi (harga pangan, NTP, inflasi bulanan).
