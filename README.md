@@ -22,16 +22,17 @@ investasi, dan pariwisata per kabupaten/kota.
 
 ### Desain bernuansa Jawa–Ngayogyakarta
 
-Tema visual "sakral" di `app/tema.py`: latar biru malam keraton dengan motif
-**kawung**, aksen **emas prada** dan **coklat sogan**, garis **parang** dan
-**tumpal** pada kartu, serta ornamen sudut. Isinya:
+Tema visual "Pendhapa Enjing" di `app/tema.py`: kartu kaca putih lembut di atas
+latar gading-biru bermotif **kawung** samar, dengan warna utama **biru keraton** dan
+aksen **emas prada**, garis **parang** dan **tumpal**, serta ornamen sudut. Angka
+memakai font **Outfit** (angka lurus dan sejajar) agar mudah dibaca, dengan desimal
+koma gaya Indonesia. Judul halaman, judul bagian, dan judul grafik diberi kartu. Isinya:
 
 - **Bilah atas** dengan logo **gunungan**, tanggal Jawa lengkap dengan
   **pasaran** (Legi–Kliwon), dan label *proyek tugas, bukan produk resmi Pemda*.
 - **Warta Terkini**, ticker rilis BPS dan temuan otomatis.
-- **Hero Pendhapa** bergambar langit senja, **Merapi**, **kraton**,
-  **Tugu Golong Gilig**, dan dua penari **wayang**, ditambah kartu salam
-  beraksara Jawa dengan medali **ISTIMEWA**.
+- **Hero Pendhapa** berfoto Pagelaran Kraton dengan lapis biru keraton, ditambah
+  kartu salam beraksara Jawa dengan topeng dan medali **ISTIMEWA**.
 - **Kartu KPI** berikon budaya (blangkon, caping, lumbung, topeng), donut
   sebaran penduduk miskin, linimasa capaian, umpan peringatan dini,
   **aksi cepat** ke tiap halaman, dan grafik kinerja berindeks 2019=100.
@@ -48,7 +49,9 @@ Ornamen garis (kawung, parang, tumpal, ikon) digambar sendiri sebagai SVG. Foto 
 (nonkomersial); hak cipta tetap milik fotografer aslinya, dan sumbernya perlu
 dicantumkan bila dashboard dipublikasikan. Tidak memakai lambang resmi Pemda DIY.
 Angka tetap dari BPS, bukan angka contoh mockup.
-Warna grafik kab/kota tervalidasi aman buta warna pada latar gelap.
+Warna grafik kab/kota tervalidasi aman buta warna pada latar terang (validator palet
+skill dataviz); empat warna berkontras < 3:1 sehingga grafik dilengkapi label langsung,
+tooltip, dan tabel.
 
 ![Kesenjangan](docs/img/hal2.png)
 

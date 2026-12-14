@@ -15,24 +15,30 @@ SOGAN = "#8a5a2b"       # coklat soga batik
 GADUNG = "#2f8f6b"      # hijau gadung
 BATA = "#b5452f"        # merah bata
 NILA = "#3b4fa8"        # biru nila (indigo)
-INK = "#efe6d2"         # teks utama (krem gading)
-INK2 = "#b9ab8c"        # teks sekunder
-GRID = "rgba(217,169,63,0.14)"
+INK = "#13294b"         # teks utama (biru tinta) - tema terang "pendhapa enjing"
+INK2 = "#56657f"        # teks sekunder
+GRID = "rgba(19,41,75,0.08)"
+BIRU = "#1d4e89"        # biru keraton (warna utama)
+BIRU_TUA = "#0f2a52"
+EMAS_TUA = "#a8781c"    # emas yang terbaca di latar terang
+SURF = "#ffffff"        # permukaan grafik (dipakai juga sebagai celah antar-mark)
+ANGKA = "'Outfit', 'Plus Jakarta Sans', sans-serif"  # font angka
 
-# kategori kab/kota (langkah mode gelap, tervalidasi CVD terhadap #132440)
+# kategori kab/kota (langkah mode terang, tervalidasi CVD terhadap #ffffff;
+# kontras < 3:1 untuk 4 warna -> grafik memakai label langsung / tooltip / tabel)
 WARNA_KAB = {
-    "Kulon Progo": "#338ced",
-    "Bantul": "#e76624",
-    "Gunungkidul": "#00a888",
-    "Sleman": "#d28e05",
-    "Kota Yogyakarta": "#e24d8b",
-    "DIY": EMAS_MUDA,
+    "Kulon Progo": "#257de0",
+    "Bantul": "#f47230",
+    "Gunungkidul": "#00b894",
+    "Sleman": "#f2a600",
+    "Kota Yogyakarta": "#ee7fac",
+    "DIY": BIRU_TUA,
     "Indonesia": "#8f8f8f",
-    "Perkotaan": "#338ced",
-    "Perdesaan": "#e76624",
+    "Perkotaan": "#257de0",
+    "Perdesaan": "#f47230",
 }
-# ramp sekuensial satu hue (emas): gelap = kecil, terang = besar
-RAMP = ["#3a2d12", "#5a4519", "#7d6020", "#a17c28", "#c49a35", "#e0b955", "#f5d68a"]
+# ramp sekuensial satu hue (biru): terang = kecil, gelap = besar
+RAMP = ["#cce3fd", "#9dc8f7", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
 
 
 def _uri(svg: str) -> str:
@@ -486,3 +492,133 @@ INTRO = f"""<style>section[data-testid="stSidebar"], header[data-testid="stHeade
 <div class='h'>Sugeng Rawuh</div><div class='aks'>ꦱꦸꦒꦼꦁꦫꦮꦸꦃ</div><div class='garis'></div>
 <div class='s'>ing Dashboard Wilayah <b>Daerah Istimewa Yogyakarta</b></div>
 <div class='k'>JOGJA INKLUSIF · DATA BPS</div></div></div>"""
+
+# ---------------------------------------------------------------- v4: tema terang "Pendhapa Enjing"
+# Kaca putih lembut di atas latar gading-biru, aksen biru keraton & emas prada.
+KAWUNG_TERANG = _uri("""<svg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 64 64'>
+<g fill='none' stroke='#1d4e89' stroke-opacity='0.07' stroke-width='1.1'>
+<ellipse cx='32' cy='16' rx='9' ry='15'/><ellipse cx='32' cy='48' rx='9' ry='15'/>
+<ellipse cx='16' cy='32' rx='15' ry='9'/><ellipse cx='48' cy='32' rx='15' ry='9'/>
+<circle cx='32' cy='32' r='2.2' fill='#a8781c' fill-opacity='.10' stroke='none'/></g></svg>""")
+
+_KACA = "background: rgba(255,255,255,.74); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);"
+_GARIS = "border:1px solid rgba(29,78,137,.12)"
+_BAYANG = "box-shadow: 0 1px 2px rgba(15,42,82,.05), 0 10px 30px rgba(15,42,82,.08)"
+
+CSS4 = f"""<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
+.stApp {{ background-color:#eef3f9 !important;
+  background-image: radial-gradient(1100px 600px at 100% -10%, rgba(217,169,63,.16), transparent 60%),
+    radial-gradient(900px 600px at -10% 100%, rgba(29,78,137,.14), transparent 60%),
+    linear-gradient(160deg, #f7f3ea 0%, #eef3f9 45%, #e6eef8 100%), url("{KAWUNG_TERANG}") !important;
+  background-blend-mode: normal, normal, multiply, normal; background-attachment: fixed; }}
+.stApp, .stMarkdown p, li {{ color:{INK}; }}
+h1, h2, h3 {{ color:{BIRU_TUA} !important; }}
+a {{ color:{BIRU} !important; }}
+
+/* angka: Outfit, lining & tabular agar rapi dan mudah dibaca */
+.kpi2 .val, .kpi .val, .lini .j, .sinyal .s, div[data-testid="stMetricValue"], .angka {{
+  font-family:{ANGKA} !important; font-variant-numeric: lining-nums tabular-nums; }}
+div[data-testid="stMetricValue"] {{ color:{BIRU_TUA} !important; font-weight:600; letter-spacing:-.5px; }}
+
+/* sidebar kaca terang */
+section[data-testid="stSidebar"] {{ {_KACA} background: rgba(255,255,255,.62) !important;
+  border-right:1px solid rgba(29,78,137,.10) !important; }}
+section[data-testid="stSidebar"]::after {{ opacity:.35; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] p {{ color:{INK} !important; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {{ background: rgba(29,78,137,.06); }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] {{
+  background: linear-gradient(135deg, {BIRU}, #2c6cb5) !important; border-color: rgba(168,120,28,.55) !important;
+  box-shadow: 0 8px 20px rgba(29,78,137,.28) !important; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] p {{ color:#fff !important; font-weight:600; }}
+.menu-lbl {{ color:{EMAS_TUA} !important; }}
+.tautan a {{ color:{INK} !important; }} .tautan a:hover {{ background: rgba(29,78,137,.06) !important; }}
+.istimewa {{ margin:20px 6px 0; padding:16px 10px 14px; border-radius:20px;
+  background: radial-gradient(circle at 50% 30%, #1d4e89, #0f2a52 75%); border:1px solid rgba(168,120,28,.6);
+  box-shadow: 0 12px 28px rgba(15,42,82,.25); }}
+.istimewa .t {{ color:{EMAS_MUDA} !important; }} .istimewa .s {{ color:#cfd9ea !important; }}
+
+/* bilah atas, ticker */
+.topbar {{ {_KACA} {_GARIS}; {_BAYANG}; background: rgba(255,255,255,.78) !important; }}
+.topbar::after {{ opacity:.45 !important; }}
+.topbar .t1 {{ color:{BIRU_TUA} !important; }} .topbar .t2 {{ color:{INK} !important; }}
+.topbar .t3 {{ color:{EMAS_TUA} !important; }} .topbar .kanan {{ color:{INK2} !important; }}
+.topbar .kanan b {{ color:{BIRU} !important; }}
+.topbar .lg svg {{ filter:none !important; }}
+.badge-tugas {{ color:{BIRU} !important; border-color: rgba(29,78,137,.3) !important; background: rgba(29,78,137,.05); }}
+.ticker {{ {_KACA} {_GARIS} !important; {_BAYANG}; }}
+.ticker .isi, .ticker .isi span {{ color:{INK} !important; }} .ticker .isi i {{ color:{EMAS_TUA} !important; }}
+.ticker .lbl {{ background: linear-gradient(135deg, {BIRU}, {BIRU_TUA}) !important; color:#fff !important;
+  border:1px solid rgba(168,120,28,.6); }}
+
+/* hero foto: lapis biru keraton, teks terang */
+.hero2 {{ border:1px solid rgba(168,120,28,.65) !important; box-shadow: 0 0 0 5px rgba(255,255,255,.75), 0 0 0 6px rgba(168,120,28,.3),
+  0 18px 40px rgba(15,42,82,.22) !important; }}
+.hero2.foto .teks {{ background: linear-gradient(90deg, rgba(15,42,82,.95) 62%, rgba(15,42,82,.55) 85%, rgba(15,42,82,0)) !important; }}
+.hero2.foto::after {{ background: linear-gradient(0deg, rgba(15,42,82,.45), transparent 40%) !important; }}
+.hero2 .teks .s1 {{ color:#eef3fb !important; }} .hero2 .teks .s2 {{ color:{EMAS_MUDA} !important; }}
+.hero2 .pill {{ color:{EMAS_MUDA} !important; border-color: rgba(243,214,138,.5) !important; background: rgba(255,255,255,.08) !important; }}
+
+/* kartu salam, KPI */
+.salam2 {{ {_KACA} {_GARIS} !important; {_BAYANG};
+  background: radial-gradient(circle at 85% 25%, rgba(217,169,63,.20), transparent 50%), rgba(255,255,255,.76) !important; }}
+.salam2 .tgl {{ color:{INK2} !important; }} .salam2 .sg {{ color:{BIRU_TUA} !important; font-weight:700; }}
+.salam2 .aks {{ color:{EMAS_TUA} !important; }} .salam2 .ket {{ color:{INK} !important; }}
+.salam2 .ket b {{ font-family:{ANGKA}; color:{BIRU}; }}
+.salam2 .topeng {{ box-shadow: 0 0 0 4px #fff, 0 0 0 5px rgba(168,120,28,.45), 0 10px 22px rgba(15,42,82,.25) !important; }}
+.kpi2 {{ {_KACA} {_GARIS} !important; {_BAYANG}; height:172px !important;
+  background: linear-gradient(160deg, rgba(255,255,255,.92), rgba(240,245,252,.78)) !important; }}
+.kpi2::after {{ opacity:.35 !important; }}
+.kpi2 .ik {{ background: linear-gradient(145deg, {BIRU}, {BIRU_TUA}) !important; border:1px solid rgba(168,120,28,.6) !important;
+  box-shadow: 0 6px 14px rgba(29,78,137,.25); }}
+.kpi2 .ik svg * {{ stroke:{EMAS_MUDA} !important; }}
+.kpi2 .lbl {{ color:{INK2} !important; font-weight:600; font-size:13.5px; }}
+.kpi2 .val {{ color:{BIRU_TUA} !important; font-size:38px !important; font-weight:600 !important; letter-spacing:-1px; line-height:1.05 !important; }}
+.kpi2 .val small {{ color:{INK2} !important; letter-spacing:0; font-size:15px !important; }}
+.kpi2 .per {{ color:{INK2} !important; }}
+.kpi2 .naik-baik, .kpi2 .turun-baik {{ color:#0f7a43 !important; }} .kpi2 .naik-buruk, .kpi2 .turun-buruk {{ color:#c0392b !important; }}
+
+/* kartu wadah & grafik */
+div[data-testid="stVerticalBlockBorderWrapper"]:has(> div > div[data-testid="stVerticalBlock"]) {{
+  {_KACA} {_GARIS} !important; {_BAYANG}; }}
+div[data-testid="stVerticalBlock"]:has(> div[data-testid="stElementContainer"]:first-child .judul-bagian) {{
+  {_KACA} {_GARIS} !important; {_BAYANG}; border-radius:18px !important; padding:14px 16px !important; }}
+div[data-testid="stElementContainer"]:has(> div.stButton), div.stButton {{ width:100% !important; }}
+div[data-testid="stPlotlyChart"], .stPlotlyChart {{ {_KACA} {_GARIS} !important; {_BAYANG} !important; }}
+div[data-testid="stDataFrame"] {{ {_GARIS} !important; background:#fff; }}
+
+/* judul bagian sebagai kartu */
+.judul-bagian {{ display:inline-flex !important; align-items:center; gap:10px; padding:8px 18px 8px 12px; margin:6px 0 10px !important;
+  border-radius:14px; background: linear-gradient(135deg, rgba(255,255,255,.95), rgba(232,240,250,.9));
+  border:1px solid rgba(29,78,137,.14); border-left:4px solid {EMAS_TUA}; {_BAYANG}; }}
+.judul-bagian h3 {{ color:{BIRU_TUA} !important; font-weight:700 !important; font-size:22px !important; }}
+.judul-bagian .orn {{ width:22px !important; height:22px !important; }}
+.kepala {{ display:flex; align-items:center; gap:14px; padding:14px 22px; margin:4px 0 16px; border-radius:18px;
+  background: linear-gradient(120deg, {BIRU_TUA}, {BIRU} 70%, #2c6cb5); border:1px solid rgba(168,120,28,.6);
+  box-shadow: 0 12px 28px rgba(15,42,82,.22); position:relative; overflow:hidden; }}
+.kepala::after {{ content:""; position:absolute; inset:0; background-image:url("{KAWUNG}"); background-size:56px; opacity:.5; pointer-events:none; }}
+.kepala .orn {{ width:34px; height:34px; flex:none; }}
+.kepala h3, .kepala h3 * {{ color:#fff !important; }}
+.kepala h3 {{ margin:0 !important; padding:0 !important; font-size:30px !important; color:#fff !important; }}
+.kepala p {{ margin:0 !important; color:#d6e2f3 !important; font-size:14px; }}
+
+/* daftar & tombol */
+.lini::before {{ background: linear-gradient({EMAS_TUA}, rgba(168,120,28,.1)) !important; }}
+.lini .it {{ border-bottom-color: rgba(29,78,137,.10) !important; }}
+.lini .it::before {{ color:{EMAS_TUA} !important; }}
+.lini .j {{ color:{INK} !important; font-weight:600; }} .lini .w {{ color:{INK2} !important; }}
+.lini .tag {{ color:{BIRU} !important; border-color: rgba(29,78,137,.25) !important; background: rgba(29,78,137,.06) !important; }}
+.sinyal {{ border-bottom-color: rgba(29,78,137,.10) !important; }}
+.sinyal .t {{ color:{INK} !important; }} .sinyal .s {{ color:{INK2} !important; }}
+.insight li {{ color:{INK} !important; }} .insight strong {{ color:{BIRU} !important; }}
+div.stButton > button {{ {_KACA} {_GARIS} !important; color:{BIRU_TUA} !important; {_BAYANG};
+  background: linear-gradient(160deg, #ffffff, #edf3fb) !important; }}
+div.stButton > button:hover {{ border-color:{BIRU} !important; color:{BIRU} !important; box-shadow: 0 8px 22px rgba(29,78,137,.2) !important; }}
+div.stButton > button p {{ color:inherit !important; }}
+.pusaka {{ {_BAYANG}; border-color: rgba(168,120,28,.55) !important; }}
+.pusaka::before {{ background: linear-gradient(0deg, rgba(15,42,82,.95) 18%, rgba(15,42,82,.15) 62%, transparent) !important; }}
+.pusaka .cap span {{ color:#eef3fb !important; }} .pusaka .cap b {{ color:{EMAS_MUDA} !important; }}
+[data-testid="stCaptionContainer"], .stCaption, [data-testid="stCaptionContainer"] p {{ color:{INK2} !important; }}
+.stSlider [data-baseweb="slider"] div[role="slider"] {{ background:{BIRU} !important; border-color:{BIRU} !important; }}
+div[data-baseweb="select"] > div {{ background: rgba(255,255,255,.85) !important; border-color: rgba(29,78,137,.2) !important; }}
+</style>"""

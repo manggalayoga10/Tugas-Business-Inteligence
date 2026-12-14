@@ -26,6 +26,7 @@ st.set_page_config(page_title="Jogja Inklusif · Dashboard Pembangunan DIY", pag
 st.markdown(TM.CSS, unsafe_allow_html=True)
 st.markdown(TM.CSS2, unsafe_allow_html=True)
 st.markdown(TM.CSS3, unsafe_allow_html=True)
+st.markdown(TM.CSS4, unsafe_allow_html=True)
 # animasi pembuka "Sugeng Rawuh": sekali per sesi; ?intro=0 untuk melewati (dipakai halaman Vercel)
 if "rawuh" not in st.session_state:
     st.session_state.rawuh = True
@@ -39,14 +40,24 @@ FONT = dict(family="Plus Jakarta Sans, Segoe UI, sans-serif", color=INK, size=13
 
 def gaya(fig: go.Figure, tinggi: int = 360, legend: bool = True) -> go.Figure:
     fig.update_layout(
-        height=tinggi, margin=dict(l=10, r=10, t=40, b=10), font=FONT,
+        height=tinggi, margin=dict(l=10, r=10, t=40, b=10), font=FONT, separators=",.",
         paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", hovermode="x unified",
-        hoverlabel=dict(bgcolor=TM.NAVY, bordercolor=TM.EMAS, font=dict(color=INK)),
+        hoverlabel=dict(bgcolor="#ffffff", bordercolor=TM.BIRU, font=dict(color=INK, family="Outfit, Plus Jakarta Sans, sans-serif")),
         showlegend=legend, legend=dict(orientation="h", y=-0.18, x=0, font=dict(color=INK2)),
         title=dict(font=dict(size=18, color=TM.EMAS_MUDA, family="Cormorant Garamond, serif"), x=0, xanchor="left"),
     )
-    fig.update_xaxes(showgrid=False, linecolor="rgba(217,169,63,0.35)", tickfont=dict(color=INK2), title_font=dict(color=INK2))
+    fig.update_xaxes(showgrid=False, linecolor="rgba(19,41,75,0.22)", tickfont=dict(color=INK2), title_font=dict(color=INK2))
     fig.update_yaxes(gridcolor=GRID, zeroline=False, tickfont=dict(color=INK2), title_font=dict(color=INK2))
+    judul_ = fig.layout.title.text
+    if judul_:  # judul grafik dijadikan "kartu" kecil berlatar, senada dengan judul bagian
+        fig.update_layout(title=None, margin=dict(t=56))
+        fig.add_annotation(name="judul", xref="paper", yref="paper", x=0, y=1, yshift=14, xanchor="left", yanchor="bottom",
+                           showarrow=False, align="left", borderpad=7, bgcolor="#eef4fb",
+                           bordercolor="rgba(168,120,28,0.55)", borderwidth=1,
+                           text=f"<span style='color:{TM.EMAS_TUA}'>◆</span>  {judul_}",
+                           font=dict(size=16, color=TM.BIRU_TUA, family="Cormorant Garamond, serif"))
+    if any(a.name == "judul" for a in fig.layout.annotations):
+        fig.update_layout(margin=dict(t=56))
     return fig
 
 
@@ -57,7 +68,7 @@ def garis(df: pd.DataFrame, judul: str, ysuf: str = "", tinggi: int = 360, titik
         fig.add_trace(go.Scatter(
             x=g.waktu, y=g.nilai, name=w, mode="lines+markers" if titik else "lines",
             line=dict(color=A.WARNA.get(w, INK), width=2, dash=dash),
-            marker=dict(size=8, line=dict(color=TM.NAVY_2, width=2)),
+            marker=dict(size=8, line=dict(color=TM.SURF, width=2)),
             customdata=g.periode.map(A.label_periode),
             hovertemplate="%{customdata}: <b>%{y}" + ysuf + "</b><extra>" + w + "</extra>",
         ))
@@ -93,7 +104,7 @@ def peta(data: pd.DataFrame, kol: str, suf: str) -> go.Figure:
         for i, poly in enumerate(polys):
             ring = np.array(poly[0])
             fig.add_trace(go.Scatter(x=ring[:, 0], y=ring[:, 1], fill="toself", mode="lines",
-                                     fillcolor=RAMP[idx], line=dict(color=TM.NAVY_2, width=2),
+                                     fillcolor=RAMP[idx], line=dict(color=TM.SURF, width=2),
                                      name=w, showlegend=False, hoveron="fills",
                                      text=f"{w}: {v[w]:,.2f}{suf}", hoverinfo="text"))
         ring = np.array(max(polys, key=lambda p: len(p[0]))[0])
@@ -101,11 +112,11 @@ def peta(data: pd.DataFrame, kol: str, suf: str) -> go.Figure:
         teks = f"<b>{w}</b><br>{v[w]:,.2f}{suf}"
         if w == "Kota Yogyakarta":  # wilayah kecil: label di luar dengan penunjuk
             fig.add_annotation(x=cx, y=cy, text=teks, showarrow=True, ax=150, ay=-70, arrowcolor=INK2,
-                               font=dict(color=INK, size=12), bgcolor="rgba(11,23,48,0.9)", bordercolor=TM.EMAS)
+                               font=dict(color=INK, size=12), bgcolor="rgba(255,255,255,0.95)", bordercolor=TM.BIRU)
         else:
             dy = 0.04 if w == "Sleman" else 0
             fig.add_annotation(x=cx, y=cy + dy, showarrow=False, text=teks,
-                               font=dict(color="#1b1206" if idx >= 4 else INK, size=12))
+                               font=dict(color="#ffffff" if idx >= 3 else INK, size=12))
     fig.update_xaxes(visible=False)
     fig.update_yaxes(visible=False, scaleanchor="x", scaleratio=1)
     fig.update_layout(hovermode="closest")
@@ -168,9 +179,13 @@ st.markdown("<div class='ticker'><div class='lbl'>📢 WARTA TERKINI</div><div c
             unsafe_allow_html=True)
 
 
+def koma(x) -> str:
+    """Desimal gaya Indonesia: 9.70 -> 9,70."""
+    return re.sub(r"(\d)\.(\d)", r"\1,\2", str(x))
+
+
 def kepala(judul_: str, sub: str) -> None:
-    st.markdown(f"<div class='judul-bagian' style='margin-bottom:2px'>{TM.ORNAMEN}<h3 style='font-size:34px'>"
-                f"{html.escape(judul_)}</h3></div><p style='color:{TM.INK2};margin:0 0 12px 36px'>{sub}</p>",
+    st.markdown(f"<div class='kepala'>{TM.ORNAMEN}<div><h3>{html.escape(judul_)}</h3><p>{sub}</p></div></div>",
                 unsafe_allow_html=True)
 
 
@@ -226,8 +241,8 @@ if hal == 0:
                 f"<div class='per'>{per}</div></div></div>")
 
     kartu = [
-        kpi2("penduduk", "Total Penduduk", f"{pend.nilai.sum():,.0f}".replace(",", "."), "jiwa",
-             "5 kabupaten/kota", "", "Dukcapil, 31 Des 2025"),
+        kpi2("penduduk", "Total Penduduk", f"{pend.nilai.sum() / 1e6:.2f}".replace(".", ","), "juta jiwa",
+             f"{pend.nilai.sum():,.0f} jiwa · 5 kab/kota".replace(",", "."), "", "Dukcapil, 31 Des 2025"),
         kpi2("lumbung", "Penduduk Miskin", f"{p0.nilai:.2f}".replace(".", ","), "%",
              f"{d1} {abs(p0.nilai - p0b.nilai):.2f} pp vs {A.label_periode(p0b.periode)}".replace(".", ","), k1,
              f"{A.terakhir(df, 'jml_miskin', 'DIY').nilai:,.2f} ribu jiwa · {A.label_periode(p0.periode)}".replace(",", "X").replace(".", ",").replace("X", ".")),
@@ -244,11 +259,11 @@ if hal == 0:
     with c1:
         jm = A.nilai_kab(df, "jml_miskin")
         fig = go.Figure(go.Pie(labels=jm.index, values=jm.values, hole=.62, sort=False,
-                               marker=dict(colors=[A.WARNA[w] for w in jm.index], line=dict(color=TM.NAVY_2, width=3)),
+                               marker=dict(colors=[A.WARNA[w] for w in jm.index], line=dict(color=TM.SURF, width=3)),
                                textinfo="percent", textfont=dict(color="#0b1730", size=12),
                                hovertemplate="%{label}: <b>%{value:.2f} ribu jiwa</b> (%{percent})<extra></extra>"))
         fig.add_annotation(text=f"<b>{jm.sum():.0f}</b><br>ribu jiwa", showarrow=False,
-                           font=dict(color=TM.EMAS_MUDA, size=16, family="Cormorant Garamond"))
+                           font=dict(color=TM.BIRU_TUA, size=17, family="Outfit"))
         fig.update_layout(title=f"Sebaran penduduk miskin ({lp('jml_miskin')})",
                           legend=dict(orientation="h", y=-0.08, x=0), hovermode="closest")
         st.plotly_chart(gaya(fig, 330), width="stretch")
@@ -263,7 +278,7 @@ if hal == 0:
             (f"Gini DIY {g_s.iloc[-1].nilai:.3f}", A.label_periode(g_s.iloc[-1].periode), "Ketimpangan"),
         ]
         st.markdown("<div class='lini'>" + "".join(
-            f"<div class='it'><div><div class='j'>{j}</div><div class='w'>{w}</div></div><div class='tag'>{t}</div></div>"
+            f"<div class='it'><div><div class='j'>{koma(j)}</div><div class='w'>{w}</div></div><div class='tag'>{t}</div></div>"
             for j, w, t in lini) + "</div>", unsafe_allow_html=True)
     with c3.container(border=True):
         st.markdown(TM.judul("Peringatan dini"), unsafe_allow_html=True)
@@ -271,14 +286,14 @@ if hal == 0:
         ew = ew[ew.Status.str.contains("Kritis|Waspada")].head(5)
         st.markdown("".join(
             f"<div class='sinyal'><div class='ik'>{r.Status.split()[0]}</div><div><div class='t'>{r.Wilayah}</div>"
-            f"<div class='s'>{r.Indikator}: {r.Nilai} · {r.Status.split(' ', 1)[1]}</div></div></div>"
+            f"<div class='s'>{r.Indikator}: {koma(r.Nilai)} · {r.Status.split(' ', 1)[1]}</div></div></div>"
             for r in ew.itertuples()), unsafe_allow_html=True)
 
     c1, c2, c3 = st.columns([1.15, 1.15, 1])
     with c1:
         wn = A.seri(df, "wisnus", "DIY")
         fig = go.Figure(go.Bar(x=wn.periode.map(lambda p: A.label_periode(p)[:3]), y=wn.nilai / 1e3, cliponaxis=False,
-                               marker_color=TM.EMAS, marker_line=dict(color=TM.NAVY_2, width=2),
+                               marker_color=TM.BIRU, marker_line=dict(color=TM.SURF, width=2),
                                hovertemplate="%{x}: <b>%{y:,.0f} rb</b> tamu domestik<extra></extra>"))
         fig.update_layout(title="Tamu domestik per bulan, 2025 (ribu)", hovermode="closest")
         fig.update_xaxes(tickangle=0, tickfont=dict(size=10))
@@ -298,9 +313,9 @@ if hal == 0:
             x = x[x.waktu >= 2019]
             idx.append(x.assign(wilayah=nama, nilai=x.nilai / x.nilai.iloc[0] * 100))
         fig = go.Figure()
-        for (nama, gx), col in zip(pd.concat(idx).groupby("wilayah", sort=False), [TM.EMAS_MUDA, "#338ced", "#e76624"]):
+        for (nama, gx), col in zip(pd.concat(idx).groupby("wilayah", sort=False), ["#257de0", "#f47230", "#00b894"]):
             fig.add_trace(go.Scatter(x=gx.waktu, y=gx.nilai, name=nama, mode="lines+markers", line=dict(color=col, width=2),
-                                     marker=dict(size=7, line=dict(color=TM.NAVY_2, width=2)),
+                                     marker=dict(size=7, line=dict(color=TM.SURF, width=2)),
                                      hovertemplate="%{y:.1f}<extra>" + nama + "</extra>"))
         fig.add_hline(y=100, line=dict(color=INK2, dash="dot", width=1))
         fig.update_layout(title="Kinerja (indeks 2019 = 100)")
@@ -342,7 +357,7 @@ if hal == 1:
                                  fill="toself", fillcolor="rgba(243,214,138,0.12)", line=dict(width=0), mode="lines",
                                  name="Interval prediksi 80%", hoverinfo="skip"))
         fig.add_trace(go.Scatter(x=pr.waktu, y=pr.prediksi, name="Proyeksi tren", mode="lines",
-                                 line=dict(color=TM.EMAS, width=2, dash="dot"),
+                                 line=dict(color=TM.EMAS_TUA, width=2, dash="dot"),
                                  hovertemplate="Proyeksi: <b>%{y:.2f}%</b><extra></extra>"))
         fig.add_hline(y=10, line=dict(color=INK2, width=1, dash="dash"),
                       annotation_text="Target satu digit (10%)", annotation_font_color=INK2)
@@ -419,7 +434,7 @@ if hal == 2:
             fig.add_trace(go.Scatter(x=[r.ipm], y=[r.p0], mode="markers+text", name=w, text=[w],
                                      textposition="top center",
                                      marker=dict(size=np.sqrt(r.penduduk) / 22, color=A.WARNA[w],
-                                                 line=dict(color=TM.NAVY_2, width=2)),
+                                                 line=dict(color=TM.SURF, width=2)),
                                      hovertemplate=f"{w}<br>IPM %{{x:.2f}}<br>P0 %{{y:.2f}}%<br>"
                                                    f"Penduduk {r.penduduk:,.0f}<extra></extra>"))
         fig.update_layout(title="IPM vs kemiskinan (ukuran = penduduk)", hovermode="closest",
@@ -431,7 +446,7 @@ if hal == 2:
         for w, r in T.iterrows():
             fig.add_trace(go.Scatter(x=[r.tpt], y=[r.p0], mode="markers+text", name=w, text=[w],
                                      textposition={"Kulon Progo": "top right", "Gunungkidul": "bottom right"}.get(w, "top center"),
-                                     marker=dict(size=14, color=A.WARNA[w], line=dict(color=TM.NAVY_2, width=2)),
+                                     marker=dict(size=14, color=A.WARNA[w], line=dict(color=TM.SURF, width=2)),
                                      hovertemplate=f"{w}<br>TPT %{{x:.2f}}%<br>P0 %{{y:.2f}}%<extra></extra>"))
         r = T[["p0", "tpt"]].corr().iloc[0, 1]
         fig.update_layout(title=f"Paradoks 'miskin tapi bekerja' (r = {r:.2f})", hovermode="closest",
@@ -477,7 +492,7 @@ if hal == 4:
     a, b = st.columns(2)
     with a:
         s = A.seri(df, "pertumbuhan", "DIY")
-        fig = go.Figure(go.Bar(x=s.periode, y=s.nilai, marker_color=TM.EMAS, texttemplate="%{y:.2f}%",
+        fig = go.Figure(go.Bar(x=s.periode, y=s.nilai, marker_color=TM.BIRU, texttemplate="%{y:.2f}%",
                                textposition="outside", cliponaxis=False,
                                hovertemplate="%{x}: <b>%{y:.2f}%</b><extra></extra>"))
         fig.update_layout(title="Pertumbuhan ekonomi DIY (tahunan)", hovermode="closest",
@@ -489,7 +504,7 @@ if hal == 4:
         q["tahun"] = q.periode.str[:4]
         pv = q.pivot(index="tw", columns="tahun", values="nilai")
         yoy = (pv["2025"] / pv["2024"] - 1) * 100
-        fig = go.Figure(go.Bar(x=[f"Tw{t[-1]} 2025" for t in yoy.index], y=yoy.values, marker_color=TM.EMAS,
+        fig = go.Figure(go.Bar(x=[f"Tw{t[-1]} 2025" for t in yoy.index], y=yoy.values, marker_color=TM.BIRU,
                                texttemplate="%{y:.2f}%", textposition="outside",
                                hovertemplate="%{x}: <b>%{y:.2f}%</b> (y-on-y)<extra></extra>"))
         fig.update_layout(title="Pertumbuhan triwulanan 2025 (y-on-y)",
@@ -503,14 +518,14 @@ if hal == 4:
     with b:
         u = T.reset_index(names="wilayah")
         fig = go.Figure()
-        fig.add_trace(go.Bar(x=u.wilayah, y=u.umk / 1e6, name="UMK", marker_color="#338ced",
-                             marker_line=dict(color=TM.NAVY_2, width=2),
+        fig.add_trace(go.Bar(x=u.wilayah, y=u.umk / 1e6, name="UMK", marker_color="#257de0",
+                             marker_line=dict(color=TM.SURF, width=2),
                              hovertemplate="%{x}: UMK <b>Rp%{y:.2f} jt</b><extra></extra>"))
-        fig.add_trace(go.Bar(x=u.wilayah, y=u.upah_buruh / 1e6, name="Rata-rata upah buruh", marker_color="#e76624",
-                             marker_line=dict(color=TM.NAVY_2, width=2),
+        fig.add_trace(go.Bar(x=u.wilayah, y=u.upah_buruh / 1e6, name="Rata-rata upah buruh", marker_color="#f47230",
+                             marker_line=dict(color=TM.SURF, width=2),
                              hovertemplate="%{x}: upah rata-rata <b>Rp%{y:.2f} jt</b><extra></extra>"))
         fig.add_trace(go.Scatter(x=u.wilayah, y=u.gk * 4 / 1e3, name="4 × garis kemiskinan lokal", mode="markers",
-                                 marker=dict(symbol="line-ew", size=40, line=dict(width=3, color=TM.EMAS_MUDA)),
+                                 marker=dict(symbol="line-ew", size=40, line=dict(width=3, color=TM.BIRU_TUA)),
                                  hovertemplate="%{x}: 4×GK <b>Rp%{y:.2f} jt</b><extra></extra>"))
         fig.update_layout(title=f"UMK {lp('umk')} vs upah buruh vs 4× garis kemiskinan (jt Rp)",
                           barmode="group", hovermode="closest")
@@ -534,7 +549,7 @@ if hal == 4:
         for w, r in T.iterrows():
             fig.add_trace(go.Scatter(x=[r.investasi_kapita], y=[r.p0], mode="markers+text", text=[w],
                                      textposition="top center", name=w,
-                                     marker=dict(size=14, color=A.WARNA[w], line=dict(color=TM.NAVY_2, width=2)),
+                                     marker=dict(size=14, color=A.WARNA[w], line=dict(color=TM.SURF, width=2)),
                                      hovertemplate=f"{w}<br>Investasi/kapita Rp%{{x:.2f}} jt<br>P0 %{{y:.2f}}%<extra></extra>"))
         fig.update_layout(title="Investasi per kapita 2025 vs kemiskinan",
                           hovermode="closest", xaxis_range=[-0.5, T.investasi_kapita.max() * 1.25],
@@ -546,16 +561,16 @@ if hal == 4:
         wm = A.seri(df, "wisman", "DIY")
         fig = go.Figure()
         fig.add_trace(go.Scatter(x=wn.periode.map(A.label_periode), y=wn.nilai / 1e3, name="Domestik",
-                                 line=dict(color=TM.EMAS, width=2), mode="lines+markers",
-                                 marker=dict(size=8, line=dict(color=TM.NAVY_2, width=2)),
+                                 line=dict(color=TM.BIRU, width=2), mode="lines+markers",
+                                 marker=dict(size=8, line=dict(color=TM.SURF, width=2)),
                                  hovertemplate="%{x}: <b>%{y:,.0f} rb</b><extra>Domestik</extra>"))
         fig.update_layout(title="Tamu domestik menginap di hotel DIY 2025 (ribu orang)")
         st.plotly_chart(gaya(fig, legend=False), width="stretch")
     with b:
         fig = go.Figure()
         fig.add_trace(go.Scatter(x=wm.periode.map(A.label_periode), y=wm.nilai / 1e3, name="Asing",
-                                 line=dict(color="#e76624", width=2), mode="lines+markers",
-                                 marker=dict(size=8, line=dict(color=TM.NAVY_2, width=2)),
+                                 line=dict(color="#f47230", width=2), mode="lines+markers",
+                                 marker=dict(size=8, line=dict(color=TM.SURF, width=2)),
                                  hovertemplate="%{x}: <b>%{y:,.1f} rb</b><extra>Asing</extra>"))
         fig.update_layout(title="Tamu asing menginap di hotel DIY 2025 (ribu orang)")
         st.plotly_chart(gaya(fig, legend=False), width="stretch")
