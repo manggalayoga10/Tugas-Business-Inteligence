@@ -44,38 +44,62 @@ a {{ color:{BIRU} !important; }}
 [data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {{ color:{REDUP} !important; }}
 footer {{ visibility:hidden; }}
 
-/* ---------- sidebar ---------- */
-section[data-testid="stSidebar"] {{ background:linear-gradient(180deg,{BIRU} 0%,{BIRU_TUA} 100%) !important;
-  border-right:0 !important; }}
-section[data-testid="stSidebar"] > div {{ background-image:url("{_KAWUNG_PUTIH}"); }}
-section[data-testid="stSidebar"] * {{ color:#dbe6f5; }}
+/* ---------- sidebar: panel biru membulat, tab aktif putih menjorok ke kanvas ---------- */
+section[data-testid="stSidebar"] {{ background:{KANVAS} !important; border-right:0 !important; }}
+div[data-testid="stSidebarContent"] {{ margin:14px 26px 14px 14px; width:calc(100% - 40px) !important; border-radius:26px; min-height:calc(100vh - 28px);
+  background: url("{_KAWUNG_PUTIH}"), linear-gradient(180deg, #1f5a9c 0%, {BIRU} 40%, {BIRU_TUA} 100%) !important;
+  box-shadow: 0 18px 40px rgba(15,47,92,.25); overflow:visible !important; }}
+div[data-testid="stSidebarUserContent"] {{ padding:6px 22px 26px !important; overflow:visible !important; }}
+section[data-testid="stSidebar"] * {{ color:#e3ecf8; }}
 [data-testid="stSidebarCollapseButton"] svg, [data-testid="stSidebarHeader"] svg {{ color:#fff !important; fill:#fff; }}
-.brand {{ display:flex; align-items:center; gap:12px; padding:2px 4px 18px; }}
-.brand img {{ width:40px; filter:drop-shadow(0 2px 6px rgba(0,0,0,.25)); }}
-.brand b {{ display:block; color:#fff !important; font-size:18px; font-weight:800; letter-spacing:.3px; }}
-.brand span {{ color:#b9cbe5 !important; font-size:12px; }}
-.sb-garis {{ border-top:1px dashed rgba(255,255,255,.25); margin:4px 0 14px; }}
-.sb-lbl {{ color:#9fb6d8 !important; font-size:11px; font-weight:700; letter-spacing:1.6px; margin:6px 0 6px 6px; }}
+.brand {{ display:flex; align-items:center; gap:12px; padding:0 2px 4px; }}
+.brand img {{ width:42px; filter:drop-shadow(0 2px 6px rgba(0,0,0,.25)); }}
+.brand b {{ display:block; color:#fff !important; font-size:17px; font-weight:800; letter-spacing:.4px; line-height:1.1; white-space:nowrap; }}
+.brand span {{ display:block; color:#cfdcf0 !important; font-size:10px; font-weight:600; letter-spacing:1px; white-space:nowrap; }}
+.sb-garis {{ border-top:2px dashed rgba(255,255,255,.55); margin:20px 2px; }}
+.profil {{ display:flex; align-items:center; gap:14px; padding:0 2px; }}
+.profil .av {{ width:62px; height:62px; flex:none; border-radius:50%; background:linear-gradient(180deg,#e9f1fb,#c9dcf3);
+  border:3px solid #fff; box-shadow:0 6px 14px rgba(0,0,0,.25); display:flex; align-items:flex-end; justify-content:center; overflow:hidden; }}
+.profil .av svg {{ width:50px; }}
+.profil b {{ display:block; color:#fff !important; font-size:15px; font-weight:700; }}
+.profil .bintang {{ color:#f5c542 !important; font-size:19px; letter-spacing:1px; line-height:1.1; }}
+.profil .bintang i {{ color:#ffffff !important; font-style:normal; }}
+.profil small {{ display:block; color:#cfdcf0 !important; font-size:10.5px; }}
 section[data-testid="stSidebar"] div[role="radiogroup"], section[data-testid="stSidebar"] div[data-testid="stRadio"],
-section[data-testid="stSidebar"] div[data-testid="stRadio"] > div {{ width:100% !important; gap:2px; }}
+section[data-testid="stSidebar"] div[data-testid="stRadio"] > div {{ width:100% !important; gap:4px; overflow:visible !important; }}
 section[data-testid="stSidebar"] div[role="radiogroup"] {{ align-items:stretch !important; flex-direction:column; }}
-section[data-testid="stSidebar"] div[role="radiogroup"] > div {{ width:100% !important; }}
-section[data-testid="stSidebar"] div[role="radiogroup"] label {{ width:calc(100% + 1.6rem) !important; padding:11px 14px;
-  border-radius:14px 0 0 14px; margin:0; transition:background .15s; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] > div {{ width:100% !important; overflow:visible !important; }}
+section[data-testid="stSidebar"] div[data-testid="stElementContainer"]:has(div[data-testid="stRadio"]) {{ width:100% !important; }}
+[data-testid="stSidebarResizeHandle"], section[data-testid="stSidebar"] > div:last-child:not([data-testid]) {{ background:transparent !important; border:0 !important; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label {{ position:relative; width:100% !important; padding:12px 16px;
+  margin:0; border-radius:16px; transition:background .15s; }}
 section[data-testid="stSidebar"] label[data-testid="stRadioOption"] > div > div:first-child:not([data-testid]) {{ display:none; }}
 section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {{ background:rgba(255,255,255,.08); }}
-section[data-testid="stSidebar"] div[role="radiogroup"] label p {{ color:#dbe6f5 !important; font-size:14.5px; font-weight:500; }}
-section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] {{ background:{KANVAS} !important; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label p {{ color:#fff !important; font-size:16.5px; font-weight:500; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label span[data-testid="stIconMaterial"] {{ font-size:23px !important; margin-right:8px; vertical-align:-5px; }}
+/* tab aktif: putih, menjorok sampai kanvas, dengan lekuk di atas & bawah */
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] {{ background:{KANVAS} !important;
+  width:calc(100% + 72px) !important; margin-left:-4px; padding:16px 18px; border-radius:22px 0 0 22px;
+  box-shadow:-30px 0 0 -14px {EMAS}; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"]::before,
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"]::after {{ content:""; position:absolute;
+  right:26px; width:24px; height:24px; pointer-events:none; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"]::before {{ top:-24px;
+  background:radial-gradient(circle at 0 0, transparent 23.5px, {KANVAS} 24px); }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"]::after {{ bottom:-24px;
+  background:radial-gradient(circle at 0 100%, transparent 23.5px, {KANVAS} 24px); }}
 section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] p,
-section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] span {{ color:{BIRU} !important; font-weight:700; }}
-.sb-link a {{ display:block; padding:7px 8px; border-radius:10px; color:#dbe6f5 !important; text-decoration:none; font-size:13.5px; }}
-.sb-link a:hover {{ background:rgba(255,255,255,.08); }}
-.sb-istimewa {{ margin-top:18px; padding:14px; border-radius:16px; background:rgba(255,255,255,.07);
-  border:1px solid rgba(255,255,255,.14); text-align:center; }}
-.sb-istimewa .ak {{ font-family:'Noto Sans Javanese',serif; color:{EMAS} !important; font-size:17px; }}
-.sb-istimewa b {{ color:#fff !important; display:block; font-size:14px; }}
-.sb-istimewa i {{ color:#b9cbe5 !important; font-size:12px; }}
-.sb-catatan {{ margin-top:12px; font-size:11px; color:#9fb6d8 !important; line-height:1.4; }}
+section[data-testid="stSidebar"] div[role="radiogroup"] label[data-selected="true"] span {{ color:{BIRU_TUA} !important; font-weight:800; }}
+/* tombol keluar: pil bergaris dengan panah dalam lingkaran */
+div[class*="st-key-keluar"] {{ margin-top:22px; }}
+div[class*="st-key-keluar"] button {{ width:auto !important; min-height:0 !important; padding:5px 6px 5px 26px !important;
+  border-radius:999px !important; background:transparent !important; border:2px solid #f3d68a !important; box-shadow:none !important; }}
+div[class*="st-key-keluar"] button span[data-has-shortcut] {{ display:flex; align-items:center; flex-direction:row-reverse !important; gap:14px; }}
+div[class*="st-key-keluar"] button p {{ color:#fff !important; font-size:16px !important; font-weight:500; letter-spacing:1px; }}
+div[class*="st-key-keluar"] button span[data-testid="stIconMaterial"] {{ color:{BIRU_TUA} !important; background:#fff; border-radius:50%;
+  font-size:20px !important; padding:3px; }}
+div[class*="st-key-keluar"] button:hover {{ background:rgba(255,255,255,.1) !important; }}
+.sb-catatan {{ margin-top:16px; font-size:10.5px; color:#b9cbe5 !important; line-height:1.4; }}
 
 /* ---------- kepala halaman ---------- */
 .kepala5 {{ display:flex; align-items:flex-end; justify-content:space-between; gap:18px; margin:2px 0 18px; flex-wrap:wrap; }}

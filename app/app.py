@@ -125,10 +125,9 @@ def lp(kode: str) -> str:
     """Label periode terbaru yang lengkap untuk 5 kab/kota."""
     return A.label_periode(A.periode_terbaru(df, kode))
 
-HALAMAN = [":material/space_dashboard: Ringkasan", ":material/trending_down: Kemiskinan & Ketimpangan",
-           ":material/map: Kesenjangan Wilayah", ":material/radar: Indeks Kerentanan",
-           ":material/payments: Ekonomi, Upah & Wisata", ":material/tune: Simulasi Kebijakan",
-           ":material/database: Data & Metodologi"]
+HALAMAN = [":material/home: Ringkasan", ":material/trending_down: Kemiskinan", ":material/map: Kesenjangan",
+           ":material/radar: Kerentanan", ":material/payments: Ekonomi", ":material/tune: Simulasi",
+           ":material/description: Data"]
 if "nav" not in st.session_state or st.session_state.nav not in HALAMAN:
     st.session_state.nav = HALAMAN[0]
 
@@ -139,17 +138,29 @@ _bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agust
           "Oktober", "November", "Desember"]
 _tgl = f"{_hari} {_pasaran}, {_wib.day} {_bulan[_wib.month - 1][:3]} {_wib.year}"
 
+_jenis = df.jenis.value_counts(normalize=True)
+_bintang = max(1, min(5, round(_jenis.get("bps_primer", 0) * 5)))
+AVATAR = """<svg viewBox='0 0 60 60'><circle cx='30' cy='23' r='11' fill='#f1c9a5'/>
+<path d='M18 20 C18 8 42 8 42 20 C40 14 20 14 18 20Z' fill='#1d4e89'/><path d='M17 19 H43' stroke='#c9a23a' stroke-width='2'/>
+<path d='M8 60 C10 42 50 42 52 60Z' fill='#2c6cb5'/><path d='M24 44 L30 52 L36 44' fill='#fff'/></svg>"""
+
+
+def keluar() -> None:
+    """Kembali ke layar pembuka Sugeng Rawuh."""
+    for k in ("rawuh", "nav"):
+        st.session_state.pop(k, None)
+
+
 with st.sidebar:
-    st.markdown(f"""<div class='brand'><img src='{TM.FOTO}/gunungan.png' alt=''><div><b>Jogja Inklusif</b>
-      <span>Dashboard Wilayah D.I. Yogyakarta</span></div></div><div class='sb-garis'></div>
-      <div class='sb-lbl'>MENU</div>""", unsafe_allow_html=True)
+    st.markdown(f"""<div class='brand'><img src='{TM.FOTO}/gunungan.png' alt=''><div><b>JOGJA INKLUSIF</b>
+      <span>DASHBOARD WILAYAH DIY</span></div></div><div class='sb-garis'></div>
+      <div class='profil'><div class='av'>{AVATAR}</div><div><b>Analis Wilayah</b>
+      <div class='bintang' title='Keandalan data: porsi angka dari rilis BPS langsung'>{"★" * _bintang}<i>{"★" * (5 - _bintang)}</i></div>
+      <small>keandalan data {_jenis.get("bps_primer", 0) * 100:.0f}% BPS primer</small></div></div>
+      <div class='sb-garis'></div>""", unsafe_allow_html=True)
     hal = HALAMAN.index(st.radio("Navigasi", HALAMAN, key="nav", label_visibility="collapsed"))
-    st.markdown("""<div class='sb-garis' style='margin-top:16px'></div><div class='sb-lbl'>SUMBER</div><div class='sb-link'>
-      <a href='https://yogyakarta.bps.go.id' target='_blank'>BPS Provinsi D.I. Yogyakarta ↗</a>
-      <a href='https://webapi.bps.go.id/developer/' target='_blank'>BPS WebAPI ↗</a>
-      <a href='https://github.com/manggalayoga10/Tugas-Business-Inteligence' target='_blank'>Kode &amp; data (GitHub) ↗</a></div>
-      <div class='sb-istimewa'><div class='ak'>ꦔꦪꦺꦴꦒꦾꦏꦂꦠ</div><b>Yogyakarta Istimewa</b><i>Hamemayu Hayuning Bawana</i></div>
-      <div class='sb-catatan'>Proyek tugas mata kuliah Business Intelligence. Bukan produk resmi Pemda DIY.</div>""",
+    st.button("keluar", key="keluar", icon=":material/arrow_forward:", on_click=keluar)
+    st.markdown("<div class='sb-catatan'>Proyek tugas mata kuliah Business Intelligence. Bukan produk resmi Pemda DIY.</div>",
                 unsafe_allow_html=True)
 
 
