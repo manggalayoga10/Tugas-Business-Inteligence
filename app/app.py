@@ -26,6 +26,7 @@ st.set_page_config(page_title="Jogja Inklusif · Dashboard Wilayah DIY", page_ic
                    initial_sidebar_state="expanded")
 st.markdown(TM.CSS3, unsafe_allow_html=True)   # gaya animasi pembuka
 st.markdown(UI.CSS, unsafe_allow_html=True)    # sistem desain v5
+st.markdown(UI.CSS_LINTASAN, unsafe_allow_html=True)
 # animasi pembuka "Sugeng Rawuh": sekali per sesi; ?intro=0 untuk melewati (dipakai halaman Vercel)
 if "rawuh" not in st.session_state:
     st.session_state.rawuh = True
@@ -188,7 +189,8 @@ if hal == 0:
     kepala("Ringkasan Wilayah", f"{salam}. Potret pembangunan inklusif lima kabupaten/kota D.I. Yogyakarta dari data resmi BPS.")
 
     # ---- baris 1: KPI
-    k1, k2, k3 = st.columns([1, 1, 1.1], gap="medium")
+    kiri, k3 = st.columns([2.08, 1.1], gap="medium")
+    k1, k2 = kiri.columns(2, gap="medium")
     with k1:
         with st.container(key="utama_p0"):
             st.markdown(UI.judul_kartu("Penduduk miskin DIY", A.label_periode(p0.periode), "trending_down")
@@ -215,6 +217,10 @@ if hal == 0:
                         + f"<div class='nilai'>{koma(f'{tpt.nilai:.2f}')}<small> %</small></div>"
                         + delta(tpt.nilai - tptb.nilai, False, suf=" poin")
                         + f"<span class='ket'>&nbsp; vs {A.label_periode(tptb.periode)}</span>", unsafe_allow_html=True)
+    with kiri, st.container(key="lintasan"):
+        sp = A.seri(df, "p0", "DIY")
+        st.markdown(UI.lintasan(sp.waktu.tolist(), sp.nilai.tolist(), sp.periode.map(A.label_periode).tolist()),
+                    unsafe_allow_html=True)
     with k3:
         with st.container(key="kartu_gini"):
             kat = "rendah" if gin.nilai < 0.3 else "sedang" if gin.nilai <= 0.5 else "tinggi"
@@ -224,8 +230,14 @@ if hal == 0:
                         + f"<div style='text-align:center;margin-top:10px'>{delta(gin.nilai - ginb.nilai, False, '{:.3f}')}"
                           f"<span class='ket'>&nbsp; vs {A.label_periode(ginb.periode)}</span></div>", unsafe_allow_html=True)
         with st.container(key="kartu_wis"):
-            st.markdown(UI.judul_kartu("Tamu hotel 2025", "Domestik + mancanegara, hotel bintang & nonbintang", "hotel")
-                        + f"<div class='nilai'>{koma(f'{wis / 1e6:.2f}')}<small> juta tamu</small></div>",
+            wd = A.seri(df, "wisnus", "DIY").nilai.sum()
+            wm = wis - wd
+            st.markdown(UI.judul_kartu("Tamu hotel 2025", "Hotel bintang & nonbintang", "hotel")
+                        + f"<div class='nilai'>{koma(f'{wis / 1e6:.2f}')}<small> juta tamu</small></div>"
+                        + f"<div class='pita'><span style='width:{wd / wis * 100:.1f}%;background:{UI.BIRU}'></span>"
+                          f"<span style='width:{wm / wis * 100:.1f}%;background:{UI.EMAS}'></span></div>"
+                        + f"<div class='legenda'><span><i style='background:{UI.BIRU}'></i>Domestik <b>{koma(f'{wd / 1e6:.2f}')} jt</b></span>"
+                          f"<span><i style='background:{UI.EMAS}'></i>Mancanegara <b>{wm / 1e3:.0f} rb</b></span></div>",
                         unsafe_allow_html=True)
 
     # ---- baris 2: per kab/kota + peringatan

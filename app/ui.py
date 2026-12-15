@@ -212,3 +212,69 @@ def gauge(frac: float, n: int = 26) -> str:
         seg.append("<path d='M{:.1f} {:.1f} L{:.1f} {:.1f} L{:.1f} {:.1f} L{:.1f} {:.1f}Z' fill='{}' rx='3'/>"
                    .format(*p[0], *p[1], *p[2], *p[3], warna))
     return f"<svg viewBox='0 0 300 160'>{''.join(seg)}</svg>"
+
+
+def lintasan(waktu: list[float], nilai: list[float], label: list[str], target: float = 10.0) -> str:
+    """Kartu lebar 'mewah': area emas lintasan kemiskinan DIY, garis target, titik penting (SVG + label HTML)."""
+    x0, x1 = min(waktu), max(waktu)
+    lo, hi = min(min(nilai), target) - 0.6, max(nilai) + 0.5
+    X = [(w - x0) / (x1 - x0) * 100 for w in waktu]
+    Y = [(hi - v) / (hi - lo) * 100 for v in nilai]
+    garis = " ".join(f"{x:.2f},{y:.2f}" for x, y in zip(X, Y))
+    area = f"0,100 {garis} 100,100"
+    yt = (hi - target) / (hi - lo) * 100
+    puncak = max(range(len(nilai)), key=lambda i: (nilai[i], -i))
+    titik = ""
+    for i, kls in ((0, "awal"), (puncak, "puncak"), (len(nilai) - 1, "akhir")):
+        titik += (f"<div class='lt-dot {kls}' style='left:{X[i]:.2f}%;top:{Y[i]:.2f}%'>"
+                  f"<span>{label[i]}<b>{str(f'{nilai[i]:.2f}').replace('.', ',')}%</b></span></div>")
+    tahun = "".join(f"<span style='left:{(t - x0) / (x1 - x0) * 100:.2f}%'>{t}</span>"
+                    for t in range(int(x0) + (int(x0) % 2), int(x1) + 1, 2))
+    turun = str(f"{nilai[0] - nilai[-1]:.2f}").replace(".", ",")
+    return f"""<div class='lintasan'><div class='lt-kiri'><div class='lt-lbl'>LINTASAN KEMISKINAN DIY</div>
+<div class='lt-big'>−{turun}<small> poin</small></div>
+<div class='lt-sub'>{label[0]} {str(f'{nilai[0]:.2f}').replace('.', ',')}% → {label[-1]} {str(f'{nilai[-1]:.2f}').replace('.', ',')}%.
+Sempat naik ke puncak {str(f'{nilai[puncak]:.2f}').replace('.', ',')}% saat pandemi, kini menembus target satu digit.</div></div>
+<div class='lt-plot'><svg viewBox='0 0 100 100' preserveAspectRatio='none'>
+<defs><linearGradient id='ltg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{EMAS}' stop-opacity='.45'/>
+<stop offset='1' stop-color='{EMAS}' stop-opacity='0'/></linearGradient></defs>
+<polygon points='{area}' fill='url(#ltg)'/>
+<line x1='0' x2='100' y1='{yt:.2f}' y2='{yt:.2f}' stroke='#ffffff' stroke-opacity='.45' stroke-dasharray='1.2 1.2' vector-effect='non-scaling-stroke'/>
+<polyline points='{garis}' fill='none' stroke='#f3d68a' stroke-width='2.4' stroke-linejoin='round' vector-effect='non-scaling-stroke'/></svg>
+<div class='lt-target' style='top:{yt:.2f}%'>target 10%</div>{titik}<div class='lt-thn'>{tahun}</div></div></div>"""
+
+
+CSS_LINTASAN = f"""<style>
+.lintasan {{ position:relative; display:flex; gap:28px; height:202px; box-sizing:border-box; padding:22px 26px 20px; border-radius:20px;
+  overflow:hidden; color:#fff; border:1px solid rgba(201,162,58,.55);
+  background: radial-gradient(600px 200px at 85% 0%, rgba(201,162,58,.22), transparent 60%),
+    linear-gradient(135deg, #0b2447 0%, {BIRU_TUA} 45%, {BIRU} 100%);
+  box-shadow: 0 16px 34px rgba(15,47,92,.30), inset 0 1px 0 rgba(255,255,255,.08); }}
+.lintasan::before {{ content:""; position:absolute; inset:0; background-image:url("{_KAWUNG_PUTIH}"); background-size:56px; opacity:.9; pointer-events:none; }}
+.lintasan::after {{ content:""; position:absolute; left:26px; right:26px; top:0; height:3px; border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg, transparent, {EMAS}, transparent); }}
+.lt-kiri {{ position:relative; flex:0 0 31%; }}
+.lt-lbl {{ font-size:11px; font-weight:700; letter-spacing:2px; color:{EMAS}; }}
+.lt-big {{ font-family:{ANGKA}; font-size:44px; font-weight:500; letter-spacing:-1px; line-height:1.1; margin-top:8px; color:#fff; }}
+.lt-big small {{ font-family:'Plus Jakarta Sans',sans-serif; font-size:15px; color:#c9d8ee; letter-spacing:0; }}
+.lt-sub {{ font-size:12.5px; line-height:1.5; color:#c9d8ee; margin-top:6px; }}
+.lt-plot {{ position:relative; flex:1; margin:18px 8px 20px 0; }}
+.lt-plot svg {{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }}
+.lt-target {{ position:absolute; left:2px; transform:translateY(-120%); font-size:10.5px; color:#dbe6f5; opacity:.8; }}
+.lt-dot {{ position:absolute; width:11px; height:11px; margin:-5.5px 0 0 -5.5px; border-radius:50%; background:#f3d68a;
+  box-shadow:0 0 0 3px rgba(243,214,138,.25), 0 0 12px rgba(243,214,138,.7); }}
+.lt-dot span {{ position:absolute; bottom:15px; left:50%; transform:translateX(-50%); white-space:nowrap; font-size:10.5px;
+  color:#c9d8ee; text-align:center; line-height:1.2; }}
+.lt-dot span b {{ display:block; font-family:{ANGKA}; font-size:14px; font-weight:600; color:#fff; }}
+.lt-dot.awal span {{ left:0; transform:none; }} .lt-dot.akhir span {{ left:auto; right:0; transform:none; }}
+.lt-dot.akhir {{ width:13px; height:13px; margin:-6.5px 0 0 -6.5px; background:#fff; box-shadow:0 0 0 4px rgba(201,162,58,.55), 0 0 16px rgba(243,214,138,.9); }}
+.lt-thn {{ position:absolute; left:0; right:0; bottom:-20px; height:14px; }}
+.lt-thn span {{ position:absolute; transform:translateX(-50%); font-size:10.5px; color:#9fb6d8; }}
+div[class*="st-key-utama_p0"], div[class*="st-key-kartu_pend"] {{ height:206px !important; box-sizing:border-box; flex:0 0 auto !important; }}
+div[class*="st-key-kartu_ipm"], div[class*="st-key-kartu_tpt"] {{ height:182px !important; box-sizing:border-box; flex:0 0 auto !important; }}
+div[class*="st-key-kartu_gini"] {{ height:404px !important; box-sizing:border-box; flex:0 0 auto !important; }}
+div[class*="st-key-kartu_wis"] {{ height:202px !important; box-sizing:border-box; flex:0 0 auto !important; }}
+div[class*="st-key-lintasan"] {{ height:202px !important; box-sizing:border-box; flex:0 0 auto !important; padding:0 !important; }}
+div[class*="st-key-lintasan"] div[data-testid="stElementContainer"], div[class*="st-key-lintasan"] .stMarkdown,
+div[class*="st-key-lintasan"] div[data-testid="stMarkdownContainer"], div[class*="st-key-lintasan"] .lintasan {{ height:100%; }}
+</style>"""
