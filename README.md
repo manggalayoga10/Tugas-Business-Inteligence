@@ -20,29 +20,24 @@ investasi, dan pariwisata per kabupaten/kota.
 | 🧪 Simulasi Kebijakan | What-if percepatan penurunan kemiskinan & target | Skenario |
 | 📚 Data & Metodologi | Silsilah data, label keandalan, tautan sumber, SDGs, unduh CSV | Transparansi |
 
-### Desain bernuansa Jawa–Ngayogyakarta
+### Desain antarmuka (v5 "Biru Keraton")
 
-Tema visual "Pendhapa Enjing" di `app/tema.py`: kartu kaca putih lembut di atas
-latar gading-biru bermotif **kawung** samar, dengan warna utama **biru keraton** dan
-aksen **emas prada**, garis **parang** dan **tumpal**, serta ornamen sudut. Angka
-memakai font **Outfit** (angka lurus dan sejajar) agar mudah dibaca, dengan desimal
-koma gaya Indonesia. Judul halaman, judul bagian, dan judul grafik diberi kartu. Isinya:
+Dirombak total mengikuti pola dashboard modern yang bersih dan mudah dipakai
+(`app/ui.py`):
 
-- **Bilah atas** dengan logo **gunungan**, tanggal Jawa lengkap dengan
-  **pasaran** (Legi–Kliwon), dan label *proyek tugas, bukan produk resmi Pemda*.
-- **Warta Terkini**, ticker rilis BPS dan temuan otomatis.
-- **Hero Pendhapa** berfoto Pagelaran Kraton dengan lapis biru keraton, ditambah
-  kartu salam beraksara Jawa dengan topeng dan medali **ISTIMEWA**.
-- **Kartu KPI** berikon budaya (blangkon, caping, lumbung, topeng), donut
-  sebaran penduduk miskin, linimasa capaian, umpan peringatan dini,
-  **aksi cepat** ke tiap halaman, dan grafik kinerja berindeks 2019=100.
-- **Sidebar** dengan gunungan "Yogyakarta Istimewa", aksara Jawa, dan motto
-  *Hamemayu Hayuning Bawana*.
-
-- **Animasi pembuka "Sugeng Rawuh"**: tirai terbuka, gunungan bercahaya, lalu
-  salam beraksara Jawa sebelum masuk ke dashboard (sekali per sesi, ±5 detik).
-- **Foto budaya**: Pagelaran Kraton pada hero, topeng pada kartu salam, gunungan
-  pada sidebar, dan galeri *Pusaka budaya* (Sendratari Ramayana, keris, topeng).
+- **Sidebar biru keraton** dengan logo gunungan, menu ber-ikon, dan penanda halaman
+  aktif berbentuk tab putih yang menyatu dengan kanvas. Motif kawung hanya samar.
+- **Kepala halaman** berisi judul besar, penjelasan satu kalimat, tanggal Jawa
+  (dengan pasaran), dan penanda "Data resmi BPS".
+- **Kartu KPI** putih bersudut lembut dengan ikon garis, angka besar ber-font
+  **Outfit**, dan lencana perubahan berwarna (hijau membaik, merah memburuk). Satu
+  kartu utama (kemiskinan DIY) berwarna biru tua dengan foto kraton samar.
+- **Visual yang langsung terbaca**: pita komposisi penduduk, gauge bersegmen untuk
+  Gini, grafik perbandingan kab/kota dengan tombol pilihan indikator, dan daftar
+  peringatan dini dengan lencana status.
+- **Temuan otomatis** tampil sebagai kartu bertag, dan foto budaya di bagian
+  *Jogja Istimewa*.
+- Animasi pembuka **"Sugeng Rawuh"** (sekali per sesi) tetap ada.
 
 Ornamen garis (kawung, parang, tumpal, ikon) digambar sendiri sebagai SVG. Foto di
 `app/static/` disediakan oleh pemilik proyek untuk keperluan tugas kuliah
