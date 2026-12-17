@@ -126,13 +126,14 @@ div[class*="st-key-utama"] {{ border-radius:20px; padding:22px 24px !important; 
   background: linear-gradient(135deg, rgba(15,47,92,.94), rgba(29,78,137,.90)), url('{TM.FOTO}/kraton.jpg') center/cover;
   box-shadow: 0 14px 30px rgba(15,47,92,.28); }}
 .kt {{ display:flex; justify-content:space-between; align-items:center; gap:10px; }}
+.kt > div:first-child {{ min-width:0; }}
 .kt h4 {{ margin:0 !important; padding:0 !important; font-size:16px !important; font-weight:700 !important; }}
 .kt .s {{ color:{REDUP}; font-size:12.5px; margin-top:2px; }}
 .kt .ik {{ width:40px; height:40px; flex:none; border-radius:12px; display:flex; align-items:center; justify-content:center;
   background:{BIRU_MUDA}; color:{BIRU}; }}
 .mi {{ font-family:'Material Symbols Rounded'; font-weight:normal; font-style:normal; font-size:22px; line-height:1;
   letter-spacing:normal; text-transform:none; white-space:nowrap; font-feature-settings:'liga'; -webkit-font-smoothing:antialiased; }}
-.nilai {{ font-family:{ANGKA}; font-variant-numeric:lining-nums tabular-nums; font-weight:500; font-size:40px; line-height:1.1;
+.nilai {{ font-family:{ANGKA}; font-variant-numeric:lining-nums tabular-nums; font-weight:500; font-size:clamp(30px, 2.6vw, 40px); line-height:1.1;
   color:{TEKS}; letter-spacing:-1px; margin-top:12px; }}
 .nilai small {{ font-family:'Plus Jakarta Sans',sans-serif; font-size:15px; color:{REDUP}; letter-spacing:0; font-weight:500; }}
 .badge {{ display:inline-flex; align-items:center; gap:4px; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700;
@@ -154,7 +155,7 @@ div[class*="st-key-utama"] .badge.baik {{ background:rgba(255,255,255,.16); colo
 .gauge {{ text-align:center; margin-top:6px; }}
 .gauge svg {{ width:100%; max-width:300px; }}
 .gauge {{ position:relative; }}
-.gauge .g-nilai {{ position:absolute; left:0; right:0; top:52%; font-family:{ANGKA}; font-size:40px; font-weight:500; color:{TEKS}; letter-spacing:-1px; }}
+
 .gauge .g-ket {{ margin-top:4px; }}
 .gauge .g-ket {{ color:{REDUP}; font-size:13px; }}
 .bar-target {{ height:14px; border-radius:999px; background:{BIRU_MUDA}; margin-top:14px; overflow:hidden; }}
@@ -244,6 +245,13 @@ def gauge(frac: float, n: int = 26) -> str:
     return f"<svg viewBox='0 0 300 160'>{''.join(seg)}</svg>"
 
 
+def gauge_angka(frac: float, teks: str) -> str:
+    """Gauge dengan angka di dalam SVG agar ikut menyesuaikan ukuran kartu (tidak menabrak keterangan)."""
+    svg = gauge(frac)
+    return svg.replace("</svg>", f"<text x='150' y='150' text-anchor='middle' font-family=\"Outfit, sans-serif\" "
+                                 f"font-size='46' font-weight='500' fill='{TEKS}'>{teks}</text></svg>")
+
+
 def lintasan(waktu: list[float], nilai: list[float], label: list[str], target: float = 10.0) -> str:
     """Kartu lebar 'mewah': area emas lintasan kemiskinan DIY, garis target, titik penting (SVG + label HTML)."""
     x0, x1 = min(waktu), max(waktu)
@@ -275,7 +283,7 @@ Sempat naik ke puncak {str(f'{nilai[puncak]:.2f}').replace('.', ',')}% saat pand
 
 
 CSS_LINTASAN = f"""<style>
-.lintasan {{ position:relative; display:flex; gap:28px; height:202px; box-sizing:border-box; padding:22px 26px 20px; border-radius:20px;
+.lintasan {{ position:relative; display:flex; gap:28px; min-height:202px; box-sizing:border-box; padding:22px 26px 20px; border-radius:20px;
   overflow:hidden; color:#fff; border:1px solid rgba(201,162,58,.55);
   background: radial-gradient(600px 200px at 85% 0%, rgba(201,162,58,.22), transparent 60%),
     linear-gradient(135deg, #0b2447 0%, {BIRU_TUA} 45%, {BIRU} 100%);
@@ -283,9 +291,10 @@ CSS_LINTASAN = f"""<style>
 .lintasan::before {{ content:""; position:absolute; inset:0; background-image:url("{_KAWUNG_PUTIH}"); background-size:56px; opacity:.9; pointer-events:none; }}
 .lintasan::after {{ content:""; position:absolute; left:26px; right:26px; top:0; height:3px; border-radius:0 0 3px 3px;
   background:linear-gradient(90deg, transparent, {EMAS}, transparent); }}
-.lt-kiri {{ position:relative; flex:0 0 31%; }}
+.lt-kiri {{ position:relative; flex:0 0 31%; min-width:170px; }}
+@media (max-width:1300px) {{ .lt-dot.awal span {{ display:none; }} }}
 .lt-lbl {{ font-size:11px; font-weight:700; letter-spacing:2px; color:{EMAS}; }}
-.lt-big {{ font-family:{ANGKA}; font-size:44px; font-weight:500; letter-spacing:-1px; line-height:1.1; margin-top:8px; color:#fff; }}
+.lt-big {{ font-family:{ANGKA}; font-size:clamp(32px, 3vw, 44px); font-weight:500; letter-spacing:-1px; line-height:1.1; margin-top:8px; color:#fff; }}
 .lt-big small {{ font-family:'Plus Jakarta Sans',sans-serif; font-size:15px; color:#c9d8ee; letter-spacing:0; }}
 .lt-sub {{ font-size:12.5px; line-height:1.5; color:#c9d8ee; margin-top:6px; }}
 .lt-plot {{ position:relative; flex:1; margin:18px 8px 20px 0; }}
@@ -300,11 +309,10 @@ CSS_LINTASAN = f"""<style>
 .lt-dot.akhir {{ width:13px; height:13px; margin:-6.5px 0 0 -6.5px; background:#fff; box-shadow:0 0 0 4px rgba(201,162,58,.55), 0 0 16px rgba(243,214,138,.9); }}
 .lt-thn {{ position:absolute; left:0; right:0; bottom:-20px; height:14px; }}
 .lt-thn span {{ position:absolute; transform:translateX(-50%); font-size:10.5px; color:#9fb6d8; }}
-div[class*="st-key-utama_p0"], div[class*="st-key-kartu_pend"] {{ height:206px !important; box-sizing:border-box; flex:0 0 auto !important; }}
-div[class*="st-key-kartu_ipm"], div[class*="st-key-kartu_tpt"] {{ height:182px !important; box-sizing:border-box; flex:0 0 auto !important; }}
-div[class*="st-key-kartu_gini"] {{ height:404px !important; box-sizing:border-box; flex:0 0 auto !important; }}
-div[class*="st-key-kartu_wis"] {{ height:202px !important; box-sizing:border-box; flex:0 0 auto !important; }}
-div[class*="st-key-lintasan"] {{ height:202px !important; box-sizing:border-box; flex:0 0 auto !important; padding:0 !important; }}
-div[class*="st-key-lintasan"] div[data-testid="stElementContainer"], div[class*="st-key-lintasan"] .stMarkdown,
-div[class*="st-key-lintasan"] div[data-testid="stMarkdownContainer"], div[class*="st-key-lintasan"] .lintasan {{ height:100%; }}
+div[class*="st-key-utama_p0"], div[class*="st-key-kartu_pend"] {{ min-height:206px !important; box-sizing:border-box; }}
+div[class*="st-key-kartu_ipm"], div[class*="st-key-kartu_tpt"] {{ min-height:182px !important; box-sizing:border-box; }}
+div[class*="st-key-kartu_gini"] {{ min-height:404px !important; box-sizing:border-box; }}
+div[class*="st-key-kartu_wis"] {{ min-height:202px !important; box-sizing:border-box; }}
+div[class*="st-key-lintasan"] {{ min-height:202px !important; box-sizing:border-box; padding:0 !important; }}
+
 </style>"""
