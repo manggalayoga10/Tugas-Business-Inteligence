@@ -46,17 +46,23 @@ footer {{ visibility:hidden; }}
 
 /* ---------- sidebar: panel biru membulat, tab aktif putih menjorok ke kanvas ---------- */
 section[data-testid="stSidebar"] {{ background:{KANVAS} !important; border-right:0 !important; }}
-div[data-testid="stSidebarContent"] {{ margin:14px 26px 14px 14px; width:calc(100% - 40px) !important; border-radius:26px; min-height:calc(100vh - 28px);
-  background: url("{_KAWUNG_PUTIH}"), linear-gradient(180deg, #1f5a9c 0%, {BIRU} 40%, {BIRU_TUA} 100%) !important;
-  box-shadow: 0 18px 40px rgba(15,47,92,.25); overflow:visible !important; }}
-div[data-testid="stSidebarUserContent"] {{ padding:6px 22px 26px !important; overflow:visible !important; }}
+/* panel biru digambar oleh section::before agar isi sidebar tetap bisa digulir di layar pendek */
+section[data-testid="stSidebar"]::before {{ content:""; position:absolute; top:14px; bottom:14px; left:14px; right:26px;
+  border-radius:26px; z-index:0; pointer-events:none;
+  background: url("{_KAWUNG_PUTIH}"), linear-gradient(180deg, #1f5a9c 0%, {BIRU} 40%, {BIRU_TUA} 100%);
+  box-shadow: 0 18px 40px rgba(15,47,92,.25); }}
+div[data-testid="stSidebarContent"] {{ position:relative; z-index:1; background:transparent !important;
+  overflow-y:auto !important; overflow-x:hidden !important; scrollbar-width:none; }}
+div[data-testid="stSidebarContent"]::-webkit-scrollbar {{ display:none; }}
+div[data-testid="stSidebarHeader"] {{ padding-right:44px !important; }}
+div[data-testid="stSidebarUserContent"] {{ padding:0 48px 40px 36px !important; }}
 section[data-testid="stSidebar"] * {{ color:#e3ecf8; }}
 [data-testid="stSidebarCollapseButton"] svg, [data-testid="stSidebarHeader"] svg {{ color:#fff !important; fill:#fff; }}
 .brand {{ display:flex; align-items:center; gap:12px; padding:0 2px 4px; }}
 .brand img {{ width:42px; filter:drop-shadow(0 2px 6px rgba(0,0,0,.25)); }}
 .brand b {{ display:block; color:#fff !important; font-size:17px; font-weight:800; letter-spacing:.4px; line-height:1.1; white-space:nowrap; }}
 .brand span {{ display:block; color:#cfdcf0 !important; font-size:10px; font-weight:600; letter-spacing:1px; white-space:nowrap; }}
-.sb-garis {{ border-top:2px dashed rgba(255,255,255,.55); margin:20px 2px; }}
+.sb-garis {{ border-top:2px dashed rgba(255,255,255,.55); margin:16px 2px; }}
 .profil {{ display:flex; align-items:center; gap:14px; padding:0 2px; }}
 .profil .av {{ width:62px; height:62px; flex:none; border-radius:50%; background:linear-gradient(180deg,#e9f1fb,#c9dcf3);
   border:3px solid #fff; box-shadow:0 6px 14px rgba(0,0,0,.25); display:flex; align-items:flex-end; justify-content:center; overflow:hidden; }}
@@ -71,7 +77,7 @@ section[data-testid="stSidebar"] div[role="radiogroup"] {{ align-items:stretch !
 section[data-testid="stSidebar"] div[role="radiogroup"] > div {{ width:100% !important; overflow:visible !important; }}
 section[data-testid="stSidebar"] div[data-testid="stElementContainer"]:has(div[data-testid="stRadio"]) {{ width:100% !important; }}
 [data-testid="stSidebarResizeHandle"], section[data-testid="stSidebar"] > div:last-child:not([data-testid]) {{ background:transparent !important; border:0 !important; }}
-section[data-testid="stSidebar"] div[role="radiogroup"] label {{ position:relative; width:100% !important; padding:12px 16px;
+section[data-testid="stSidebar"] div[role="radiogroup"] label {{ position:relative; width:100% !important; padding:10px 16px;
   margin:0; border-radius:16px; transition:background .15s; }}
 section[data-testid="stSidebar"] label[data-testid="stRadioOption"] > div > div:first-child:not([data-testid]) {{ display:none; }}
 section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {{ background:rgba(255,255,255,.08); }}
