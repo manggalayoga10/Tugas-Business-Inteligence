@@ -634,7 +634,7 @@ if hal == 4:
 if hal == 5:
     kepala("Simulasi Kebijakan", "Kapan setiap wilayah menembus kemiskinan satu digit?")
     st.markdown("**Kapan setiap wilayah menembus kemiskinan satu digit?** Geser percepatan penurunan "
-                "kemiskinan (tambahan poin persen per tahun di atas tren 2021–2025) untuk melihat dampaknya.")
+                "kemiskinan (tambahan poin persen per tahun di atas tren Maret 2021–Maret 2026) untuk melihat dampaknya.")
     k1, k2 = st.columns(2)
     tambah = k1.slider("Percepatan penurunan (pp/tahun)", 0.0, 1.5, 0.0, 0.1)
     target = k2.slider("Target kemiskinan (%)", 5.0, 10.0, 10.0, 0.5)
