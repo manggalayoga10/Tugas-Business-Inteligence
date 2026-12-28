@@ -1,0 +1,727 @@
+wilayah,turvar,tahun,subperiode,nilai,judul,satuan,var_id
+ACEH,Perkotaan,2015,Semester 1 (Maret),0.367,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2015,Semester 2 (September),0.368,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2016,Semester 1 (Maret),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2016,Semester 2 (September),0.362,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2017,Semester 1 (Maret),0.347,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2017,Semester 2 (September),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2015,Semester 1 (Maret),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2015,Semester 2 (September),0.293,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2016,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2016,Semester 2 (September),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2017,Semester 1 (Maret),0.293,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2017,Semester 2 (September),0.299,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2015,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2016,Semester 2 (September),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2017,Semester 2 (September),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2015,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2015,Semester 2 (September),0.332,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2016,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2016,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2017,Semester 1 (Maret),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2017,Semester 2 (September),0.365,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2015,Semester 1 (Maret),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2015,Semester 2 (September),0.285,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2016,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2016,Semester 2 (September),0.27,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2017,Semester 1 (Maret),0.256,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2017,Semester 2 (September),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.336,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2015,Semester 2 (September),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2016,Semester 2 (September),0.312,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2017,Semester 2 (September),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2015,Semester 1 (Maret),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2015,Semester 2 (September),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2016,Semester 1 (Maret),0.353,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2016,Semester 2 (September),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2017,Semester 1 (Maret),0.336,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2017,Semester 2 (September),0.309,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2015,Semester 1 (Maret),0.304,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2015,Semester 2 (September),0.28,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2016,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2016,Semester 2 (September),0.267,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2017,Semester 1 (Maret),0.276,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2017,Semester 2 (September),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2015,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.331,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2016,Semester 2 (September),0.312,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2017,Semester 2 (September),0.312,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2015,Semester 1 (Maret),0.392,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2015,Semester 2 (September),0.385,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2016,Semester 1 (Maret),0.369,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2016,Semester 2 (September),0.368,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2017,Semester 1 (Maret),0.353,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2017,Semester 2 (September),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2015,Semester 1 (Maret),0.328,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2015,Semester 2 (September),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2016,Semester 1 (Maret),0.309,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2016,Semester 2 (September),0.309,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2017,Semester 1 (Maret),0.289,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2017,Semester 2 (September),0.299,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.364,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2015,Semester 2 (September),0.366,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.347,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2016,Semester 2 (September),0.347,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2017,Semester 2 (September),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2015,Semester 1 (Maret),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2015,Semester 2 (September),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2016,Semester 1 (Maret),0.377,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2016,Semester 2 (September),0.403,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2017,Semester 1 (Maret),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2017,Semester 2 (September),0.379,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2015,Semester 1 (Maret),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2015,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2016,Semester 1 (Maret),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2016,Semester 2 (September),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2017,Semester 1 (Maret),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2017,Semester 2 (September),0.295,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.361,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2015,Semester 2 (September),0.344,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.349,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2016,Semester 2 (September),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2017,Semester 2 (September),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2015,Semester 1 (Maret),0.39,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2015,Semester 2 (September),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2016,Semester 1 (Maret),0.373,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2016,Semester 2 (September),0.397,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2017,Semester 1 (Maret),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2017,Semester 2 (September),0.387,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2015,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2015,Semester 2 (September),0.286,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2016,Semester 1 (Maret),0.293,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2016,Semester 2 (September),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2017,Semester 1 (Maret),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2017,Semester 2 (September),0.328,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2015,Semester 2 (September),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.348,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2016,Semester 2 (September),0.362,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.361,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2017,Semester 2 (September),0.365,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2015,Semester 1 (Maret),0.405,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2015,Semester 2 (September),0.398,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2016,Semester 1 (Maret),0.385,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2016,Semester 2 (September),0.405,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2017,Semester 1 (Maret),0.39,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2017,Semester 2 (September),0.379,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2015,Semester 1 (Maret),0.345,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2015,Semester 2 (September),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2016,Semester 1 (Maret),0.302,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2016,Semester 2 (September),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2017,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2017,Semester 2 (September),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.376,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2015,Semester 2 (September),0.371,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.357,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2016,Semester 2 (September),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2017,Semester 2 (September),0.349,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2015,Semester 1 (Maret),0.403,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2015,Semester 2 (September),0.399,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2016,Semester 1 (Maret),0.393,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2016,Semester 2 (September),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2017,Semester 1 (Maret),0.364,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2017,Semester 2 (September),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2015,Semester 1 (Maret),0.345,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2015,Semester 2 (September),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2016,Semester 1 (Maret),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2016,Semester 2 (September),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2017,Semester 1 (Maret),0.297,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2017,Semester 2 (September),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.376,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2015,Semester 2 (September),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.364,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2016,Semester 2 (September),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2017,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2015,Semester 1 (Maret),0.291,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2015,Semester 2 (September),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2016,Semester 1 (Maret),0.289,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2016,Semester 2 (September),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2017,Semester 1 (Maret),0.303,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2017,Semester 2 (September),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2015,Semester 1 (Maret),0.263,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2015,Semester 2 (September),0.259,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2016,Semester 1 (Maret),0.24,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2016,Semester 2 (September),0.239,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2017,Semester 1 (Maret),0.219,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2017,Semester 2 (September),0.236,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2015,Semester 2 (September),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2016,Semester 2 (September),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2017,Semester 2 (September),0.276,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2015,Semester 1 (Maret),0.361,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2015,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2016,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2016,Semester 2 (September),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2017,Semester 1 (Maret),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2017,Semester 2 (September),0.355,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2015,Semester 1 (Maret),0.293,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2015,Semester 2 (September),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2016,Semester 1 (Maret),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2016,Semester 2 (September),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2017,Semester 1 (Maret),0.279,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2017,Semester 2 (September),0.286,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.364,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2015,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2016,Semester 2 (September),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2017,Semester 2 (September),0.359,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2015,Semester 1 (Maret),0.428,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2015,Semester 2 (September),0.419,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2016,Semester 1 (Maret),0.41,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2016,Semester 2 (September),0.409,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2017,Semester 1 (Maret),0.407,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2017,Semester 2 (September),0.404,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2015,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2015,Semester 2 (September),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2016,Semester 1 (Maret),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2016,Semester 2 (September),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2017,Semester 1 (Maret),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2017,Semester 2 (September),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2015,Semester 1 (Maret),0.408,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2015,Semester 2 (September),0.402,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2016,Semester 1 (Maret),0.397,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2016,Semester 2 (September),0.394,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2017,Semester 1 (Maret),0.393,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2017,Semester 2 (September),0.391,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2018,Semester 1 (Maret),0.344,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2018,Semester 2 (September),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2019,Semester 1 (Maret),0.344,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2019,Semester 2 (September),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2020,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2020,Semester 2 (September),0.355,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2018,Semester 1 (Maret),0.285,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2018,Semester 2 (September),0.273,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2019,Semester 1 (Maret),0.276,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2019,Semester 2 (September),0.272,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2020,Semester 1 (Maret),0.281,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2020,Semester 2 (September),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2018,Semester 2 (September),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2019,Semester 2 (September),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2020,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2018,Semester 1 (Maret),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2018,Semester 2 (September),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2019,Semester 1 (Maret),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2019,Semester 2 (September),0.337,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2020,Semester 1 (Maret),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2020,Semester 2 (September),0.336,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2018,Semester 1 (Maret),0.272,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2018,Semester 2 (September),0.257,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2019,Semester 1 (Maret),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2019,Semester 2 (September),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2020,Semester 1 (Maret),0.255,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2020,Semester 2 (September),0.258,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2018,Semester 2 (September),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2019,Semester 2 (September),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2020,Semester 2 (September),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2018,Semester 1 (Maret),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2018,Semester 2 (September),0.308,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2019,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2019,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2020,Semester 1 (Maret),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2020,Semester 2 (September),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2018,Semester 1 (Maret),0.28,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2018,Semester 2 (September),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2019,Semester 1 (Maret),0.267,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2019,Semester 2 (September),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2020,Semester 1 (Maret),0.257,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2020,Semester 2 (September),0.256,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2018,Semester 2 (September),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2019,Semester 2 (September),0.307,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2020,Semester 2 (September),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2018,Semester 1 (Maret),0.356,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2018,Semester 2 (September),0.379,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2019,Semester 1 (Maret),0.37,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2019,Semester 2 (September),0.369,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2020,Semester 1 (Maret),0.363,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2020,Semester 2 (September),0.359,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2018,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2018,Semester 2 (September),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2019,Semester 1 (Maret),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2019,Semester 2 (September),0.278,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2020,Semester 1 (Maret),0.273,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2020,Semester 2 (September),0.274,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2018,Semester 2 (September),0.347,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2019,Semester 2 (September),0.331,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2020,Semester 2 (September),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2018,Semester 1 (Maret),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2018,Semester 2 (September),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2019,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2019,Semester 2 (September),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2020,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2020,Semester 2 (September),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2018,Semester 1 (Maret),0.308,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2018,Semester 2 (September),0.295,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2019,Semester 1 (Maret),0.287,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2019,Semester 2 (September),0.29,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2020,Semester 1 (Maret),0.287,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2020,Semester 2 (September),0.289,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2018,Semester 2 (September),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2019,Semester 2 (September),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2020,Semester 2 (September),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2018,Semester 1 (Maret),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2018,Semester 2 (September),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2019,Semester 1 (Maret),0.348,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2019,Semester 2 (September),0.355,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2020,Semester 1 (Maret),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2020,Semester 2 (September),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2018,Semester 1 (Maret),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2018,Semester 2 (September),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2019,Semester 1 (Maret),0.302,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2019,Semester 2 (September),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2020,Semester 1 (Maret),0.308,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2020,Semester 2 (September),0.31,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2018,Semester 2 (September),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.331,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2019,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2020,Semester 2 (September),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2018,Semester 1 (Maret),0.394,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2018,Semester 2 (September),0.388,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2019,Semester 1 (Maret),0.376,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2019,Semester 2 (September),0.37,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2020,Semester 1 (Maret),0.378,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2020,Semester 2 (September),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2018,Semester 1 (Maret),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2018,Semester 2 (September),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2019,Semester 1 (Maret),0.286,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2019,Semester 2 (September),0.279,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2020,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2020,Semester 2 (September),0.274,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.362,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2018,Semester 2 (September),0.355,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.34,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2019,Semester 2 (September),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2020,Semester 2 (September),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2018,Semester 1 (Maret),0.367,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2018,Semester 2 (September),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2019,Semester 1 (Maret),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2019,Semester 2 (September),0.349,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2020,Semester 1 (Maret),0.345,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2020,Semester 2 (September),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2018,Semester 1 (Maret),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2018,Semester 2 (September),0.294,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2019,Semester 1 (Maret),0.299,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2019,Semester 2 (September),0.294,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2020,Semester 1 (Maret),0.298,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2020,Semester 2 (September),0.295,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2018,Semester 2 (September),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2019,Semester 2 (September),0.331,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2020,Semester 2 (September),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2018,Semester 1 (Maret),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2018,Semester 2 (September),0.289,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2019,Semester 1 (Maret),0.278,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2019,Semester 2 (September),0.272,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2020,Semester 1 (Maret),0.276,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2020,Semester 2 (September),0.271,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2018,Semester 1 (Maret),0.238,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2018,Semester 2 (September),0.222,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2019,Semester 1 (Maret),0.23,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2019,Semester 2 (September),0.223,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2020,Semester 1 (Maret),0.22,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2020,Semester 2 (September),0.229,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.281,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2018,Semester 2 (September),0.272,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.269,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2019,Semester 2 (September),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2020,Semester 2 (September),0.257,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2018,Semester 1 (Maret),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2018,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2019,Semester 1 (Maret),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2019,Semester 2 (September),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2020,Semester 1 (Maret),0.337,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2020,Semester 2 (September),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2018,Semester 1 (Maret),0.289,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2018,Semester 2 (September),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2019,Semester 1 (Maret),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2019,Semester 2 (September),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2020,Semester 1 (Maret),0.26,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2020,Semester 2 (September),0.26,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2018,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2019,Semester 2 (September),0.337,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2020,Semester 2 (September),0.334,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2018,Semester 1 (Maret),0.401,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2018,Semester 2 (September),0.391,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2019,Semester 1 (Maret),0.392,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2019,Semester 2 (September),0.391,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2020,Semester 1 (Maret),0.393,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2020,Semester 2 (September),0.399,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2018,Semester 1 (Maret),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2018,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2019,Semester 1 (Maret),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2019,Semester 2 (September),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2020,Semester 1 (Maret),0.317,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2020,Semester 2 (September),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2018,Semester 1 (Maret),0.389,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2018,Semester 2 (September),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2019,Semester 1 (Maret),0.382,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2019,Semester 2 (September),0.38,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2020,Semester 1 (Maret),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2020,Semester 2 (September),0.385,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2021,Semester 1 (Maret),0.362,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2021,Semester 2 (September),0.357,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2022,Semester 1 (Maret),0.348,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2022,Semester 2 (September),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2023,Semester 1 (Maret),0.318,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2021,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2021,Semester 2 (September),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2022,Semester 1 (Maret),0.272,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2022,Semester 2 (September),0.252,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2023,Semester 1 (Maret),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2021,Semester 2 (September),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2022,Semester 2 (September),0.291,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2021,Semester 1 (Maret),0.344,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2021,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2022,Semester 1 (Maret),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2022,Semester 2 (September),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2023,Semester 1 (Maret),0.34,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2021,Semester 1 (Maret),0.25,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2021,Semester 2 (September),0.257,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2022,Semester 1 (Maret),0.249,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2022,Semester 2 (September),0.259,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2023,Semester 1 (Maret),0.242,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2021,Semester 2 (September),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.312,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2022,Semester 2 (September),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.309,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2021,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2021,Semester 2 (September),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2022,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2022,Semester 2 (September),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2023,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2021,Semester 1 (Maret),0.254,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2021,Semester 2 (September),0.252,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2022,Semester 1 (Maret),0.247,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2022,Semester 2 (September),0.243,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2023,Semester 1 (Maret),0.232,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2021,Semester 2 (September),0.3,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.3,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2022,Semester 2 (September),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.28,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2021,Semester 1 (Maret),0.367,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2021,Semester 2 (September),0.369,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2022,Semester 1 (Maret),0.363,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2022,Semester 2 (September),0.35,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2023,Semester 1 (Maret),0.369,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2021,Semester 1 (Maret),0.279,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2021,Semester 2 (September),0.276,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2022,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2022,Semester 2 (September),0.293,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2023,Semester 1 (Maret),0.274,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2021,Semester 2 (September),0.327,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2022,Semester 2 (September),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2021,Semester 1 (Maret),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2021,Semester 2 (September),0.347,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2022,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2022,Semester 2 (September),0.376,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2023,Semester 1 (Maret),0.365,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2021,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2021,Semester 2 (September),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2022,Semester 1 (Maret),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2022,Semester 2 (September),0.302,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2023,Semester 1 (Maret),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2021,Semester 2 (September),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2022,Semester 2 (September),0.335,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2021,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2021,Semester 2 (September),0.363,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2022,Semester 1 (Maret),0.358,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2022,Semester 2 (September),0.348,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2023,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2021,Semester 1 (Maret),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2021,Semester 2 (September),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2022,Semester 1 (Maret),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2022,Semester 2 (September),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2023,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2021,Semester 2 (September),0.34,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2022,Semester 2 (September),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.338,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2021,Semester 1 (Maret),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2021,Semester 2 (September),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2022,Semester 1 (Maret),0.37,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2022,Semester 2 (September),0.371,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2023,Semester 1 (Maret),0.386,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2021,Semester 1 (Maret),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2021,Semester 2 (September),0.258,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2022,Semester 1 (Maret),0.262,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2022,Semester 2 (September),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2023,Semester 1 (Maret),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.326,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2021,Semester 2 (September),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2022,Semester 2 (September),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2021,Semester 1 (Maret),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2021,Semester 2 (September),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2022,Semester 1 (Maret),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2022,Semester 2 (September),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2023,Semester 1 (Maret),0.359,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2021,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2021,Semester 2 (September),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2022,Semester 1 (Maret),0.284,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2022,Semester 2 (September),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2023,Semester 1 (Maret),0.287,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2021,Semester 2 (September),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2022,Semester 2 (September),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2021,Semester 1 (Maret),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2021,Semester 2 (September),0.259,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2022,Semester 1 (Maret),0.248,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2022,Semester 2 (September),0.263,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2023,Semester 1 (Maret),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2021,Semester 1 (Maret),0.221,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2021,Semester 2 (September),0.215,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2022,Semester 1 (Maret),0.206,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2022,Semester 2 (September),0.222,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2023,Semester 1 (Maret),0.202,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.256,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2021,Semester 2 (September),0.247,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.236,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2022,Semester 2 (September),0.255,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.245,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2021,Semester 1 (Maret),0.341,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2021,Semester 2 (September),0.337,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2022,Semester 1 (Maret),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2022,Semester 2 (September),0.328,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2023,Semester 1 (Maret),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2021,Semester 1 (Maret),0.256,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2021,Semester 2 (September),0.253,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2022,Semester 1 (Maret),0.247,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2022,Semester 2 (September),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2023,Semester 1 (Maret),0.248,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2021,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2022,Semester 2 (September),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.34,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2021,Semester 1 (Maret),0.401,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2021,Semester 2 (September),0.398,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2022,Semester 1 (Maret),0.403,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2022,Semester 2 (September),0.402,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2023,Semester 1 (Maret),0.409,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2021,Semester 1 (Maret),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2021,Semester 2 (September),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2022,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2022,Semester 2 (September),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2023,Semester 1 (Maret),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2021,Semester 1 (Maret),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2021,Semester 2 (September),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2022,Semester 1 (Maret),0.384,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2022,Semester 2 (September),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2023,Semester 1 (Maret),0.388,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2024,Semester 1 (Maret),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2024,Semester 2 (September),0.332,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2025,Semester 1 (Maret),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2025,Semester 2 (September),0.316,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan,2026,Semester 1 (Maret),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2024,Semester 1 (Maret),0.258,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2024,Semester 2 (September),0.253,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2025,Semester 1 (Maret),0.224,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2025,Semester 2 (September),0.225,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perdesaan,2026,Semester 1 (Maret),0.221,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.294,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2024,Semester 2 (September),0.294,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2025,Semester 2 (September),0.274,Gini Ratio Menurut Provinsi dan Daerah,,98
+ACEH,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2024,Semester 1 (Maret),0.325,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2024,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2025,Semester 1 (Maret),0.324,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2025,Semester 2 (September),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan,2026,Semester 1 (Maret),0.299,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2024,Semester 1 (Maret),0.23,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2024,Semester 2 (September),0.236,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2025,Semester 1 (Maret),0.228,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2025,Semester 2 (September),0.233,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perdesaan,2026,Semester 1 (Maret),0.23,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.297,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2024,Semester 2 (September),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.295,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2025,Semester 2 (September),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA UTARA,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.278,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2024,Semester 1 (Maret),0.31,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2024,Semester 2 (September),0.313,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2025,Semester 1 (Maret),0.307,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2025,Semester 2 (September),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan,2026,Semester 1 (Maret),0.304,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2024,Semester 1 (Maret),0.228,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2024,Semester 2 (September),0.226,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2025,Semester 1 (Maret),0.232,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2025,Semester 2 (September),0.236,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perdesaan,2026,Semester 1 (Maret),0.231,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2024,Semester 2 (September),0.287,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2025,Semester 2 (September),0.28,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA BARAT,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.285,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2024,Semester 1 (Maret),0.345,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2024,Semester 2 (September),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2025,Semester 1 (Maret),0.345,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2025,Semester 2 (September),0.337,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan,2026,Semester 1 (Maret),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2024,Semester 1 (Maret),0.267,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2024,Semester 2 (September),0.271,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2025,Semester 1 (Maret),0.267,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2025,Semester 2 (September),0.268,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perdesaan,2026,Semester 1 (Maret),0.264,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.307,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2024,Semester 2 (September),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.307,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2025,Semester 2 (September),0.304,Gini Ratio Menurut Provinsi dan Daerah,,98
+RIAU,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2024,Semester 1 (Maret),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2024,Semester 2 (September),0.353,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2025,Semester 1 (Maret),0.328,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2025,Semester 2 (September),0.32,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan,2026,Semester 1 (Maret),0.33,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2024,Semester 1 (Maret),0.288,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2024,Semester 2 (September),0.279,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2025,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2025,Semester 2 (September),0.266,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perdesaan,2026,Semester 1 (Maret),0.283,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.321,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2024,Semester 2 (September),0.315,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2025,Semester 2 (September),0.291,Gini Ratio Menurut Provinsi dan Daerah,,98
+JAMBI,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2024,Semester 1 (Maret),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2024,Semester 2 (September),0.357,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2025,Semester 1 (Maret),0.37,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2025,Semester 2 (September),0.352,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan,2026,Semester 1 (Maret),0.346,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2024,Semester 1 (Maret),0.305,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2024,Semester 2 (September),0.3,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2025,Semester 1 (Maret),0.224,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2025,Semester 2 (September),0.215,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perdesaan,2026,Semester 1 (Maret),0.212,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.333,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2024,Semester 2 (September),0.331,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.311,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2025,Semester 2 (September),0.298,Gini Ratio Menurut Provinsi dan Daerah,,98
+SUMATERA SELATAN,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.285,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2024,Semester 1 (Maret),0.413,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2024,Semester 2 (September),0.409,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2025,Semester 1 (Maret),0.424,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2025,Semester 2 (September),0.411,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan,2026,Semester 1 (Maret),0.403,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2024,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2024,Semester 2 (September),0.278,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2025,Semester 1 (Maret),0.269,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2025,Semester 2 (September),0.267,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perdesaan,2026,Semester 1 (Maret),0.282,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.342,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2024,Semester 2 (September),0.343,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.349,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2025,Semester 2 (September),0.339,Gini Ratio Menurut Provinsi dan Daerah,,98
+BENGKULU,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.34,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2024,Semester 1 (Maret),0.323,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2024,Semester 2 (September),0.329,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2025,Semester 1 (Maret),0.319,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2025,Semester 2 (September),0.312,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan,2026,Semester 1 (Maret),0.314,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2024,Semester 1 (Maret),0.275,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2024,Semester 2 (September),0.27,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2025,Semester 1 (Maret),0.261,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2025,Semester 2 (September),0.265,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perdesaan,2026,Semester 1 (Maret),0.26,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.302,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2024,Semester 2 (September),0.301,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.292,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2025,Semester 2 (September),0.287,Gini Ratio Menurut Provinsi dan Daerah,,98
+LAMPUNG,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.29,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2024,Semester 1 (Maret),0.263,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2024,Semester 2 (September),0.251,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2025,Semester 1 (Maret),0.232,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2025,Semester 2 (September),0.224,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan,2026,Semester 1 (Maret),0.226,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2024,Semester 1 (Maret),0.196,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2024,Semester 2 (September),0.189,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2025,Semester 1 (Maret),0.199,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2025,Semester 2 (September),0.191,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perdesaan,2026,Semester 1 (Maret),0.191,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.244,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2024,Semester 2 (September),0.235,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.222,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2025,Semester 2 (September),0.214,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. BANGKA BELITUNG,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.214,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2024,Semester 1 (Maret),0.351,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2024,Semester 2 (September),0.36,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2025,Semester 1 (Maret),0.383,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2025,Semester 2 (September),0.388,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan,2026,Semester 1 (Maret),0.356,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2024,Semester 1 (Maret),0.24,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2024,Semester 2 (September),0.236,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2025,Semester 1 (Maret),0.238,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2025,Semester 2 (September),0.242,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perdesaan,2026,Semester 1 (Maret),0.244,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.349,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2024,Semester 2 (September),0.357,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.382,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2025,Semester 2 (September),0.385,Gini Ratio Menurut Provinsi dan Daerah,,98
+KEP. RIAU,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.354,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2024,Semester 1 (Maret),0.399,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2024,Semester 2 (September),0.402,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2025,Semester 1 (Maret),0.395,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2025,Semester 2 (September),0.383,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan,2026,Semester 1 (Maret),0.387,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2024,Semester 1 (Maret),0.306,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2024,Semester 2 (September),0.308,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2025,Semester 1 (Maret),0.299,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2025,Semester 2 (September),0.295,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perdesaan,2026,Semester 1 (Maret),0.296,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2024,Semester 1 (Maret),0.379,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2024,Semester 2 (September),0.381,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2025,Semester 1 (Maret),0.375,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2025,Semester 2 (September),0.363,Gini Ratio Menurut Provinsi dan Daerah,,98
+INDONESIA,Perkotaan+Perdesaan,2026,Semester 1 (Maret),0.368,Gini Ratio Menurut Provinsi dan Daerah,,98

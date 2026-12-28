@@ -1,0 +1,661 @@
+wilayah,turvar,tahun,subperiode,nilai,judul,satuan,var_id
+Kerinci,Jumlah Bekerja,2015,Tahun,121140,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2017,Tahun,120538,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2015,Tahun,4615,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2017,Tahun,4065,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2015,Tahun,125755,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2017,Tahun,124603,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2015,Tahun,50386,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2017,Tahun,54784,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,3.67,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,3.26,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,71.39,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,69.46,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2015,Tahun,158682,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2017,Tahun,180842,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2015,Tahun,9020,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2017,Tahun,7738,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2015,Tahun,167702,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2017,Tahun,188580,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2015,Tahun,91787,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2017,Tahun,81496,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,5.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,4.1,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,64.63,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,69.82,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2015,Tahun,130586,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2017,Tahun,139970,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2015,Tahun,6202,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2017,Tahun,3227,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2015,Tahun,136788,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2017,Tahun,143197,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2015,Tahun,57250,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2017,Tahun,61124,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,4.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,2.25,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,70.5,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,70.08,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2015,Tahun,114560,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2017,Tahun,119290,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2015,Tahun,4003,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2017,Tahun,4414,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2015,Tahun,118563,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2017,Tahun,123704,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2015,Tahun,67223,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2017,Tahun,68414,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,3.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,3.57,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,63.82,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,64.39,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2015,Tahun,166449,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2017,Tahun,180532,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2015,Tahun,9510,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2017,Tahun,10276,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2015,Tahun,175959,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2017,Tahun,190808,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2015,Tahun,111873,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2017,Tahun,115448,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,5.4,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,5.39,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,61.13,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,62.3,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2015,Tahun,105246,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2017,Tahun,119009,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2015,Tahun,1536,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2017,Tahun,2877,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2015,Tahun,106782,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2017,Tahun,121886,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2015,Tahun,49834,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2017,Tahun,38552,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,1.44,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,2.36,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,68.18,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,75.97,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2015,Tahun,143738,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2017,Tahun,156851,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2015,Tahun,3960,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2017,Tahun,4971,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2015,Tahun,147698,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2017,Tahun,161822,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2015,Tahun,72358,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2017,Tahun,68553,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,2.68,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,3.07,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,67.12,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,70.24,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2015,Tahun,165912,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2017,Tahun,170293,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2015,Tahun,3280,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2017,Tahun,3444,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2015,Tahun,169192,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2017,Tahun,173737,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2015,Tahun,65888,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2017,Tahun,72325,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,1.94,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,1.98,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,71.97,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,70.61,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2015,Tahun,150375,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2017,Tahun,160485,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2015,Tahun,4617,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2017,Tahun,8248,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2015,Tahun,154992,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2017,Tahun,168733,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2015,Tahun,87930,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2017,Tahun,87357,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,2.98,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,4.89,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,63.8,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,65.89,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2015,Tahun,254351,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2017,Tahun,268264,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2015,Tahun,20098,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2017,Tahun,15754,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2015,Tahun,274449,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2017,Tahun,284018,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2015,Tahun,154093,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2017,Tahun,159325,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,7.32,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,5.55,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,64.04,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,64.06,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2015,Tahun,39364,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2017,Tahun,41743,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2015,Tahun,3508,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2017,Tahun,1802,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2015,Tahun,42872,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2017,Tahun,43545,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2015,Tahun,21090,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2017,Tahun,22384,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2015,Tahun,8.18,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2017,Tahun,4.14,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2015,Tahun,67.03,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2017,Tahun,66.05,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2018,Tahun,127453,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2019,Tahun,119958,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2020,Tahun,127187,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2018,Tahun,3595,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2019,Tahun,3228,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2020,Tahun,3167,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2018,Tahun,131048,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2019,Tahun,123186,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2020,Tahun,130354,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2018,Tahun,53153,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2019,Tahun,62738,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2020,Tahun,57073,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,2.74,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,2.62,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,2.43,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,71.14,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,66.26,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,69.55,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2018,Tahun,186724,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2019,Tahun,186863,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2020,Tahun,190731,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2018,Tahun,6719,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2019,Tahun,7140,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2020,Tahun,9747,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2018,Tahun,193443,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2019,Tahun,194003,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2020,Tahun,200478,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2018,Tahun,84410,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2019,Tahun,87531,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2020,Tahun,85228,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,3.47,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,3.68,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,4.86,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,69.62,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,68.91,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,70.17,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2018,Tahun,135993,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2019,Tahun,134967,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2020,Tahun,141752,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2018,Tahun,5751,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2019,Tahun,5752,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2020,Tahun,8585,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2018,Tahun,141744,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2019,Tahun,140719,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2020,Tahun,150337,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2018,Tahun,69707,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2019,Tahun,75101,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2020,Tahun,68867,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,4.06,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,4.09,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,5.71,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,67.03,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,65.2,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,68.58,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2018,Tahun,122902,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2019,Tahun,114399,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2020,Tahun,128274,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2018,Tahun,4943,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2019,Tahun,5464,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2020,Tahun,5935,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2018,Tahun,127845,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2019,Tahun,119863,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2020,Tahun,134209,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2018,Tahun,68615,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2019,Tahun,78744,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2020,Tahun,66057,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,3.87,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,4.56,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,4.42,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,65.07,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,60.35,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,67.02,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2018,Tahun,193969,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2019,Tahun,183418,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2020,Tahun,194705,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2018,Tahun,9174,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2019,Tahun,10063,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2020,Tahun,11184,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2018,Tahun,203143,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2019,Tahun,193481,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2020,Tahun,205889,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2018,Tahun,114866,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2019,Tahun,133582,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2020,Tahun,128193,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,4.52,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,5.2,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,5.43,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,63.88,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,59.16,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,61.63,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2018,Tahun,114178,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2019,Tahun,112079,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2020,Tahun,119896,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2018,Tahun,2087,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2019,Tahun,1853,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2020,Tahun,1710,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2018,Tahun,116265,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2019,Tahun,113932,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2020,Tahun,121606,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2018,Tahun,46187,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2019,Tahun,49204,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2020,Tahun,42327,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,1.8,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,1.63,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,1.41,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,71.57,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,69.84,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,74.18,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2018,Tahun,174870,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2019,Tahun,165862,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2020,Tahun,179842,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2018,Tahun,4256,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2019,Tahun,4373,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2020,Tahun,3978,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2018,Tahun,179126,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2019,Tahun,170235,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2020,Tahun,183820,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2018,Tahun,58600,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2019,Tahun,71518,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2020,Tahun,61823,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,2.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,2.57,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,2.16,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,75.35,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,70.42,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,74.83,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2018,Tahun,174959,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2019,Tahun,175417,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2020,Tahun,180517,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2018,Tahun,3575,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2019,Tahun,5246,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2020,Tahun,5488,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2018,Tahun,178534,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2019,Tahun,180663,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2020,Tahun,186005,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2018,Tahun,74858,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2019,Tahun,76785,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2020,Tahun,75479,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,2,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,2.9,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,2.95,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,70.46,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,70.17,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,71.13,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2018,Tahun,172553,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2019,Tahun,166055,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2020,Tahun,168517,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2018,Tahun,5399,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2019,Tahun,6590,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2020,Tahun,10634,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2018,Tahun,177952,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2019,Tahun,172645,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2020,Tahun,179151,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2018,Tahun,87332,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2019,Tahun,98055,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2020,Tahun,96933,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,3.03,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,3.82,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,5.94,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,67.08,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,63.78,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,64.89,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2018,Tahun,276000,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2019,Tahun,283575,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2020,Tahun,265205,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2018,Tahun,18917,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2019,Tahun,19795,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2020,Tahun,31068,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2018,Tahun,294917,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2019,Tahun,303370,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2020,Tahun,296273,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2018,Tahun,158002,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2019,Tahun,154211,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2020,Tahun,165756,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,6.41,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,6.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,10.49,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,65.11,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,66.3,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,64.12,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2018,Tahun,45298,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2019,Tahun,40982,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2020,Tahun,42377,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2018,Tahun,2447,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2019,Tahun,1708,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2020,Tahun,2494,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2018,Tahun,47745,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2019,Tahun,42690,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2020,Tahun,44871,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2018,Tahun,19355,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2019,Tahun,24874,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2020,Tahun,23124,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2018,Tahun,5.13,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2019,Tahun,4,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2020,Tahun,5.56,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2018,Tahun,71.15,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2019,Tahun,63.18,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2020,Tahun,65.99,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2021,Tahun,130965,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2022,Tahun,136320,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2023,Tahun,137302,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2021,Tahun,3107,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2022,Tahun,3677,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2023,Tahun,3485,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2021,Tahun,134072,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2022,Tahun,139997,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2023,Tahun,140787,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2021,Tahun,55031,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2022,Tahun,50389,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2023,Tahun,55062,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,2.32,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,2.63,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,2.48,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,70.9,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,73.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,71.89,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2021,Tahun,192138,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2022,Tahun,193723,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2023,Tahun,186400,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2021,Tahun,9752,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2022,Tahun,9533,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2023,Tahun,8482,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2021,Tahun,201890,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2022,Tahun,203256,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2023,Tahun,194882,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2021,Tahun,87142,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2022,Tahun,89210,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2023,Tahun,78940,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,4.83,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,4.69,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,4.35,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,69.85,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,69.5,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,71.17,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2021,Tahun,137204,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2022,Tahun,143965,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2023,Tahun,136619,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2021,Tahun,8010,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2022,Tahun,7930,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2023,Tahun,7334,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2021,Tahun,145214,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2022,Tahun,151895,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2023,Tahun,143953,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2021,Tahun,78686,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2022,Tahun,75706,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2023,Tahun,72446,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,5.52,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,5.22,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,5.09,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,64.86,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,66.74,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,66.52,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2021,Tahun,132611,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2022,Tahun,124787,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2023,Tahun,138564,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2021,Tahun,5907,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2022,Tahun,4560,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2023,Tahun,5548,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2021,Tahun,138518,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2022,Tahun,129347,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2023,Tahun,144112,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2021,Tahun,62779,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2022,Tahun,74613,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2023,Tahun,88289,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,4.26,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,3.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,3.85,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,68.81,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,63.42,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,62.01,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2021,Tahun,202878,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2022,Tahun,222447,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2023,Tahun,220545,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2021,Tahun,12003,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2022,Tahun,12586,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2023,Tahun,12590,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2021,Tahun,214881,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2022,Tahun,235033,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2023,Tahun,233135,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2021,Tahun,127383,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2022,Tahun,114656,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2023,Tahun,80282,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,5.59,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,5.35,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,5.4,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,62.78,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,67.21,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,74.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2021,Tahun,115517,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2022,Tahun,119088,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2023,Tahun,117848,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2021,Tahun,1832,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2022,Tahun,1596,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2023,Tahun,2006,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2021,Tahun,117349,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2022,Tahun,120684,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2023,Tahun,119854,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2021,Tahun,47415,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2022,Tahun,44988,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2023,Tahun,57547,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,1.56,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,1.32,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,1.67,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,71.22,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,72.85,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,67.56,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2021,Tahun,179622,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2022,Tahun,172109,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2023,Tahun,166336,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2021,Tahun,4666,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2022,Tahun,5095,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2023,Tahun,5064,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2021,Tahun,184288,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2022,Tahun,177204,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2023,Tahun,171400,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2021,Tahun,65117,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2022,Tahun,75956,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2023,Tahun,72861,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,2.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,2.88,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,2.95,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,73.89,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,70,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,70.17,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2021,Tahun,181524,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2022,Tahun,183165,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2023,Tahun,177198,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2021,Tahun,5284,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2022,Tahun,2557,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2023,Tahun,3090,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2021,Tahun,186808,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2022,Tahun,185722,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2023,Tahun,180288,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2021,Tahun,77612,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2022,Tahun,83357,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2023,Tahun,76783,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,2.83,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,1.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,1.71,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,70.65,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,69.02,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,70.13,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2021,Tahun,168355,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2022,Tahun,183631,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2023,Tahun,185999,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2021,Tahun,10487,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2022,Tahun,10688,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2023,Tahun,10265,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2021,Tahun,178842,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2022,Tahun,194319,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2023,Tahun,196264,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2021,Tahun,102441,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2022,Tahun,92162,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2023,Tahun,82905,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,5.86,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,5.5,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,5.23,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,63.58,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,67.83,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,70.3,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2021,Tahun,262974,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2022,Tahun,276359,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2023,Tahun,285317,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2021,Tahun,31375,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2022,Tahun,27158,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2023,Tahun,25731,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2021,Tahun,294349,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2022,Tahun,303517,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2023,Tahun,311048,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2021,Tahun,171996,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2022,Tahun,166898,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2023,Tahun,168620,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,10.66,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,8.95,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,8.27,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,63.12,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,64.52,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,64.85,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2021,Tahun,43052,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2022,Tahun,42225,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2023,Tahun,50136,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2021,Tahun,1331,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2022,Tahun,1079,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2023,Tahun,1981,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2021,Tahun,44383,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2022,Tahun,43304,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2023,Tahun,52117,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2021,Tahun,23981,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2022,Tahun,25413,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2023,Tahun,24259,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2021,Tahun,3,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2022,Tahun,2.49,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2023,Tahun,3.8,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2021,Tahun,64.92,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2022,Tahun,63.02,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2023,Tahun,68.24,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2024,Tahun,149363,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Bekerja,2025,Tahun,144986,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2024,Tahun,3851,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Pengangguran,2025,Tahun,3550,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2024,Tahun,153214,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Jumlah Angkatan Kerja,2025,Tahun,148536,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2024,Tahun,44115,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Bukan Angkatan Kerja,2025,Tahun,50263,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,2.51,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,2.39,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,77.64,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kerinci,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,74.72,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2024,Tahun,199503,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Bekerja,2025,Tahun,186797,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2024,Tahun,8705,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Pengangguran,2025,Tahun,7576,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2024,Tahun,208208,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Jumlah Angkatan Kerja,2025,Tahun,194373,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2024,Tahun,70404,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Bukan Angkatan Kerja,2025,Tahun,89058,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,4.18,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,3.9,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,74.73,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Merangin,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,68.58,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2024,Tahun,142204,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Bekerja,2025,Tahun,143602,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2024,Tahun,7532,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Pengangguran,2025,Tahun,7049,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2024,Tahun,149736,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Jumlah Angkatan Kerja,2025,Tahun,150651,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2024,Tahun,70137,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Bukan Angkatan Kerja,2025,Tahun,72721,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,5.03,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,4.68,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,68.1,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sarolangun,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,67.44,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2024,Tahun,143196,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Bekerja,2025,Tahun,152441,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2024,Tahun,6727,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Pengangguran,2025,Tahun,6703,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2024,Tahun,149923,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Jumlah Angkatan Kerja,2025,Tahun,159144,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2024,Tahun,86049,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Bukan Angkatan Kerja,2025,Tahun,80384,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,4.49,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,4.21,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,63.53,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Batang Hari,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,66.44,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2024,Tahun,212445,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Bekerja,2025,Tahun,227168,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2024,Tahun,11826,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Pengangguran,2025,Tahun,12015,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2024,Tahun,224271,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Jumlah Angkatan Kerja,2025,Tahun,239183,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2024,Tahun,94460,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Bukan Angkatan Kerja,2025,Tahun,84804,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,5.27,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,5.02,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,70.36,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Muaro Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,73.82,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2024,Tahun,114883,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Bekerja,2025,Tahun,122490,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2024,Tahun,2413,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Pengangguran,2025,Tahun,2501,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2024,Tahun,117296,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Jumlah Angkatan Kerja,2025,Tahun,124991,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2024,Tahun,61955,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Bukan Angkatan Kerja,2025,Tahun,56493,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,2.06,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,2,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,65.44,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Timur,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,68.87,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2024,Tahun,163113,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Bekerja,2025,Tahun,154821,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2024,Tahun,5399,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Pengangguran,2025,Tahun,4990,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2024,Tahun,168512,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Jumlah Angkatan Kerja,2025,Tahun,159811,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2024,Tahun,79976,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Bukan Angkatan Kerja,2025,Tahun,92836,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,3.2,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,3.12,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,67.81,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tanjab Barat,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,63.25,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2024,Tahun,175644,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Bekerja,2025,Tahun,170935,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2024,Tahun,4504,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Pengangguran,2025,Tahun,3865,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2024,Tahun,180148,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Jumlah Angkatan Kerja,2025,Tahun,174800,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2024,Tahun,80510,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Bukan Angkatan Kerja,2025,Tahun,90058,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,2.5,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,2.21,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,69.11,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Tebo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,66,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2024,Tahun,184307,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Bekerja,2025,Tahun,193227,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2024,Tahun,9036,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Pengangguran,2025,Tahun,8745,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2024,Tahun,193343,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Jumlah Angkatan Kerja,2025,Tahun,201972,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2024,Tahun,90558,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Bukan Angkatan Kerja,2025,Tahun,86676,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,4.67,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,4.33,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,68.1,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Bungo,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,69.97,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2024,Tahun,299443,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Bekerja,2025,Tahun,303478,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2024,Tahun,23875,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Pengangguran,2025,Tahun,23140,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2024,Tahun,323318,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Jumlah Angkatan Kerja,2025,Tahun,326618,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2024,Tahun,163580,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Bukan Angkatan Kerja,2025,Tahun,167206,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,7.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,7.08,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,66.4,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Kota Jambi,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,66.14,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2024,Tahun,49166,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Bekerja,2025,Tahun,51919,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2024,Tahun,2207,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Pengangguran,2025,Tahun,2213,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2024,Tahun,51373,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Jumlah Angkatan Kerja,2025,Tahun,54132,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2024,Tahun,26021,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Bukan Angkatan Kerja,2025,Tahun,24290,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2024,Tahun,4.3,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Pengangguran Terbuka (TPT) %,2025,Tahun,4.09,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2024,Tahun,66.38,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844
+Sungai Penuh,Tingkat Partisipasi Angkatan Kerja (TPAK) %,2025,Tahun,69.03,Indikator Ketenagakerjaan Menurut Kabupaten/Kota (TPT dan TPAK),,844

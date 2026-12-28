@@ -1,0 +1,33 @@
+kode,nama,satuan,arah,sdg,tema
+p0,Persentase penduduk miskin (P0),%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p0_kota,P0 perkotaan,%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p0_desa,P0 perdesaan,%,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p1,Indeks kedalaman kemiskinan (P1),indeks,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+p2,Indeks keparahan kemiskinan (P2),indeks,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+jml_miskin,Jumlah penduduk miskin,ribu jiwa,turun_baik,SDG 1.2.1,Kemiskinan & Ketimpangan
+gk,Garis kemiskinan,ribu Rp/kapita/bulan,netral,SDG 1.2.1,Kemiskinan & Ketimpangan
+gini,Gini ratio pengeluaran,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+gini_kota,Gini ratio perkotaan,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+gini_desa,Gini ratio perdesaan,indeks,turun_baik,SDG 10.1,Kemiskinan & Ketimpangan
+ipm,Indeks Pembangunan Manusia,indeks,naik_baik,SDG 3/4/8,Modal Manusia
+uhh,Umur harapan hidup saat lahir,tahun,naik_baik,SDG 3,Modal Manusia
+hls,Harapan lama sekolah,tahun,naik_baik,SDG 4.1,Modal Manusia
+rls,Rata-rata lama sekolah,tahun,naik_baik,SDG 4.1,Modal Manusia
+pengeluaran_pk,Pengeluaran riil per kapita disesuaikan,ribu Rp/tahun,naik_baik,SDG 8,Modal Manusia
+tpt,Tingkat pengangguran terbuka,%,turun_baik,SDG 8.5.2,Ketenagakerjaan
+tpak,Tingkat partisipasi angkatan kerja,%,naik_baik,SDG 8.5,Ketenagakerjaan
+pertumbuhan,Pertumbuhan ekonomi tahunan,%,naik_baik,SDG 8.1.1,Ekonomi
+pertumbuhan_yoy,Pertumbuhan ekonomi triwulanan (y-on-y),%,naik_baik,SDG 8.1.1,Ekonomi
+pdrb_kapita,PDRB per kapita harga berlaku,juta Rp,naik_baik,SDG 8.1.1,Ekonomi
+pdrb_adhk,PDRB harga konstan 2010,miliar Rp,naik_baik,SDG 8.1,Ekonomi
+pdrb_sektor,Distribusi PDRB menurut lapangan usaha,%,netral,SDG 9,Ekonomi
+ntp,Nilai tukar petani,indeks,naik_baik,SDG 2.3,Komoditas
+ekspor_nilai,Nilai ekspor asal Jambi (FOB),juta US$,naik_baik,SDG 17.11,Komoditas
+ekspor_volume,Volume ekspor asal Jambi,juta kg,naik_baik,SDG 17.11,Komoditas
+umk,Upah minimum kabupaten/kota,Rp/bulan,naik_baik,SDG 8.5 / 10.4,Upah & Investasi
+ump,Upah minimum provinsi,Rp/bulan,naik_baik,SDG 8.5 / 10.4,Upah & Investasi
+investasi_pmdn,Realisasi investasi PMDN,triliun Rp,naik_baik,SDG 9 / 17,Upah & Investasi
+investasi_pma,Realisasi investasi PMA,juta US$,naik_baik,SDG 9 / 17,Upah & Investasi
+wisnus,Perjalanan wisatawan nusantara ke wilayah,perjalanan,naik_baik,SDG 8.9,Pariwisata
+tpk,Tingkat penghunian kamar hotel bintang,%,naik_baik,SDG 8.9,Pariwisata
+penduduk,Jumlah penduduk (proyeksi),jiwa,netral,-,Wilayah
