@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jambi Inklusif · Dashboard Wilayah Provinsi Jambi</title>
+<meta name="description" content="Dashboard wilayah Provinsi Jambi berbasis data BPS. Proyek tugas Business Intelligence, bukan produk resmi Pemprov Jambi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin:0; height:100%; background:#f8f5f3; color:#2a1a1d; font-family:'Plus Jakarta Sans',system-ui,sans-serif; overflow:hidden; }
+  #app { position:fixed; inset:0; width:100%; height:100%; border:0; }
+  #kosong { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; text-align:center; padding:24px; }
+  #lewati { position:fixed; right:18px; bottom:18px; z-index:2147483001; background:transparent; color:#f6dcc0; border:1px solid rgba(240,205,132,.55);
+    border-radius:999px; padding:8px 16px; font:inherit; font-size:13px; cursor:pointer; }
+</style>
+</head>
+<body>
+<style>
+section[data-testid="stSidebar"], header[data-testid="stHeader"] { animation: jb-sb .8s ease-out 4.6s both; }
+@keyframes jb-sb { from { opacity:0; visibility:hidden; } to { opacity:1; visibility:visible; } }
+.sambut { position:fixed; inset:0; z-index:2147483000; display:flex; align-items:center; justify-content:center; text-align:center;
+  overflow:hidden; background:linear-gradient(180deg,#33080f 0%,#7a1f2e 52%,#c56a36 74%,#4a0f1b 74.2%,#33080f 100%);
+  animation:jb-keluar .8s ease-in 4.4s forwards; }
+.sambut::before { content:""; position:absolute; inset:0; background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2772%27%20height%3D%2772%27%20viewBox%3D%270%200%2072%2072%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23ffffff%27%20stroke-opacity%3D%270.07%27%20stroke-width%3D%271.2%27%3E%3Cpath%20transform%3D%27rotate%280%2036%2036%29%27%20d%3D%27M36%2033%20C27%2026%2027%2013%2036%205%20C45%2013%2045%2026%2036%2033%20M36%2028%20V13%27/%3E%3Cpath%20transform%3D%27rotate%2890%2036%2036%29%27%20d%3D%27M36%2033%20C27%2026%2027%2013%2036%205%20C45%2013%2045%2026%2036%2033%20M36%2028%20V13%27/%3E%3Cpath%20transform%3D%27rotate%28180%2036%2036%29%27%20d%3D%27M36%2033%20C27%2026%2027%2013%2036%205%20C45%2013%2045%2026%2036%2033%20M36%2028%20V13%27/%3E%3Cpath%20transform%3D%27rotate%28270%2036%2036%29%27%20d%3D%27M36%2033%20C27%2026%2027%2013%2036%205%20C45%2013%2045%2026%2036%2033%20M36%2028%20V13%27/%3E%3Cpath%20d%3D%27M0%200%20L9%209%20M72%200%20L63%209%20M0%2072%20L9%2063%20M72%2072%20L63%2063%27/%3E%3Ccircle%20cx%3D%2736%27%20cy%3D%2736%27%20r%3D%272.4%27/%3E%3C/g%3E%3C/svg%3E"); }
+.sambut .surya { position:absolute; left:50%; top:74%; width:46vmin; height:46vmin; margin:-23vmin 0 0 -23vmin; border-radius:50%;
+  background:#f8dc9a; opacity:.9; clip-path:inset(0 0 50% 0); animation:jb-terbit 2.2s cubic-bezier(.2,.8,.2,1) both; }
+.sambut svg.sungai { position:absolute; left:0; right:0; bottom:0; width:100%; height:46%; }
+.sambut .riak { animation:jb-riak 3s linear infinite; }
+.sambut .kiri { animation:jb-kiri 2.6s cubic-bezier(.2,.7,.2,1) both; } .sambut .kanan { animation:jb-kanan 2.6s cubic-bezier(.2,.7,.2,1) both; }
+.sambut .isi { position:relative; margin-top:-34vh; padding:0 20px; }
+.sambut .h { font-family:'Marcellus',Georgia,serif; font-size:clamp(34px,6vw,70px); color:#fff3d6; line-height:1.05;
+  animation:jb-naik 1s ease-out 1.1s both; }
+.sambut .s { font-size:clamp(14px,1.7vw,20px); color:#f6dcc0; margin-top:12px; animation:jb-naik 1s ease-out 1.6s both; }
+.sambut .s b { color:#f0cd84; }
+@keyframes jb-terbit { from { transform:translateY(24vmin); } to { transform:none; } }
+@keyframes jb-riak { to { transform:translateX(-120px); } }
+@keyframes jb-kiri { from { transform:translateX(-520px); } to { transform:none; } }
+@keyframes jb-kanan { from { transform:translateX(520px); } to { transform:none; } }
+@keyframes jb-naik { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:none; } }
+@keyframes jb-keluar { to { opacity:0; visibility:hidden; } }
+@media (prefers-reduced-motion: reduce) { .sambut { display:none; } section[data-testid="stSidebar"], header[data-testid="stHeader"] { animation:none; } }
+</style><div class='sambut'><div class='surya'></div>
+<svg class='sungai' viewBox='0 0 1200 300' preserveAspectRatio='xMidYMid slice'><g class='riak'><path d='M-120 150 Q-90.0 144 -60 150 T0 150 T60 150 T120 150 T180 150 T240 150 T300 150 T360 150 T420 150 T480 150 T540 150 T600 150 T660 150 T720 150 T780 150 T840 150 T900 150 T960 150 T1020 150 T1080 150 T1140 150 T1200 150 T1260 150 T1320 150 T1380 150 T1440 150 T1500 150 T1560 150 T1620 150' fill='none' stroke='#f0cd84' stroke-opacity='0.6' stroke-width='1.6'/><path d='M-120 185 Q-90.0 179 -60 185 T0 185 T60 185 T120 185 T180 185 T240 185 T300 185 T360 185 T420 185 T480 185 T540 185 T600 185 T660 185 T720 185 T780 185 T840 185 T900 185 T960 185 T1020 185 T1080 185 T1140 185 T1200 185 T1260 185 T1320 185 T1380 185 T1440 185 T1500 185 T1560 185 T1620 185' fill='none' stroke='#f0cd84' stroke-opacity='0.4' stroke-width='1.6'/>
+<path d='M-120 225 Q-90.0 219 -60 225 T0 225 T60 225 T120 225 T180 225 T240 225 T300 225 T360 225 T420 225 T480 225 T540 225 T600 225 T660 225 T720 225 T780 225 T840 225 T900 225 T960 225 T1020 225 T1080 225 T1140 225 T1200 225 T1260 225 T1320 225 T1380 225 T1440 225 T1500 225 T1560 225 T1620 225' fill='none' stroke='#f0cd84' stroke-opacity='0.25' stroke-width='1.6'/><path d='M-120 265 Q-90.0 259 -60 265 T0 265 T60 265 T120 265 T180 265 T240 265 T300 265 T360 265 T420 265 T480 265 T540 265 T600 265 T660 265 T720 265 T780 265 T840 265 T900 265 T960 265 T1020 265 T1080 265 T1140 265 T1200 265 T1260 265 T1320 265 T1380 265 T1440 265 T1500 265 T1560 265 T1620 265' fill='none' stroke='#f0cd84' stroke-opacity='0.15' stroke-width='1.6'/></g><g class='kiri'><g transform='translate(545 172) scale(1.05 1.05)' fill='#f0cd84'><path d='M-46 -6 C-52 -20 -44 -30 -34 -31 C-20 -33 -8 -28 4 -24 C14 -21 20 -26 19 -36 C18 -46 10 -54 12 -66 C14 -78 26 -83 35 -77 C40 -74 42 -70 41 -66 L50 -61 C46 -58 41 -58 37 -60 C32 -67 25 -66 25 -58 C25 -48 36 -42 36 -25 C36 -8 20 0 0 0 C-22 0 -40 0 -46 -6Z'/><path d='M-34 -22 C-20 -26 -4 -20 10 -14 M-30 -15 C-18 -18 -4 -13 6 -8' fill='none' stroke='#7a1f2e' stroke-opacity='.55' stroke-width='2.2' stroke-linecap='round'/><circle cx='33' cy='-71' r='1.8' fill='#4a0f1b'/></g></g><g class='kanan'><g transform='translate(655 172) scale(-1.05 1.05)' fill='#f0cd84'><path d='M-46 -6 C-52 -20 -44 -30 -34 -31 C-20 -33 -8 -28 4 -24 C14 -21 20 -26 19 -36 C18 -46 10 -54 12 -66 C14 -78 26 -83 35 -77 C40 -74 42 -70 41 -66 L50 -61 C46 -58 41 -58 37 -60 C32 -67 25 -66 25 -58 C25 -48 36 -42 36 -25 C36 -8 20 0 0 0 C-22 0 -40 0 -46 -6Z'/><path d='M-34 -22 C-20 -26 -4 -20 10 -14 M-30 -15 C-18 -18 -4 -13 6 -8' fill='none' stroke='#7a1f2e' stroke-opacity='.55' stroke-width='2.2' stroke-linecap='round'/><circle cx='33' cy='-71' r='1.8' fill='#4a0f1b'/></g></g></svg>
+<div class='isi'><div class='h'>Selamat Datang</div><div class='s'>di Bumi <b>Sepucuk Jambi Sembilan Lurah</b></div></div></div>
+<button id="lewati">Lewati ›</button>
+<iframe id="app" title="Dashboard Wilayah Provinsi Jambi" allow="fullscreen" hidden></iframe>
+<div id="kosong" hidden><p>Alamat aplikasi belum diatur. Isi <b>STREAMLIT_URL</b> di <code>jambi/web/index.html</code>.</p></div>
+<script>
+  // ISI dengan alamat aplikasi Streamlit Community Cloud untuk Jambi (lihat jambi/README.md bagian Hosting).
+  const STREAMLIT_URL = "";
+  const app = document.getElementById("app"), lewati = document.getElementById("lewati");
+  if (STREAMLIT_URL) { app.src = STREAMLIT_URL.replace(/\/$/, "") + "/?embed=true&intro=0"; app.hidden = false; }
+  else document.getElementById("kosong").hidden = false;
+  const masuk = () => { document.querySelector(".sambut")?.remove(); lewati.remove(); };
+  lewati.addEventListener("click", masuk);
+  setTimeout(masuk, 5300);
+</script>
+</body>
+</html>

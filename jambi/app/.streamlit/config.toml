@@ -1,0 +1,13 @@
+# Dibaca Streamlit sebagai konfigurasi tingkat skrip, jadi menimpa tema DIY di akar repo.
+[theme]
+base="light"
+primaryColor="#7a1f2e"
+backgroundColor="#f8f5f3"
+secondaryBackgroundColor="#ffffff"
+textColor="#2a1a1d"
+
+[server]
+headless=true
+
+[client]
+toolbarMode="viewer"
